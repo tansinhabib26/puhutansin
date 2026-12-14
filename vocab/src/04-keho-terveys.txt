@@ -1,0 +1,119 @@
+keho|n|kehon, kehoa|body|A2|Liikunta on hyväksi keholle.|Exercise is good for the body.
+ruumis|n|ruumiin, ruumista|body; corpse|B1|Ruumiillinen työ väsyttää.|Physical work makes you tired.
+pää|n|pään, päätä|head|A1|Minun päähäni sattuu.|My head hurts.
+kasvot|n|kasvojen, kasvoja|face|A1|Pesen kasvot aamulla.|I wash my face in the morning.
+silmä|n|silmän, silmää|eye|A1|Hänellä on ruskeat silmät.|She has brown eyes.
+korva|n|korvan, korvaa|ear|A1|Lapsen korvaan sattuu.|The child's ear hurts.
+nenä|n|nenän, nenää|nose|A1|Nenä vuotaa.|My nose is running.
+suu|n|suun, suuta|mouth|A1|Avaa suu, kiitos.|Open your mouth, please.
+hammas|n|hampaan, hammasta|tooth|A1|Harjaan hampaat kahdesti päivässä.|I brush my teeth twice a day.
+huuli|n|huulen, huulta|lip|A2|Huulet ovat kuivat pakkasella.|Lips are dry in the frost.
+kieli|n|kielen, kieltä|tongue|A2|Näytä kieltä, sanoi lääkäri.|Show me your tongue, said the doctor.
+tukka|n|tukan, tukkaa|hair (on head)|A1|Hänellä on pitkä tukka.|She has long hair.
+hius|n|hiuksen, hiusta|a hair; hiukset = hair|A2|Pesen hiukset joka päivä.|I wash my hair every day.
+parta|n|parran, partaa|beard|A2|Isälläni on parta.|My father has a beard.
+kaula|n|kaulan, kaulaa|neck|A1|Pidän huivia kaulassa.|I wear a scarf around my neck.
+niska|n|niskan, niskaa|back of the neck|A2|Niska on jumissa.|My neck is stiff.
+kurkku|n|kurkun, kurkkua|throat; cucumber|A1|Kurkkuun sattuu.|My throat hurts.
+olkapää|n|olkapään, olkapäätä|shoulder|A2|Olkapäähän sattuu, kun nostan kättä.|My shoulder hurts when I lift my arm.
+käsi|n|käden, kättä|hand, arm|A1|Pese kädet ennen ruokaa.|Wash your hands before eating.
+sormi|n|sormen, sormea|finger|A1|Leikkasin sormeni veitsellä.|I cut my finger with a knife.
+kynsi|n|kynnen, kynttä|nail, claw|B1|Leikkaan kynnet.|I cut my nails.
+rinta|n|rinnan, rintaa|chest; breast|A2|Rintaan koskee.|My chest hurts.
+selkä|n|selän, selkää|back|A1|Istun koko päivän, ja selkä on kipeä.|I sit all day and my back is sore.
+vatsa|n|vatsan, vatsaa|stomach, belly|A1|Vatsa on kipeä.|My stomach hurts.
+maha|n|mahan, mahaa|tummy, stomach|A2|Lapsen maha on sekaisin.|The child has an upset tummy.
+jalka|n|jalan, jalkaa|leg, foot|A1|Menen töihin jalan.|I go to work on foot.
+polvi|n|polven, polvea|knee|A2|Kaaduin ja loukkasin polveni.|I fell and hurt my knee.
+varvas|n|varpaan, varvasta|toe|B1|Löin varpaani oveen.|I hit my toe on the door.
+iho|n|ihon, ihoa|skin|A2|Iho kuivuu talvella.|Skin gets dry in winter.
+sydän|n|sydämen, sydäntä|heart|A2|Sydän lyö nopeasti.|My heart is beating fast.
+veri|n|veren, verta|blood|A2|Laboratoriossa otetaan verikoe.|A blood test is taken at the laboratory.
+luu|n|luun, luuta|bone|B1|Röntgenkuvassa näkyi murtunut luu.|The X-ray showed a broken bone.
+lihas|n|lihaksen, lihasta|muscle|B1|Lihakset ovat kipeät treenin jälkeen.|My muscles are sore after the workout.
+aivot|n|aivojen, aivoja|brain|B1|Uni on tärkeää aivoille.|Sleep is important for the brain.
+keuhkot|n|keuhkojen, keuhkoja|lungs|B1|Tupakka vahingoittaa keuhkoja.|Smoking damages the lungs.
+terveys|n|terveyden, terveyttä|health|A2|Terveys on tärkein asia.|Health is the most important thing.
+terve|adj|terveen, tervettä|healthy|A1|Olen taas terve.|I'm healthy again.
+sairas|adj|sairaan, sairasta|ill, sick|A1|Olen sairas, en voi tulla töihin.|I'm sick, I can't come to work.
+kipeä|adj|kipeän, kipeää|sore, painful; ill|A1|Kurkku on kipeä.|My throat is sore.
+sattua|v|1: sattuu|hurt; happen|A1|Mihin sattuu?|Where does it hurt?
+koskea|v|1: koskee|hurt; touch; concern|A2|Hammasta koskee.|My tooth hurts.
+kipu|n|kivun, kipua|pain|A2|Minulla on kovaa kipua selässä.|I have severe pain in my back.
+särky|n|säryn, särkyä|ache|B1|Otan lääkettä säryn vuoksi.|I take medicine because of the ache.
+päänsärky|n|päänsäryn, päänsärkyä|headache|A2|Minulla on päänsärkyä.|I have a headache.
+kuume|n|kuumeen, kuumetta|fever|A1|Lapsella on kuumetta.|The child has a fever.
+flunssa|n|flunssan, flunssaa|cold, flu|A1|Minulla on flunssa.|I have a cold.
+yskä|n|yskän, yskää|cough|A2|Yskä on kestänyt viikon.|The cough has lasted a week.
+yskiä|v|1: yskin|cough|A2|Hän yskii koko yön.|He coughs all night.
+nuha|n|nuhan, nuhaa|runny nose, head cold|A2|Minulla on nuha.|I have a runny nose.
+allergia|n|allergian, allergiaa|allergy|A2|Minulla on pähkinäallergia.|I have a nut allergy.
+sairaus|n|sairauden, sairautta|illness, disease|A2|Diabetes on yleinen sairaus.|Diabetes is a common disease.
+tauti|n|taudin, tautia|disease|B1|Tauti tarttuu helposti.|The disease spreads easily.
+haava|n|haavan, haavaa|wound, cut|A2|Laita laastari haavaan.|Put a plaster on the wound.
+laastari|n|laastarin, laastaria|plaster, band-aid|A2|Tarvitsen laastarin.|I need a plaster.
+murtua|v|1: murtuu|break (bone), fracture|B1|Hänen jalkansa murtui.|His leg broke.
+loukkaantua|v|1: loukkaannun|get injured|B1|Kuljettaja loukkaantui onnettomuudessa.|The driver was injured in the accident.
+tapaturma|n|tapaturman, tapaturmaa|accident, injury|B1|Ilmoita tapaturmasta heti työnantajalle.|Report the accident to the employer immediately.
+lääkäri|n|lääkärin, lääkäriä|doctor|A1|Menen huomenna lääkäriin.|I'm going to the doctor tomorrow.
+hammaslääkäri|n|hammaslääkärin, hammaslääkäriä|dentist|A1|Minulla on aika hammaslääkärille.|I have an appointment with the dentist.
+hoitaja|n|hoitajan, hoitajaa|nurse, carer|A2|Hoitaja mittasi verenpaineen.|The nurse measured the blood pressure.
+sairaanhoitaja|n|sairaanhoitajan, sairaanhoitajaa|registered nurse|A2|Sairaanhoitaja antoi rokotteen.|The nurse gave the vaccine.
+potilas|n|potilaan, potilasta|patient|A2|Potilas odottaa vuoroaan.|The patient is waiting for their turn.
+sairaala|n|sairaalan, sairaalaa|hospital|A1|Hän on sairaalassa.|She is in hospital.
+terveyskeskus|n|terveyskeskuksen, terveyskeskusta|health centre|A1|Soitin terveyskeskukseen ja varasin ajan.|I called the health centre and booked an appointment.
+terveysasema|n|terveysaseman, terveysasemaa|health station|A2|Lähin terveysasema on Tikkurilassa.|The nearest health station is in Tikkurila.
+päivystys|n|päivystyksen, päivystystä|emergency department|B1|Menimme yöllä päivystykseen.|We went to the emergency department at night.
+hätänumero|n|hätänumeron, hätänumeroa|emergency number|A2|Suomen hätänumero on 112.|Finland's emergency number is 112.
+ambulanssi|n|ambulanssin, ambulanssia|ambulance|A2|Soita ambulanssi!|Call an ambulance!
+apteekki|n|apteekin, apteekkia|pharmacy|A1|Ostan lääkkeen apteekista.|I buy the medicine at the pharmacy.
+lääke|n|lääkkeen, lääkettä|medicine|A1|Ota lääke ruoan kanssa.|Take the medicine with food.
+resepti|n|reseptin, reseptiä|prescription; recipe|A2|Lääkäri kirjoitti reseptin.|The doctor wrote a prescription.
+tabletti|n|tabletin, tablettia|tablet, pill|A2|Ota yksi tabletti kolme kertaa päivässä.|Take one tablet three times a day.
+särkylääke|n|särkylääkkeen, särkylääkettä|painkiller|A2|Otin särkylääkkeen.|I took a painkiller.
+rokote|n|rokotteen, rokotetta|vaccine|B1|Lapsi sai rokotteen neuvolassa.|The child got a vaccine at the child health clinic.
+neuvola|n|neuvolan, neuvolaa|maternity/child health clinic|B1|Menemme neuvolaan vauvan kanssa.|We're going to the clinic with the baby.
+tutkimus|n|tutkimuksen, tutkimusta|examination; research|B1|Lääkäri teki perusteellisen tutkimuksen.|The doctor did a thorough examination.
+verikoe|n|verikokeen, verikoetta|blood test|B1|Verikoe otetaan aamulla ennen syömistä.|The blood test is taken in the morning before eating.
+verenpaine|n|verenpaineen, verenpainetta|blood pressure|B1|Verenpaineeni on vähän korkea.|My blood pressure is a bit high.
+leikkaus|n|leikkauksen, leikkausta|operation, surgery; haircut|B1|Hän toipuu leikkauksesta.|He is recovering from surgery.
+oire|n|oireen, oiretta|symptom|B1|Mitä oireita sinulla on?|What symptoms do you have?
+diagnoosi|n|diagnoosin, diagnoosia|diagnosis|B1|Lääkäri ei vielä tiedä diagnoosia.|The doctor doesn't know the diagnosis yet.
+hoito|n|hoidon, hoitoa|treatment, care|B1|Hoito kestää kaksi viikkoa.|The treatment lasts two weeks.
+hoitaa|v|1: hoidan|treat; take care of; handle|A2|Lääkäri hoitaa potilaita.|The doctor treats patients.
+parantua|v|1: paranen|get better, recover|A2|Parane pian!|Get well soon!
+toipua|v|1: toivun|recover|B1|Toivuin flunssasta nopeasti.|I recovered quickly from the flu.
+sairastua|v|1: sairastun|fall ill|B1|Sairastuin eilen illalla.|I fell ill last night.
+sairauslomalla|adv||on sick leave|B1|Olen sairauslomalla perjantaihin asti.|I'm on sick leave until Friday.
+sairausloma|n|sairausloman, sairauslomaa|sick leave|B1|Lääkäri kirjoitti kolme päivää sairauslomaa.|The doctor wrote three days of sick leave.
+lääkärintodistus|n|lääkärintodistuksen, lääkärintodistusta|medical certificate|B1|Työnantaja pyysi lääkärintodistusta.|The employer asked for a medical certificate.
+väsynyt|adj|väsyneen, väsynyttä|tired|A1|Olen tosi väsynyt tänään.|I'm really tired today.
+nälkä|n|nälän, nälkää|hunger; (minulla on nälkä) I'm hungry|A1|Minulla on kova nälkä.|I'm very hungry.
+jano|n|janon, janoa|thirst|A1|Onko sinulla jano?|Are you thirsty?
+nukkua|v|1: nukun|sleep|A1|Nukuin kahdeksan tuntia.|I slept eight hours.
+uni|n|unen, unta|sleep; dream|A2|Näin yöllä outoa unta.|I had a strange dream last night.
+unettomuus|n|unettomuuden, unettomuutta|insomnia|B1|Yötyö voi aiheuttaa unettomuutta.|Night work can cause insomnia.
+levätä|v|4: lepään|rest|A2|Sinun pitää levätä.|You must rest.
+lepo|n|levon, lepoa|rest|B1|Tarvitset lepoa ja nesteitä.|You need rest and fluids.
+stressi|n|stressin, stressiä|stress|A2|Minulla on paljon stressiä töissä.|I have a lot of stress at work.
+mielenterveys|n|mielenterveyden, mielenterveyttä|mental health|B1|Mielenterveys on yhtä tärkeää kuin fyysinen terveys.|Mental health is as important as physical health.
+masennus|n|masennuksen, masennusta|depression|B1|Masennukseen saa apua.|You can get help for depression.
+liikunta|n|liikunnan, liikuntaa|exercise, physical activity|A2|Liikunta parantaa mielialaa.|Exercise improves your mood.
+kunto|n|kunnon, kuntoa|condition, fitness|A2|Olen huonossa kunnossa.|I'm in bad shape.
+laihtua|v|1: laihdun|lose weight|B1|Laihduin viisi kiloa.|I lost five kilos.
+lihoa|v|1: lihon|gain weight|B1|Lihoin talven aikana.|I put on weight during the winter.
+paino|n|painon, painoa|weight|A2|Mikä on painosi?|What is your weight?
+pituus|n|pituuden, pituutta|height; length|A2|Pituuteni on 175 senttiä.|My height is 175 cm.
+raskaus|n|raskauden, raskautta|pregnancy|B1|Raskaus sujuu hyvin.|The pregnancy is going well.
+tupakoida|v|2: tupakoin|smoke|B1|Täällä ei saa tupakoida.|Smoking is not allowed here.
+tupakka|n|tupakan, tupakkaa|cigarette, tobacco|A2|Lopetin tupakan viime vuonna.|I quit smoking last year.
+alkoholi|n|alkoholin, alkoholia|alcohol|A2|En juo alkoholia.|I don't drink alcohol.
+hengittää|v|1: hengitän|breathe|B1|Hengitä syvään.|Breathe deeply.
+oksentaa|v|1: oksennan|vomit|B1|Lapsi oksensi yöllä.|The child vomited at night.
+ripuli|n|ripulin, ripulia|diarrhoea|B1|Minulla on ollut ripulia kaksi päivää.|I've had diarrhoea for two days.
+huimata|v|4: huimaa|feel dizzy|B1|Minua huimaa.|I feel dizzy.
+pahoinvointi|n|pahoinvoinnin, pahoinvointia|nausea|B1|Lääke voi aiheuttaa pahoinvointia.|The medicine may cause nausea.
+voida hyvin|phr|2: voin|feel well|A2|Voitko hyvin?|Are you feeling well?
+voida huonosti|phr|2: voin|feel unwell|A2|Voin vähän huonosti.|I feel a bit unwell.
+silmälasit|n|silmälasien, silmälaseja|glasses|A2|Tarvitsen silmälasit lukemiseen.|I need glasses for reading.
+vastaanotto|n|vastaanoton, vastaanottoa|reception; doctor's surgery|B1|Lääkärin vastaanotto on toisessa kerroksessa.|The doctor's surgery is on the second floor.

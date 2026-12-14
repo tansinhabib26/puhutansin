@@ -1,0 +1,72 @@
+keskusta|n|keskustan, keskustaa|city centre|A1|Menen keskustaan bussilla.|I go to the centre by bus.
+kaupunginosa|n|kaupunginosan, kaupunginosaa|district|A2|Tikkurila on Vantaan kaupunginosa.|Tikkurila is a district of Vantaa.
+lähiö|n|lähiön, lähiötä|suburb|B1|Asumme rauhallisessa lähiössä.|We live in a quiet suburb.
+kylä|n|kylän, kylää|village|A2|Isovanhempani asuvat pienessä kylässä.|My grandparents live in a small village.
+maaseutu|n|maaseudun, maaseutua|countryside|B1|Maaseudulla on hiljaista.|It's quiet in the countryside.
+pääkaupunki|n|pääkaupungin, pääkaupunkia|capital city|A2|Helsinki on Suomen pääkaupunki.|Helsinki is the capital of Finland.
+pääkaupunkiseutu|n|pääkaupunkiseudun, pääkaupunkiseutua|capital region|B1|Pääkaupunkiseudulla asuu yli miljoona ihmistä.|Over a million people live in the capital region.
+paikka|n|paikan, paikkaa|place; seat|A1|Onko tämä paikka vapaa?|Is this seat free?
+rakennus|n|rakennuksen, rakennusta|building|A2|Tämä rakennus on uusi.|This building is new.
+kirjasto|n|kirjaston, kirjastoa|library|A1|Lainaan kirjoja kirjastosta.|I borrow books from the library.
+posti|n|postin, postia|post office; mail|A1|Haen paketin postista.|I'll collect the parcel from the post office.
+pakettiautomaatti|n|pakettiautomaatin, pakettiautomaattia|parcel locker|B1|Paketti on pakettiautomaatissa.|The parcel is in the parcel locker.
+kirkko|n|kirkon, kirkkoa|church|A1|Kirkko on vanha.|The church is old.
+moskeija|n|moskeijan, moskeijaa|mosque|A2|Menen perjantaina moskeijaan.|I go to the mosque on Friday.
+museo|n|museon, museota|museum|A1|Museo on ilmainen perjantaisin.|The museum is free on Fridays.
+teatteri|n|teatterin, teatteria|theatre|A2|Menemme teatteriin lauantaina.|We're going to the theatre on Saturday.
+elokuvateatteri|n|elokuvateatterin, elokuvateatteria|cinema|A2|Elokuvateatteri on kauppakeskuksessa.|The cinema is in the shopping centre.
+puisto|n|puiston, puistoa|park|A1|Kävelen puistossa.|I walk in the park.
+leikkipuisto|n|leikkipuiston, leikkipuistoa|playground|A2|Vien lapset leikkipuistoon.|I take the kids to the playground.
+uimahalli|n|uimahallin, uimahallia|indoor swimming pool|A2|Uimahalli on auki iltaisin.|The swimming hall is open in the evenings.
+kuntosali|n|kuntosalin, kuntosalia|gym|A2|Käyn kuntosalilla kolme kertaa viikossa.|I go to the gym three times a week.
+hotelli|n|hotellin, hotellia|hotel|A1|Vien asiakkaan hotelliin.|I'm taking the customer to the hotel.
+poliisiasema|n|poliisiaseman, poliisiasemaa|police station|A2|Poliisiasema on keskustassa.|The police station is in the centre.
+poliisi|n|poliisin, poliisia|police; police officer|A1|Soita poliisille!|Call the police!
+paloasema|n|paloaseman, paloasemaa|fire station|B1|Paloasema on sairaalan lähellä.|The fire station is near the hospital.
+kunta|n|kunnan, kuntaa|municipality|B1|Suomessa on noin 300 kuntaa.|There are about 300 municipalities in Finland.
+kaupungintalo|n|kaupungintalon, kaupungintaloa|city hall|B1|Palvelupiste on kaupungintalossa.|The service point is in the city hall.
+tehdas|n|tehtaan, tehdasta|factory|A2|Hän on töissä tehtaalla.|He works at a factory.
+toimisto|n|toimiston, toimistoa|office|A1|Toimisto on toisessa kerroksessa.|The office is on the second floor.
+silta|n|sillan, siltaa|bridge|A2|Aja sillan yli.|Drive over the bridge.
+tunneli|n|tunnelin, tunnelia|tunnel|B1|Juna kulkee tunnelin läpi.|The train goes through a tunnel.
+satama|n|sataman, satamaa|harbour, port|A2|Laiva lähtee Länsisatamasta.|The ship leaves from West Harbour.
+tori|n|torin, toria|market square|A1|Kauppatori on meren rannalla.|The Market Square is by the sea.
+kulma|n|kulman, kulmaa|corner|A2|Kauppa on kadun kulmassa.|The shop is on the street corner.
+kortteli|n|korttelin, korttelia|block (city)|B1|Kävele kaksi korttelia eteenpäin.|Walk two blocks forward.
+jalkakäytävä|n|jalkakäytävän, jalkakäytävää|pavement, sidewalk|B1|Jalkakäytävä on jäinen.|The pavement is icy.
+kartta|n|kartan, karttaa|map|A1|Katso karttaa puhelimesta.|Look at the map on your phone.
+opaste|n|opasteen, opastetta|sign, signpost|B1|Seuraa opasteita lentokentälle.|Follow the signs to the airport.
+kyltti|n|kyltin, kylttiä|sign|A2|Kyltissä lukee "Pääsy kielletty".|The sign says "No entry".
+sisäänkäynti|n|sisäänkäynnin, sisäänkäyntiä|entrance|A2|Sisäänkäynti on talon takana.|The entrance is behind the building.
+uloskäynti|n|uloskäynnin, uloskäyntiä|exit|A2|Missä on uloskäynti?|Where is the exit?
+pääovi|n|pääoven, pääovea|main door|B1|Odotan pääoven edessä.|I'll wait in front of the main door.
+auki|adv||open|A1|Kauppa on auki sunnuntaina.|The shop is open on Sunday.
+kiinni|adv||closed; shut|A1|Pankki on jo kiinni.|The bank is already closed.
+aukioloaika|n|aukioloajan, aukioloaikaa|opening hours|A2|Mikä on kirjaston aukioloaika?|What are the library's opening hours?
+avata|v|4: avaan|open|A1|Kauppa avataan yhdeksältä.|The shop opens at nine.
+sulkea|v|1: suljen|close|A1|Suljemme kahdeksalta.|We close at eight.
+löytää|v|1: löydän|find|A1|En löydä avaimiani.|I can't find my keys.
+etsiä|v|1: etsin|look for, search|A1|Etsin apteekkia.|I'm looking for a pharmacy.
+eksyä|v|1: eksyn|get lost|B1|Eksyin metsässä.|I got lost in the forest.
+neuvoa|v|1: neuvon|advise; give directions|A2|Voitko neuvoa tien asemalle?|Can you tell me the way to the station?
+pohjoinen|n|pohjoisen, pohjoista|north|A2|Oulu on pohjoisessa.|Oulu is in the north.
+etelä|n|etelän, etelää|south|A2|Helsinki on etelässä.|Helsinki is in the south.
+itä|n|idän, itää|east|A2|Joensuu on idässä.|Joensuu is in the east.
+länsi|n|lännen, länttä|west|A2|Turku on lännessä.|Turku is in the west.
+ylös|adv||up(wards)|A1|Mene ylös portaita.|Go up the stairs.
+alas|adv||down(wards)|A1|Tule alas!|Come down!
+yläkerta|n|yläkerran, yläkertaa|upstairs|A2|Makuuhuoneet ovat yläkerrassa.|The bedrooms are upstairs.
+alakerta|n|alakerran, alakertaa|downstairs|A2|Keittiö on alakerrassa.|The kitchen is downstairs.
+sisällä|adv||inside|A1|Odota sisällä.|Wait inside.
+ulkona|adv||outside|A1|Ulkona on kylmä.|It's cold outside.
+sisään|adv||in (motion)|A1|Tule sisään!|Come in!
+ulos|adv||out (motion)|A1|Mennään ulos.|Let's go out.
+lähin|adj|lähimmän, lähintä|nearest|A2|Missä on lähin apteekki?|Where is the nearest pharmacy?
+lähistö|n|lähistön, lähistöä|vicinity|B1|Onko lähistöllä ruokakauppaa?|Is there a grocery store nearby?
+ympäristö|n|ympäristön, ympäristöä|surroundings; environment|B1|Talon ympäristö on kaunis.|The surroundings of the house are beautiful.
+alue|n|alueen, aluetta|area, region|A2|Tämä alue on turvallinen.|This area is safe.
+turvallinen|adj|turvallisen, turvallista|safe|A2|Suomi on turvallinen maa.|Finland is a safe country.
+vaarallinen|adj|vaarallisen, vaarallista|dangerous|A2|Jää on vaarallinen.|The ice is dangerous.
+meluisa|adj|meluisan, meluisaa|noisy|B1|Katu on meluisa.|The street is noisy.
+hiljainen|adj|hiljaisen, hiljaista|quiet|A2|Naapurusto on hiljainen.|The neighbourhood is quiet.
+vilkas|adj|vilkkaan, vilkasta|busy, lively|B1|Tämä on vilkas katu.|This is a busy street.

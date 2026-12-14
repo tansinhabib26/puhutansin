@@ -1,0 +1,144 @@
+ruoka|n|ruoan, ruokaa|food; meal|A1|Ruoka on valmis.|The food is ready.
+syödä|v|2: syön|eat|A1|Syön lounaan kahdeltatoista.|I eat lunch at twelve.
+juoda|v|2: juon|drink|A1|Juon paljon vettä.|I drink a lot of water.
+aamiainen|n|aamiaisen, aamiaista|breakfast|A1|Syön aamiaiseksi puuroa.|I eat porridge for breakfast.
+aamupala|n|aamupalan, aamupalaa|breakfast (casual)|A1|Aamupala on valmis.|Breakfast is ready.
+lounas|n|lounaan, lounasta|lunch|A1|Lounas maksaa kymmenen euroa.|Lunch costs ten euros.
+päivällinen|n|päivällisen, päivällistä|dinner|A2|Päivällinen on kuudelta.|Dinner is at six.
+illallinen|n|illallisen, illallista|dinner, supper|A2|Söimme illallista ravintolassa.|We had dinner at a restaurant.
+välipala|n|välipalan, välipalaa|snack|A2|Otan välipalaksi omenan.|I'll have an apple as a snack.
+ateria|n|aterian, ateriaa|meal|B1|Ota lääke aterian jälkeen.|Take the medicine after a meal.
+leipä|n|leivän, leipää|bread|A1|Ostan ruisleipää.|I buy rye bread.
+ruisleipä|n|ruisleivän, ruisleipää|rye bread|A1|Ruisleipä on suomalaisten lempiruokaa.|Rye bread is a Finnish favourite.
+voi|n|voin, voita|butter|A1|Laitan leivälle voita.|I put butter on the bread.
+juusto|n|juuston, juustoa|cheese|A1|Haluatko juustoa?|Do you want cheese?
+kinkku|n|kinkun, kinkkua|ham|A2|Joulupöydässä on kinkkua.|There is ham on the Christmas table.
+makkara|n|makkaran, makkaraa|sausage|A1|Paistamme makkaraa nuotiolla.|We grill sausage on the campfire.
+kananmuna|n|kananmunan, kananmunaa|egg|A1|Keitän kaksi kananmunaa.|I boil two eggs.
+muna|n|munan, munaa|egg|A1|Tarvitsen kolme munaa kakkuun.|I need three eggs for the cake.
+maito|n|maidon, maitoa|milk|A1|Juon kahvin maidon kanssa.|I drink coffee with milk.
+piimä|n|piimän, piimää|buttermilk|B1|Isoisä joi piimää ruoan kanssa.|Grandfather drank buttermilk with food.
+jogurtti|n|jogurtin, jogurttia|yoghurt|A1|Syön jogurttia marjojen kanssa.|I eat yoghurt with berries.
+viili|n|viilin, viiliä|Finnish set sour milk|B1|Viili on hapanmaitotuote.|Viili is a sour milk product.
+rahka|n|rahkan, rahkaa|quark|B1|Rahkassa on paljon proteiinia.|Quark contains a lot of protein.
+kerma|n|kerman, kermaa|cream|A2|Laitan keittoon kermaa.|I put cream in the soup.
+puuro|n|puuron, puuroa|porridge|A1|Kaurapuuro on terveellistä.|Oat porridge is healthy.
+murot|n|murojen, muroja|cereal|A2|Lapset syövät aamulla muroja.|The children eat cereal in the morning.
+liha|n|lihan, lihaa|meat|A1|En syö sianlihaa.|I don't eat pork.
+naudanliha|n|naudanlihan, naudanlihaa|beef|A2|Ostan naudanlihaa keittoon.|I buy beef for the soup.
+sianliha|n|sianlihan, sianlihaa|pork|A2|Tässä ruoassa on sianlihaa.|This dish contains pork.
+kana|n|kanan, kanaa|chicken|A1|Teen kanacurrya.|I'm making chicken curry.
+broileri|n|broilerin, broileria|chicken (meat)|A2|Broilerin rintafilee on tarjouksessa.|Chicken breast fillet is on offer.
+jauheliha|n|jauhelihan, jauhelihaa|minced meat|A2|Ostan puoli kiloa jauhelihaa.|I buy half a kilo of minced meat.
+lammas|n|lampaan, lammasta|lamb, sheep|A2|Lammas on herkullista riisin kanssa.|Lamb is delicious with rice.
+kala|n|kalan, kalaa|fish|A1|Syömme kalaa perjantaina.|We eat fish on Friday.
+lohi|n|lohen, lohta|salmon|A1|Uunilohi on helppo ruoka.|Oven-baked salmon is an easy dish.
+silakka|n|silakan, silakkaa|Baltic herring|B1|Paistetut silakat ovat perinneruokaa.|Fried Baltic herring is a traditional dish.
+katkarapu|n|katkaravun, katkarapua|shrimp|B1|Salaatissa on katkarapuja.|There are shrimps in the salad.
+peruna|n|perunan, perunaa|potato|A1|Keitän perunoita.|I'm boiling potatoes.
+riisi|n|riisin, riisiä|rice|A1|Syömme riisiä melkein joka päivä.|We eat rice almost every day.
+pasta|n|pastan, pastaa|pasta|A1|Lapset rakastavat pastaa.|The children love pasta.
+makaroni|n|makaronin, makaronia|macaroni|A2|Makaronilaatikko on helppo tehdä.|Macaroni casserole is easy to make.
+keitto|n|keiton, keittoa|soup|A1|Lohikeitto on herkullista.|Salmon soup is delicious.
+salaatti|n|salaatin, salaattia|salad; lettuce|A1|Otan salaattia ruoan kanssa.|I take salad with the meal.
+kastike|n|kastikkeen, kastiketta|sauce|A2|Kastike on liian tulista.|The sauce is too spicy.
+laatikko|n|laatikon, laatikkoa|casserole; box|A2|Jouluna syödään porkkanalaatikkoa.|At Christmas people eat carrot casserole.
+vihannes|n|vihanneksen, vihannesta|vegetable|A2|Syö enemmän vihanneksia.|Eat more vegetables.
+kasvis|n|kasviksen, kasvista|vegetable|A2|Ostan torilta kasviksia.|I buy vegetables at the market.
+kasvissyöjä|n|kasvissyöjän, kasvissyöjää|vegetarian|B1|Vaimoni on kasvissyöjä.|My wife is a vegetarian.
+porkkana|n|porkkanan, porkkanaa|carrot|A1|Kuori porkkanat.|Peel the carrots.
+tomaatti|n|tomaatin, tomaattia|tomato|A1|Tomaatit ovat kalliita talvella.|Tomatoes are expensive in winter.
+kurkku|n|kurkun, kurkkua|cucumber|A1|Leikkaa kurkku salaattiin.|Cut the cucumber into the salad.
+sipuli|n|sipulin, sipulia|onion|A1|Paista sipuli öljyssä.|Fry the onion in oil.
+valkosipuli|n|valkosipulin, valkosipulia|garlic|A2|Lisää kaksi valkosipulinkynttä.|Add two cloves of garlic.
+paprika|n|paprikan, paprikaa|bell pepper; paprika|A2|Ostin punaisen paprikan.|I bought a red pepper.
+kaali|n|kaalin, kaalia|cabbage|A2|Kaalikääryleet ovat suomalainen ruoka.|Cabbage rolls are a Finnish dish.
+herne|n|herneen, hernettä|pea|A2|Torstaina syödään hernekeittoa ja pannukakkua.|On Thursday people eat pea soup and pancake.
+papu|n|pavun, papua|bean|A2|Linssit ja pavut ovat hyvää proteiinia.|Lentils and beans are good protein.
+linssi|n|linssin, linssiä|lentil; lens|B1|Teen linssikeittoa.|I'm making lentil soup.
+sieni|n|sienen, sientä|mushroom|A2|Keräsimme metsästä sieniä.|We collected mushrooms in the forest.
+hedelmä|n|hedelmän, hedelmää|fruit|A1|Syön hedelmiä joka päivä.|I eat fruit every day.
+omena|n|omenan, omenaa|apple|A1|Haluatko omenan?|Do you want an apple?
+banaani|n|banaanin, banaania|banana|A1|Banaanit ovat halpoja.|Bananas are cheap.
+appelsiini|n|appelsiinin, appelsiinia|orange|A1|Juon appelsiinimehua.|I drink orange juice.
+sitruuna|n|sitruunan, sitruunaa|lemon|A2|Teehen voi laittaa sitruunaa.|You can put lemon in tea.
+päärynä|n|päärynän, päärynää|pear|A2|Päärynä on kypsä.|The pear is ripe.
+viinirypäle|n|viinirypäleen, viinirypälettä|grape|A2|Lapset syövät viinirypäleitä.|The children eat grapes.
+mansikka|n|mansikan, mansikkaa|strawberry|A1|Suomalaiset mansikat ovat makeita.|Finnish strawberries are sweet.
+mustikka|n|mustikan, mustikkaa|blueberry, bilberry|A2|Poimimme mustikoita metsästä.|We picked blueberries in the forest.
+puolukka|n|puolukan, puolukkaa|lingonberry|B1|Puolukkahillo sopii lihan kanssa.|Lingonberry jam goes with meat.
+marja|n|marjan, marjaa|berry|A2|Suomen metsissä on paljon marjoja.|There are lots of berries in Finnish forests.
+mango|n|mangon, mangoa|mango|A2|Bangladeshin mangot ovat parhaita.|Bangladeshi mangoes are the best.
+pähkinä|n|pähkinän, pähkinää|nut|A2|Tässä keksissä on pähkinöitä.|There are nuts in this biscuit.
+sokeri|n|sokerin, sokeria|sugar|A1|Otatko sokeria kahviin?|Do you take sugar in your coffee?
+suola|n|suolan, suolaa|salt|A1|Ruoassa on liikaa suolaa.|There is too much salt in the food.
+pippuri|n|pippurin, pippuria|pepper|A2|Lisää suolaa ja pippuria.|Add salt and pepper.
+mauste|n|mausteen, maustetta|spice|A2|Käytän paljon mausteita.|I use a lot of spices.
+öljy|n|öljyn, öljyä|oil|A2|Kuumenna öljy pannulla.|Heat the oil in the pan.
+jauho|n|jauhon, jauhoa|flour (usu. jauhot)|A2|Tarvitsen vehnäjauhoja.|I need wheat flour.
+hunaja|n|hunajan, hunajaa|honey|A2|Laitan teehen hunajaa.|I put honey in my tea.
+hillo|n|hillon, hilloa|jam|A2|Pannukakun kanssa syödään hilloa.|Pancake is eaten with jam.
+kakku|n|kakun, kakkua|cake|A1|Leivoin syntymäpäiväkakun.|I baked a birthday cake.
+pulla|n|pullan, pullaa|sweet bun|A1|Kahvin kanssa syödään pullaa.|People eat a sweet bun with coffee.
+keksi|n|keksin, keksiä|biscuit, cookie|A1|Lapsi haluaa keksin.|The child wants a biscuit.
+suklaa|n|suklaan, suklaata|chocolate|A1|Rakastan suomalaista suklaata.|I love Finnish chocolate.
+karkki|n|karkin, karkkia|sweets, candy|A1|Lauantaina lapset saavat karkkia.|On Saturday the children get sweets.
+jäätelö|n|jäätelön, jäätelöä|ice cream|A1|Kesällä syön paljon jäätelöä.|In summer I eat a lot of ice cream.
+jälkiruoka|n|jälkiruoan, jälkiruokaa|dessert|A2|Jälkiruoaksi on kakkua.|There is cake for dessert.
+vesi|n|veden, vettä|water|A1|Saisinko lasin vettä?|Could I have a glass of water?
+kahvi|n|kahvin, kahvia|coffee|A1|Suomalaiset juovat paljon kahvia.|Finns drink a lot of coffee.
+tee|n|teen, teetä|tea|A1|Juon teetä maidon kanssa.|I drink tea with milk.
+mehu|n|mehun, mehua|juice|A1|Lapset juovat mehua.|The children drink juice.
+limsa|n|limsan, limsaa|soft drink|A2|Limsassa on paljon sokeria.|Soft drinks contain a lot of sugar.
+olut|n|oluen, olutta|beer|A2|Hän tilasi oluen.|He ordered a beer.
+viini|n|viinin, viiniä|wine|A2|Punaviini sopii lihan kanssa.|Red wine goes with meat.
+juoma|n|juoman, juomaa|drink|A2|Mitä juomaa haluatte?|What would you like to drink?
+lasi|n|lasin, lasia|glass|A1|Ota lasi kaapista.|Take a glass from the cupboard.
+kuppi|n|kupin, kuppia|cup|A1|Juon kupin kahvia.|I drink a cup of coffee.
+muki|n|mukin, mukia|mug|A2|Tämä on minun lempimukini.|This is my favourite mug.
+lautanen|n|lautasen, lautasta|plate|A1|Laita lautaset pöytään.|Put the plates on the table.
+kulho|n|kulhon, kulhoa|bowl|A2|Sekoita ainekset kulhossa.|Mix the ingredients in a bowl.
+haarukka|n|haarukan, haarukkaa|fork|A1|Tarvitsen haarukan.|I need a fork.
+veitsi|n|veitsen, veistä|knife|A1|Veitsi on terävä.|The knife is sharp.
+lusikka|n|lusikan, lusikkaa|spoon|A1|Syön keittoa lusikalla.|I eat soup with a spoon.
+kattila|n|kattilan, kattilaa|pot, saucepan|A2|Keitä vesi kattilassa.|Boil the water in a pot.
+paistinpannu|n|paistinpannun, paistinpannua|frying pan|A2|Paista munat paistinpannulla.|Fry the eggs in a frying pan.
+uuni|n|uunin, uunia|oven|A2|Laita kala uuniin.|Put the fish in the oven.
+laittaa ruokaa|phr|1: laitan|cook, make food|A1|Laitan ruokaa joka ilta.|I cook every evening.
+kokata|v|4: kokkaan|cook|A2|Tykkään kokata.|I like cooking.
+keittää|v|1: keitän|boil; cook; make (coffee)|A1|Keitän kahvia.|I'm making coffee.
+paistaa|v|1: paistan|fry, bake, roast|A2|Paistan kalaa pannulla.|I fry fish in the pan.
+leipoa|v|1: leivon|bake|A2|Leivon pullaa sunnuntaina.|I bake buns on Sunday.
+leikata|v|4: leikkaan|cut|A2|Leikkaa sipuli pieniksi paloiksi.|Cut the onion into small pieces.
+sekoittaa|v|1: sekoitan|mix, stir|B1|Sekoita kastiketta koko ajan.|Stir the sauce all the time.
+lisätä|v|4: lisään|add|A2|Lisää vähän suolaa.|Add a little salt.
+maistaa|v|1: maistan|taste|A2|Maista tätä!|Taste this!
+maistua|v|1: maistuu|taste (good, etc.)|A2|Ruoka maistuu hyvältä.|The food tastes good.
+maku|n|maun, makua|taste, flavour|A2|Mikä maku tässä jäätelössä on?|What flavour is this ice cream?
+herkullinen|adj|herkullisen, herkullista|delicious|A2|Tämä keitto on herkullinen.|This soup is delicious.
+hyvää|adj||good, tasty (of food)|A1|Tämä kakku on tosi hyvää.|This cake is really good.
+makea|adj|makean, makeaa|sweet|A2|Tämä mehu on liian makeaa.|This juice is too sweet.
+suolainen|adj|suolaisen, suolaista|salty|A2|Keitto on liian suolaista.|The soup is too salty.
+tulinen|adj|tulisen, tulista|spicy hot|A2|Pidän tulisesta ruoasta.|I like spicy food.
+hapan|adj|happaman, hapanta|sour|B1|Sitruuna on hapan.|Lemon is sour.
+karvas|adj|karvaan, karvasta|bitter|B1|Kahvi on liian karvasta.|The coffee is too bitter.
+tuore|adj|tuoreen, tuoretta|fresh|A2|Leipä on tuoretta.|The bread is fresh.
+terveellinen|adj|terveellisen, terveellistä|healthy (food)|A2|Syön terveellisesti.|I eat healthily.
+kasvisruoka|n|kasvisruoan, kasvisruokaa|vegetarian food|A2|Ravintolassa on myös kasvisruokaa.|The restaurant also has vegetarian food.
+halal|adj||halal|A2|Onko tämä liha halal?|Is this meat halal?
+ravintola|n|ravintolan, ravintolaa|restaurant|A1|Mennään ravintolaan syömään.|Let's go to a restaurant to eat.
+kahvila|n|kahvilan, kahvilaa|café|A1|Tavataan kahvilassa kello kolme.|Let's meet at the café at three.
+grilli|n|grillin, grilliä|grill; fast-food kiosk|A2|Taksikuskit syövät usein grillillä.|Taxi drivers often eat at a grill kiosk.
+ruokalista|n|ruokalistan, ruokalistaa|menu|A1|Saisinko ruokalistan?|Could I have the menu?
+tilata|v|4: tilaan|order|A1|Haluaisin tilata pizzan.|I'd like to order a pizza.
+lasku|n|laskun, laskua|bill, invoice|A1|Saisimmeko laskun?|Could we have the bill?
+tarjoilija|n|tarjoilijan, tarjoilijaa|waiter, waitress|A2|Tarjoilija toi ruoan pöytään.|The waiter brought the food to the table.
+kokki|n|kokin, kokkia|cook, chef|A2|Kokki valmistaa ruoan.|The chef prepares the food.
+annos|n|annoksen, annosta|portion, dish; dose|A2|Annos on iso.|The portion is big.
+pöytä|n|pöydän, pöytää|table|A1|Varasin pöydän kahdelle.|I booked a table for two.
+nouto|n|noudon, noutoa|takeaway, pick-up|B1|Haluan tilata noutona.|I'd like to order for pick-up.
+kotiinkuljetus|n|kotiinkuljetuksen, kotiinkuljetusta|home delivery|B1|Kotiinkuljetus maksaa kolme euroa.|Home delivery costs three euros.
+resepti|n|reseptin, reseptiä|recipe|A2|Löysin hyvän reseptin netistä.|I found a good recipe online.
+ainekset|n|ainesten, aineksia|ingredients|B1|Kaikki ainekset löytyvät kaupasta.|All the ingredients can be found in the shop.
+nälkäinen|adj|nälkäisen, nälkäistä|hungry|A2|Lapset ovat nälkäisiä.|The children are hungry.
+kylläinen|adj|kylläisen, kylläistä|full (after eating)|B1|Olen ihan kylläinen, kiitos.|I'm quite full, thanks.

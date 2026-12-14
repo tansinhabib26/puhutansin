@@ -1,0 +1,82 @@
+kehottaa|v|1: kehotan|urge, advise|B1|Poliisi kehottaa välttämään turhaa ajamista.|The police urge people to avoid unnecessary driving.
+kohdata|v|4: kohtaan|encounter, face|B1|Kohtasin vaikeuksia alussa.|I faced difficulties at the beginning.
+kohdella|v|3: kohtelen|treat (someone)|B1|Kohtele muita niin kuin haluat itseäsi kohdeltavan.|Treat others as you want to be treated.
+kohtelu|n|kohtelun, kohtelua|treatment (of someone)|B1|Asiakas valitti huonosta kohtelusta.|The customer complained of poor treatment.
+korostaa|v|1: korostan|emphasise|B1|Haluan korostaa, että turvallisuus on tärkeintä.|I want to stress that safety is the most important thing.
+käsitellä|v|3: käsittelen|handle, process, deal with|B1|Migri käsittelee hakemuksen kolmessa kuukaudessa.|Migri processes the application in three months.
+levitä|v|4: leviää|spread (itself)|B1|Flunssa leviää nopeasti.|The flu spreads quickly.
+levittää|v|1: levitän|spread (something)|B1|Levitä voita leivälle.|Spread butter on the bread.
+luopua|v|1: luovun|give up|B1|En luovu unelmastani.|I won't give up my dream.
+mainostaa|v|1: mainostan|advertise|B1|Yritys mainostaa radiossa.|The company advertises on the radio.
+nimittää|v|1: nimitän|appoint; call|B1|Hänet nimitettiin johtajaksi.|She was appointed director.
+paeta|v|4: pakenen|flee, escape|B1|Perhe pakeni sotaa.|The family fled the war.
+palkita|v|5: palkitsen|reward|B1|Ahkeruus palkitaan.|Hard work is rewarded.
+palkinto|n|palkinnon, palkintoa|prize, award|B1|Hän voitti palkinnon.|She won a prize.
+perustaa|v|1: perustan|found, establish|B1|Perustin taksiyrityksen.|I founded a taxi company.
+pettää|v|1: petän|betray, deceive; fail|B1|Älä petä luottamusta.|Don't betray trust.
+pyrkiä|v|1: pyrin|strive, aim|B1|Pyrin tasolle B1.|I'm aiming for level B1.
+ryhtyä|v|1: ryhdyn|begin, set about|B1|Ryhdyin opiskelemaan suomea.|I started studying Finnish.
+sijaita|v|5: sijaitsee|be located|B1|Kauppa sijaitsee keskustassa.|The shop is located in the centre.
+sitoutua|v|1: sitoudun|commit oneself|B1|Sitoudun opiskelemaan joka päivä.|I commit to studying every day.
+säilyttää|v|1: säilytän|keep, store|B1|Säilytä kuitti.|Keep the receipt.
+taata|v|4: takaan|guarantee|B1|En voi taata, että ehdimme.|I can't guarantee that we'll make it.
+tarkentaa|v|1: tarkennan|specify, clarify|B1|Voitko tarkentaa kysymystä?|Can you clarify the question?
+tavoitella|v|3: tavoittelen|aim for, pursue|B1|Tavoittelen parempaa palkkaa.|I'm aiming for a better salary.
+todeta|v|4: totean|state, note|B1|Lääkäri totesi, että kaikki on kunnossa.|The doctor stated that everything is fine.
+toteuttaa|v|1: toteutan|carry out, realise|B1|Toteutin unelmani.|I made my dream come true.
+toteutua|v|1: toteutuu|come true, be realised|B1|Toivottavasti suunnitelma toteutuu.|Hopefully the plan will come true.
+toivottavasti|adv||hopefully|A2|Toivottavasti nähdään pian.|Hopefully we'll see each other soon.
+tyytyä|v|1: tyydyn|settle for, be content with|B1|En tyydy vähempään.|I won't settle for less.
+unohtua|v|1: unohtuu|be forgotten|B1|Sateenvarjo unohtui taksiin.|The umbrella was left behind in the taxi.
+vaihdella|v|3: vaihtelee|vary|B1|Hinnat vaihtelevat paljon.|Prices vary a lot.
+vaihtelu|n|vaihtelun, vaihtelua|variation, change|B1|Vaihtelu virkistää.|A change is refreshing.
+valmistella|v|3: valmistelen|prepare (gradually)|B1|Valmistelemme juhlia.|We're preparing for the party.
+vapautua|v|1: vapaudun|be freed, become free|B1|Asunto vapautuu ensi kuussa.|The flat becomes free next month.
+varautua|v|1: varaudun|prepare for, be ready for|B1|Varaudu liukkaisiin keleihin.|Be prepared for slippery conditions.
+vierailla|v|3: vierailen|visit|B1|Vierailimme museossa.|We visited a museum.
+viivästyä|v|1: viivästyy|be delayed|B1|Päätös viivästyy.|The decision is delayed.
+välttää|v|1: vältän|avoid|B1|Vältä ruuhka-aikaa.|Avoid rush hour.
+yllättyä|v|1: yllätyn|be surprised|B1|Yllätyin, kuinka hyvin hän puhuu suomea.|I was surprised how well he speaks Finnish.
+ylittää|v|1: ylitän|cross; exceed|B1|Älä ylitä nopeusrajoitusta.|Don't exceed the speed limit.
+ylläpitää|v|1: ylläpidän|maintain|B1|Ylläpidän kielitaitoani lukemalla.|I maintain my language skills by reading.
+ärsyyntyä|v|1: ärsyynnyn|get irritated|B1|Ärsyynnyn, kun ihmiset myöhästelevät.|I get irritated when people are late.
+kokoelma|n|kokoelman, kokoelmaa|collection|B1|Museossa on hieno kokoelma.|The museum has a fine collection.
+kulttuurinen|adj|kulttuurisen, kulttuurista|cultural|B1|Kulttuuriset erot ovat mielenkiintoisia.|Cultural differences are interesting.
+laji|n|lajin, lajia|kind, type; sport|B1|Mikä on lempiurheilulajisi?|What is your favourite sport?
+lähde|n|lähteen, lähdettä|source; spring|B1|Mikä on tiedon lähde?|What is the source of the information?
+maisema|n|maiseman, maisemaa|landscape, scenery|B1|Järvimaisema on kaunis.|The lake landscape is beautiful.
+merkittävä|adj|merkittävän, merkittävää|significant|B1|Se on merkittävä muutos.|It's a significant change.
+näkökulma|n|näkökulman, näkökulmaa|point of view|B1|Katso asiaa toisesta näkökulmasta.|Look at the matter from another point of view.
+oppiminen|n|oppimisen, oppimista|learning|B1|Oppiminen vie aikaa.|Learning takes time.
+perhe-elämä|n|perhe-elämän, perhe-elämää|family life|B1|Vuorotyö vaikeuttaa perhe-elämää.|Shift work makes family life difficult.
+puute|n|puutteen, puutetta|lack, shortage|B1|Työvoiman puute on ongelma.|The labour shortage is a problem.
+raja|n|rajan, rajaa|border, limit|B1|Ajoimme Ruotsin rajalle.|We drove to the Swedish border.
+ratkaiseva|adj|ratkaisevan, ratkaisevaa|decisive|B1|Kielitaito oli ratkaiseva tekijä.|Language skills were the decisive factor.
+tekijä|n|tekijän, tekijää|factor; maker, author|B1|Sää on tärkeä tekijä.|The weather is an important factor.
+sisäinen|adj|sisäisen, sisäistä|internal|B1|Luin yrityksen sisäisen tiedotteen.|I read the company's internal bulletin.
+ulkoinen|adj|ulkoisen, ulkoista|external|B1|Ulkoinen ulkonäkö ei ole tärkein.|External appearance is not the most important thing.
+tehokas|adj|tehokkaan, tehokasta|effective, efficient|B1|Tämä on tehokas tapa oppia sanoja.|This is an effective way to learn words.
+toimiva|adj|toimivan, toimivaa|functional, working|B1|Meillä on toimiva ratkaisu.|We have a working solution.
+turvaton|adj|turvattoman, turvatonta|insecure, unsafe|B1|Tunsin oloni turvattomaksi.|I felt unsafe.
+varsinainen|adj|varsinaisen, varsinaista|actual, real|B1|Varsinainen ongelma on raha.|The actual problem is money.
+ylpeys|n|ylpeyden, ylpeyttä|pride|B1|Tunsin ylpeyttä.|I felt pride.
+yritteliäs|adj|yritteliään, yritteliästä|enterprising|B1|Hän on yritteliäs nuori mies.|He is an enterprising young man.
+ulkonäkö|n|ulkonäön, ulkonäköä|appearance, looks|B1|Ulkonäöllä ei ole väliä.|Looks don't matter.
+väliä|phr||(ei ole väliä) it doesn't matter|B1|Ei ole väliä, kumpi.|It doesn't matter which.
+tarkoituksella|adv||on purpose|B1|En tehnyt sitä tarkoituksella.|I didn't do it on purpose.
+vahingossa|adv||by accident|B1|Poistin tiedoston vahingossa.|I deleted the file by accident.
+sattumalta|adv||by chance|B1|Tapasimme sattumalta.|We met by chance.
+onneksi olkoon|phr||congratulations|A2|Onneksi olkoon uudesta työstä!|Congratulations on the new job!
+osanotto|n|osanoton, osanottoa|condolences|B1|Lähetin perheelle osanottoni.|I sent my condolences to the family.
+ottaa osaa|phr|1: otan|offer condolences; take part|B1|Otan osaa.|My condolences.
+tarjoilu|n|tarjoilun, tarjoilua|catering, serving|B1|Juhlissa on tarjoilua.|There will be refreshments at the party.
+ilmapiiri|n|ilmapiirin, ilmapiiriä|atmosphere|B1|Luokassa on hyvä ilmapiiri.|There's a good atmosphere in the class.
+tunnelma|n|tunnelman, tunnelmaa|mood, atmosphere|B1|Joulun tunnelma on ihana.|The Christmas atmosphere is lovely.
+mielipidekirjoitus|n|mielipidekirjoituksen, mielipidekirjoitusta|opinion piece|B1|Kirjoita mielipidekirjoitus lehteen.|Write an opinion piece for the paper.
+tiedustelu|n|tiedustelun, tiedustelua|enquiry|B1|Kiitos tiedustelustasi.|Thanks for your enquiry.
+tiedustella|v|3: tiedustelen|enquire|B1|Haluaisin tiedustella vapaita asuntoja.|I'd like to enquire about available flats.
+reklamoida|v|2: reklamoin|complain (about a product)|B1|Reklamoin kaupalle rikkinäisestä tuotteesta.|I complained to the shop about a broken product.
+pahoitella|v|3: pahoittelen|apologise, regret|B1|Pahoittelemme viivästystä.|We apologise for the delay.
+pahoittelu|n|pahoittelun, pahoittelua|apology|B1|Otamme vastaan pahoittelusi.|We accept your apology.
+kiitollinen|adj|kiitollisen, kiitollista|grateful|B1|Olen kiitollinen avustasi.|I'm grateful for your help.
+asiallinen|adj|asiallisen, asiallista|appropriate, matter-of-fact|B1|Kirjoita asiallinen viesti.|Write an appropriate message.

@@ -1,0 +1,107 @@
+viranomainen|n|viranomaisen, viranomaista|authority, official body|B1|Ota yhteyttä viranomaiseen, jos et ymmärrä päätöstä.|Contact the authority if you don't understand the decision.
+virasto|n|viraston, virastoa|government office, agency|A2|Virasto on auki arkisin.|The office is open on weekdays.
+Kela|n|Kelan, Kelaa|Kela (social insurance institution)|A2|Hain Kelalta asumistukea.|I applied to Kela for housing allowance.
+Migri|n|Migrin, Migriä|Finnish Immigration Service (Maahanmuuttovirasto)|A2|Migri käsittelee oleskelulupahakemukset.|Migri processes residence permit applications.
+maahanmuuttovirasto|n|maahanmuuttoviraston, maahanmuuttovirastoa|Finnish Immigration Service|B1|Maahanmuuttovirasto lähetti päätöksen.|The Immigration Service sent the decision.
+verotoimisto|n|verotoimiston, verotoimistoa|tax office|B1|Kävin verotoimistossa.|I visited the tax office.
+vero|n|veron, veroa|tax|A2|Maksan veroa palkasta.|I pay tax on my salary.
+Verohallinto|n|Verohallinnon, Verohallintoa|Finnish Tax Administration (Vero)|B1|Verohallinto lähettää verokortin.|The Tax Administration sends the tax card.
+verokortti|n|verokortin, verokorttia|tax card|B1|Tilasin uuden verokortin OmaVerosta.|I ordered a new tax card from MyTax.
+veroprosentti|n|veroprosentin, veroprosenttia|tax rate|B1|Veroprosenttini on 18.|My tax rate is 18 per cent.
+veroilmoitus|n|veroilmoituksen, veroilmoitusta|tax return|B1|Tarkista esitäytetty veroilmoitus keväällä.|Check the pre-completed tax return in spring.
+veronpalautus|n|veronpalautuksen, veronpalautusta|tax refund|B1|Sain veronpalautusta 300 euroa.|I got a tax refund of 300 euros.
+jäännösvero|n|jäännösveron, jäännösveroa|back tax, residual tax|B1|Jouduin maksamaan jäännösveroa.|I had to pay back tax.
+arvonlisävero|n|arvonlisäveron, arvonlisäveroa|value added tax (VAT)|B1|Taksimatkoissa on arvonlisävero.|Taxi trips include VAT.
+vähennys|n|vähennyksen, vähennystä|deduction|B1|Matkakuluista saa vähennyksen.|You can get a deduction for travel expenses.
+DVV|n|DVV:n, DVV:tä|Digital and Population Data Services Agency|B1|Rekisteröidyin DVV:ssä.|I registered at the DVV.
+väestörekisteri|n|väestörekisterin, väestörekisteriä|population register|B1|Tietosi ovat väestörekisterissä.|Your data is in the population register.
+henkilötunnus|n|henkilötunnuksen, henkilötunnusta|personal identity code|A2|Kirjoita henkilötunnuksesi lomakkeeseen.|Write your personal identity code on the form.
+kotikunta|n|kotikunnan, kotikuntaa|municipality of residence|B1|Kotikuntani on Vantaa.|My municipality of residence is Vantaa.
+oleskelulupa|n|oleskeluluvan, oleskelulupaa|residence permit|A2|Hain jatko-oleskelulupaa.|I applied for an extended residence permit.
+oleskelulupakortti|n|oleskelulupakortin, oleskelulupakorttia|residence permit card|B1|Oleskelulupakortti tulee postissa.|The residence permit card comes in the post.
+jatkolupa|n|jatkoluvan, jatkolupaa|extended permit|B1|Jatkolupaa pitää hakea ennen kuin vanha lupa päättyy.|You must apply for an extended permit before the old one expires.
+pysyvä oleskelulupa|phr||permanent residence permit|B1|Neljän vuoden jälkeen voi hakea pysyvää oleskelulupaa.|After four years you can apply for a permanent residence permit.
+perhesiteen perusteella|phr||on the basis of family ties|B1|Hänen puolisonsa hakee lupaa perhesiteen perusteella.|His spouse is applying for a permit on the basis of family ties.
+perheenyhdistäminen|n|perheenyhdistämisen, perheenyhdistämistä|family reunification|B1|Perheenyhdistäminen voi kestää kuukausia.|Family reunification can take months.
+hakemus|n|hakemuksen, hakemusta|application|A2|Jätin hakemuksen verkossa.|I submitted the application online.
+hakija|n|hakijan, hakijaa|applicant|B1|Hakijan pitää käydä tunnistautumassa.|The applicant must go and verify their identity.
+hakea|v|1: haen|apply for|A2|Haen Kelalta tukea.|I'm applying to Kela for support.
+käsittely|n|käsittelyn, käsittelyä|processing|B1|Hakemus on vielä käsittelyssä.|The application is still being processed.
+käsittelyaika|n|käsittelyajan, käsittelyaikaa|processing time|B1|Käsittelyaika on noin kolme kuukautta.|The processing time is about three months.
+päätös|n|päätöksen, päätöstä|decision|A2|Odotan Migrin päätöstä.|I'm waiting for Migri's decision.
+myönteinen|adj|myönteisen, myönteistä|positive, favourable|B1|Sain myönteisen päätöksen!|I got a positive decision!
+kielteinen|adj|kielteisen, kielteistä|negative, unfavourable|B1|Kielteisestä päätöksestä voi valittaa.|You can appeal a negative decision.
+valittaa|v|1: valitan|appeal; complain|B1|Valitin päätöksestä hallinto-oikeuteen.|I appealed the decision to the administrative court.
+valitus|n|valituksen, valitusta|appeal; complaint|B1|Valitus pitää tehdä 30 päivän kuluessa.|The appeal must be made within 30 days.
+liite|n|liitteen, liitettä|attachment, appendix|B1|Lisää hakemukseen tarvittavat liitteet.|Add the necessary attachments to the application.
+asiakirja|n|asiakirjan, asiakirjaa|document|B1|Tuo kaikki asiakirjat mukanasi.|Bring all the documents with you.
+dokumentti|n|dokumentin, dokumenttia|document; documentary|A2|Skannasin dokumentit.|I scanned the documents.
+todistus|n|todistuksen, todistusta|certificate|A2|Tarvitsen todistuksen palkasta.|I need a certificate of my salary.
+vihkitodistus|n|vihkitodistuksen, vihkitodistusta|marriage certificate|B1|Vihkitodistus pitää laillistaa.|The marriage certificate must be legalised.
+laillistaa|v|1: laillistan|legalise (a document)|B1|Asiakirja laillistettiin suurlähetystössä.|The document was legalised at the embassy.
+käännös|n|käännöksen, käännöstä|translation|B1|Tarvitsen virallisen käännöksen.|I need an official translation.
+passi|n|passin, passia|passport|A1|Muista ottaa passi mukaan.|Remember to take your passport.
+henkilökortti|n|henkilökortin, henkilökorttia|identity card|A2|Henkilökortti haetaan poliisilta.|The ID card is applied for from the police.
+henkilöllisyystodistus|n|henkilöllisyystodistuksen, henkilöllisyystodistusta|proof of identity|B1|Ota mukaan henkilöllisyystodistus.|Bring proof of identity.
+passikuva|n|passikuvan, passikuvaa|passport photo|A2|Otin passikuvan valokuvaamossa.|I had a passport photo taken at a photo studio.
+tunnistautua|v|1: tunnistaudun|verify one's identity|B1|Kävin tunnistautumassa VFS:n palvelupisteessä.|I went to verify my identity at the VFS service point.
+tunnistautuminen|n|tunnistautumisen, tunnistautumista|identity verification|B1|Tunnistautuminen tehdään pankkitunnuksilla.|Identity verification is done with online banking credentials.
+suurlähetystö|n|suurlähetystön, suurlähetystöä|embassy|B1|Kävin Suomen suurlähetystössä.|I visited the Finnish embassy.
+viisumi|n|viisumin, viisumia|visa|A2|Tarvitsetko viisumin Suomeen?|Do you need a visa for Finland?
+toimeentulo|n|toimeentulon, toimeentuloa|livelihood, sufficient income|B1|Perheen toimeentulo pitää olla turvattu.|The family's livelihood must be secured.
+toimeentulovaatimus|n|toimeentulovaatimuksen, toimeentulovaatimusta|income requirement|B1|Toimeentulovaatimus koskee perheenjäseniä.|The income requirement applies to family members.
+kansalaisuushakemus|n|kansalaisuushakemuksen, kansalaisuushakemusta|citizenship application|B1|Kansalaisuushakemukseen tarvitaan kielitodistus.|A citizenship application needs a language certificate.
+kielitodistus|n|kielitodistuksen, kielitodistusta|language certificate|B1|YKI-testistä saa kielitodistuksen.|You get a language certificate from the YKI test.
+YKI-testi|n|YKI-testin, YKI-testiä|National Certificate of Language Proficiency test|A2|Ilmoittauduin YKI-testiin.|I registered for the YKI test.
+kotoutuminen|n|kotoutumisen, kotoutumista|integration|B1|Kieli on kotoutumisen avain.|Language is the key to integration.
+kotoutumiskoulutus|n|kotoutumiskoulutuksen, kotoutumiskoulutusta|integration training|B1|Kotoutumiskoulutus sisältää suomen kieltä.|Integration training includes Finnish language.
+etuus|n|etuuden, etuutta|benefit|B1|Kelan etuuksia voi hakea verkossa.|Kela benefits can be applied for online.
+tuki|n|tuen, tukea|support, allowance|A2|Sain Kelasta tukea.|I got support from Kela.
+asumistuki|n|asumistuen, asumistukea|housing allowance|B1|Asumistuki voidaan maksaa suoraan vuokranantajalle.|The housing allowance can be paid directly to the landlord.
+lapsilisä|n|lapsilisän, lapsilisää|child benefit|B1|Lapsilisä maksetaan joka kuukausi.|Child benefit is paid every month.
+työttömyysetuus|n|työttömyysetuuden, työttömyysetuutta|unemployment benefit|B1|Haen työttömyysetuutta Kelalta.|I'm applying to Kela for unemployment benefit.
+toimeentulotuki|n|toimeentulotuen, toimeentulotukea|social assistance|B1|Toimeentulotuki on viimesijainen etuus.|Social assistance is a last-resort benefit.
+sairauspäiväraha|n|sairauspäivärahan, sairauspäivärahaa|sickness allowance|B1|Hain sairauspäivärahaa.|I applied for sickness allowance.
+vanhempainvapaa|n|vanhempainvapaan, vanhempainvapaata|parental leave|B1|Isät pitävät nykyään enemmän vanhempainvapaata.|Fathers take more parental leave nowadays.
+Kela-kortti|n|Kela-kortin, Kela-korttia|Kela card (health insurance card)|A2|Näytä Kela-kortti apteekissa.|Show your Kela card at the pharmacy.
+korvaus|n|korvauksen, korvausta|compensation, reimbursement|B1|Sain korvausta lääkekuluista.|I got reimbursement for medicine costs.
+oikeus|n|oikeuden, oikeutta|right; court; justice|B1|Sinulla on oikeus tulkkiin.|You have the right to an interpreter.
+velvollisuus|n|velvollisuuden, velvollisuutta|duty, obligation|B1|Veronmaksu on kansalaisen velvollisuus.|Paying taxes is a citizen's duty.
+tulkki|n|tulkin, tulkkia|interpreter|B1|Lääkärissä oli bengalin tulkki.|There was a Bengali interpreter at the doctor's.
+lomake|n|lomakkeen, lomaketta|form|A2|Täytä lomake huolellisesti.|Fill in the form carefully.
+täyttää|v|1: täytän|fill in; fill; turn (age)|A2|Täytin hakemuslomakkeen.|I filled in the application form.
+allekirjoittaa|v|1: allekirjoitan|sign|B1|Allekirjoita paperi tähän.|Sign the paper here.
+allekirjoitus|n|allekirjoituksen, allekirjoitusta|signature|B1|Tarvitsemme vielä allekirjoituksesi.|We still need your signature.
+ilmoittaa|v|1: ilmoitan|announce, report, notify|A2|Ilmoita muutoksista Kelalle.|Report changes to Kela.
+ilmoitus|n|ilmoituksen, ilmoitusta|notice, announcement; ad|A2|Sain ilmoituksen sähköpostiin.|I got a notification by email.
+ilmoittautua|v|1: ilmoittaudun|register, sign up|A2|Ilmoittauduin kurssille.|I signed up for the course.
+rekisteröidä|v|2: rekisteröin|register|B1|Yritys pitää rekisteröidä kaupparekisteriin.|The company must be registered in the trade register.
+tarkistaa|v|1: tarkistan|check|A2|Tarkista tiedot ennen lähettämistä.|Check the information before sending.
+voimassa|adv||valid, in force|B1|Passini on voimassa vuoteen 2030.|My passport is valid until 2030.
+vanhentua|v|1: vanhenee|expire; get old|B1|Oleskelulupa vanhenee kesäkuussa.|The residence permit expires in June.
+uusia|v|1: uusin|renew|B1|Minun pitää uusia passini.|I need to renew my passport.
+asioida|v|2: asioin|do one's business (at an office)|B1|Voit asioida Kelassa myös verkossa.|You can also deal with Kela online.
+asiointi|n|asioinnin, asiointia|transacting, dealing (with an office)|B1|Sähköinen asiointi säästää aikaa.|Online services save time.
+palvelupiste|n|palvelupisteen, palvelupistettä|service point|B1|Kelan palvelupiste on Tikkurilassa.|Kela's service point is in Tikkurila.
+vuoronumero|n|vuoronumeron, vuoronumeroa|queue number|B1|Ota vuoronumero automaatista.|Take a queue number from the machine.
+jono|n|jonon, jonoa|queue|A2|Jono oli pitkä.|The queue was long.
+jonottaa|v|1: jonotan|queue|A2|Jonotin tunnin.|I queued for an hour.
+virkailija|n|virkailijan, virkailijaa|official, clerk|B1|Virkailija neuvoi minua ystävällisesti.|The clerk advised me kindly.
+sähköinen|adj|sähköisen, sähköistä|electronic|B1|Hakemus tehdään sähköisesti.|The application is made electronically.
+verkossa|adv||online|A2|Voit varata ajan verkossa.|You can book an appointment online.
+asiakasnumero|n|asiakasnumeron, asiakasnumeroa|customer number|B1|Kerro asiakasnumerosi puhelimessa.|Tell your customer number on the phone.
+laki|n|lain, lakia|law|B1|Laki muuttuu ensi vuonna.|The law changes next year.
+laillinen|adj|laillisen, laillista|legal, lawful|B1|Onko tämä laillista?|Is this legal?
+laiton|adj|laittoman, laitonta|illegal|B1|Pimeä työ on laitonta.|Undeclared work is illegal.
+sääntö|n|säännön, sääntöä|rule|A2|Kaikkien pitää noudattaa sääntöjä.|Everyone must follow the rules.
+noudattaa|v|1: noudatan|follow, comply with|B1|Noudata viranomaisten ohjeita.|Follow the authorities' instructions.
+ohje|n|ohjeen, ohjetta|instruction|A2|Lue ohjeet ensin.|Read the instructions first.
+vaatimus|n|vaatimuksen, vaatimusta|requirement|B1|Täytätkö kaikki vaatimukset?|Do you meet all the requirements?
+edellytys|n|edellytyksen, edellytystä|prerequisite, condition|B1|Kielitaito on kansalaisuuden edellytys.|Language skills are a condition for citizenship.
+peruste|n|perusteen, perustetta|grounds, basis|B1|Millä perusteella hakemus hylättiin?|On what grounds was the application rejected?
+hylätä|v|4: hylkään|reject|B1|Hakemus hylättiin.|The application was rejected.
+hyväksyä|v|1: hyväksyn|approve, accept|B1|Hakemuksesi on hyväksytty.|Your application has been approved.
+myöntää|v|1: myönnän|grant; admit|B1|Kela myönsi minulle tuen.|Kela granted me the support.
+maksuton|adj|maksuttoman, maksutonta|free of charge|B1|Palvelu on maksuton.|The service is free of charge.
+maksullinen|adj|maksullisen, maksullista|subject to a charge|B1|Hakemus on maksullinen.|There is a fee for the application.
+käsittelymaksu|n|käsittelymaksun, käsittelymaksua|processing fee|B1|Käsittelymaksu maksetaan hakemuksen yhteydessä.|The processing fee is paid with the application.

@@ -1,0 +1,84 @@
+tuttava|n|tuttavan, tuttavaa|acquaintance|B1|Hän on vanha tuttava.|He's an old acquaintance.
+häämatka|n|häämatkan, häämatkaa|honeymoon|B1|Häämatka suuntautui Turkkiin.|The honeymoon was to Turkey.
+kenttä|n|kentän, kenttää|field, pitch|A2|Pelaamme kentällä.|We play on the pitch.
+rata|n|radan, rataa|track, course|B1|Juoksen radalla.|I run on the track.
+kauppias|n|kauppiaan, kauppiasta|shopkeeper, merchant|B1|Kauppias tilasi lisää tavaraa.|The shopkeeper ordered more goods.
+muusikko|n|muusikon, muusikkoa|musician|B1|Hän on tunnettu muusikko.|He's a well-known musician.
+taiteilija|n|taiteilijan, taiteilijaa|artist|B1|Taiteilija maalaa maisemia.|The artist paints landscapes.
+lentäjä|n|lentäjän, lentäjää|pilot|A2|Poikani haluaa lentäjäksi.|My son wants to be a pilot.
+palomies|n|palomiehen, palomiestä|firefighter|A2|Palomiehet sammuttivat palon.|The firefighters put out the fire.
+sotilas|n|sotilaan, sotilasta|soldier|B1|Sotilaat marssivat.|The soldiers marched.
+pappi|n|papin, pappia|priest|B1|Pappi vihki parin kirkossa.|The priest married the couple in church.
+imaami|n|imaamin, imaamia|imam|B1|Imaami piti perjantaisaarnan.|The imam gave the Friday sermon.
+maanviljelijä|n|maanviljelijän, maanviljelijää|farmer|B1|Isoisä oli maanviljelijä.|Grandfather was a farmer.
+kampaaja|n|kampaajan, kampaajaa|hairdresser|A2|Kampaaja leikkasi hiukseni.|The hairdresser cut my hair.
+leipuri|n|leipurin, leipuria|baker|B1|Leipuri aloittaa työt aamuneljältä.|The baker starts work at four in the morning.
+mekaanikko|n|mekaanikon, mekaanikkoa|mechanic|B1|Mekaanikko korjasi jarrut.|The mechanic fixed the brakes.
+sähköasentaja|n|sähköasentajan, sähköasentajaa|electrician|B1|Tarvitsemme sähköasentajan.|We need an electrician.
+putkimies|n|putkimiehen, putkimiestä|plumber|B1|Putkimies korjasi hanan.|The plumber fixed the tap.
+kirjanpitäjä|n|kirjanpitäjän, kirjanpitäjää|accountant, bookkeeper|B1|Kirjanpitäjä hoitaa yrityksen verot.|The bookkeeper handles the company's taxes.
+lakimies|n|lakimiehen, lakimiestä|lawyer|B1|Kysyin neuvoa lakimieheltä.|I asked a lawyer for advice.
+lääketiede|n|lääketieteen, lääketiedettä|medicine (science)|B1|Hän opiskelee lääketiedettä.|She studies medicine.
+voileipä|n|voileivän, voileipää|sandwich|A1|Teen voileivän.|I'll make a sandwich.
+leipäkone|n|leipäkoneen, leipäkonetta|bread maker|B1|Leivon leipää leipäkoneella.|I bake bread with a bread maker.
+leivänpaahdin|n|leivänpaahtimen, leivänpaahdinta|toaster|B1|Leivänpaahdin on rikki.|The toaster is broken.
+pannukakku|n|pannukakun, pannukakkua|oven pancake|A2|Torstaina on pannukakkua.|On Thursday there's oven pancake.
+lettu|n|letun, lettua|crêpe-style pancake|A2|Lapset rakastavat lettuja.|The children love pancakes.
+vohveli|n|vohvelin, vohvelia|waffle|A2|Söimme vohveleita kermavaahdon kanssa.|We ate waffles with whipped cream.
+munakas|n|munakkaan, munakasta|omelette|A2|Teen aamiaiseksi munakkaan.|I'll make an omelette for breakfast.
+karjalanpiirakka|n|karjalanpiirakan, karjalanpiirakkaa|Karelian pasty|B1|Karjalanpiirakka syödään munavoin kanssa.|Karelian pasty is eaten with egg butter.
+piirakka|n|piirakan, piirakkaa|pie|A2|Leivoin omenapiirakan.|I baked an apple pie.
+pizza|n|pizzan, pizzaa|pizza|A1|Tilataanko pizzaa?|Shall we order pizza?
+hampurilainen|n|hampurilaisen, hampurilaista|hamburger|A1|Hän söi hampurilaisen.|He ate a hamburger.
+ranskalaiset|n|ranskalaisten, ranskalaisia|French fries|A1|Otan ranskalaiset.|I'll have fries.
+kebab|n|kebabin, kebabia|kebab|A2|Taksikuskit syövät usein kebabia yöllä.|Taxi drivers often eat kebab at night.
+nuudelit|n|nuudelien, nuudeleita|noodles|A2|Nuudelit ovat nopea ruoka.|Noodles are a quick meal.
+curry|n|curryn, currya|curry|A2|Vaimoni tekee parasta currya.|My wife makes the best curry.
+chili|n|chilin, chiliä|chilli|A2|Laita vähemmän chiliä.|Put in less chilli.
+inkivääri|n|inkiväärin, inkivääriä|ginger|B1|Inkivääritee auttaa flunssaan.|Ginger tea helps with a cold.
+kaneli|n|kanelin, kanelia|cinnamon|A2|Korvapuusteissa on kanelia.|Cinnamon rolls contain cinnamon.
+kardemumma|n|kardemumman, kardemummaa|cardamom|B1|Pullaan laitetaan kardemummaa.|Cardamom is put in sweet buns.
+korianteri|n|korianterin, korianteria|coriander|B1|Ripottele päälle korianteria.|Sprinkle coriander on top.
+kikherne|n|kikherneen, kikhernettä|chickpea|B1|Teen kikhernecurrya.|I'm making chickpea curry.
+parsakaali|n|parsakaalin, parsakaalia|broccoli|B1|Lapset eivät pidä parsakaalista.|The children don't like broccoli.
+kukkakaali|n|kukkakaalin, kukkakaalia|cauliflower|B1|Kukkakaali sopii curryyn.|Cauliflower goes well in curry.
+pinaatti|n|pinaatin, pinaattia|spinach|B1|Pinaattiletut ovat suomalainen klassikko.|Spinach pancakes are a Finnish classic.
+avokado|n|avokadon, avokadoa|avocado|A2|Avokado on kypsä.|The avocado is ripe.
+ananas|n|ananaksen, ananasta|pineapple|A2|Pizzassa on ananasta.|There's pineapple on the pizza.
+meloni|n|melonin, melonia|melon|A2|Vesimeloni on kesän herkku.|Watermelon is a summer treat.
+kirsikka|n|kirsikan, kirsikkaa|cherry|A2|Kirsikat ovat makeita.|The cherries are sweet.
+vadelma|n|vadelman, vadelmaa|raspberry|A2|Poimin vadelmia.|I'm picking raspberries.
+herukka|n|herukan, herukkaa|currant|B1|Mustaherukkamehu on terveellistä.|Blackcurrant juice is healthy.
+karpalo|n|karpalon, karpaloa|cranberry|B1|Karpalot kasvavat suolla.|Cranberries grow in bogs.
+hilla|n|hillan, hillaa|cloudberry|B1|Hilla on Lapin kultaa.|Cloudberry is the gold of Lapland.
+tilli|n|tillin, tilliä|dill|B1|Perunoiden päälle laitetaan tilliä.|Dill is put on the potatoes.
+persilja|n|persiljan, persiljaa|parsley|B1|Koristele persiljalla.|Garnish with parsley.
+nakki|n|nakin, nakkia|frankfurter|A2|Lapset syövät nakkeja.|The children eat frankfurters.
+kalkkuna|n|kalkkunan, kalkkunaa|turkey (meat)|B1|Kalkkunaleike on vähärasvaista.|Turkey cold cuts are low-fat.
+tonnikala|n|tonnikalan, tonnikalaa|tuna|A2|Teen tonnikalasalaattia.|I'm making tuna salad.
+lohikeitto|n|lohikeiton, lohikeittoa|salmon soup|A2|Lohikeitto on suomalainen herkku.|Salmon soup is a Finnish delicacy.
+näkkileipä|n|näkkileivän, näkkileipää|crispbread|A2|Syön näkkileipää juuston kanssa.|I eat crispbread with cheese.
+sämpylä|n|sämpylän, sämpylää|bread roll|A2|Ostin tuoreita sämpylöitä.|I bought fresh rolls.
+munkki|n|munkin, munkkia|doughnut|A2|Vappuna syödään munkkeja.|On May Day people eat doughnuts.
+korvapuusti|n|korvapuustin, korvapuustia|cinnamon roll|A2|Kahvin kanssa korvapuusti!|A cinnamon roll with coffee!
+piparkakku|n|piparkakun, piparkakkua|gingerbread biscuit|A2|Jouluna leivotaan piparkakkuja.|At Christmas people bake gingerbread biscuits.
+glögi|n|glögin, glögiä|mulled drink|B1|Juomme alkoholitonta glögiä.|We drink alcohol-free mulled drink.
+kaakao|n|kaakaon, kaakaota|cocoa, hot chocolate|A2|Lapset juovat kaakaota.|The children drink hot chocolate.
+energiajuoma|n|energiajuoman, energiajuomaa|energy drink|B1|Älä juo liikaa energiajuomia.|Don't drink too many energy drinks.
+kivennäisvesi|n|kivennäisveden, kivennäisvettä|mineral water|B1|Otan pullon kivennäisvettä.|I'll take a bottle of mineral water.
+vappu|n|vapun, vappua|May Day|A2|Vappuna on paljon ihmisiä ulkona.|There are lots of people outside on May Day.
+sima|n|siman, simaa|mead (May Day drink)|B1|Vappuna juodaan simaa.|On May Day people drink sima.
+mämmi|n|mämmin, mämmiä|Easter rye pudding|B1|Mämmi on outoa mutta hyvää.|Mämmi is strange but good.
+rosolli|n|rosollin, rosollia|beetroot salad|B1|Rosolli kuuluu joulupöytään.|Beetroot salad belongs on the Christmas table.
+punajuuri|n|punajuuren, punajuurta|beetroot|B1|Punajuuri värjää kädet.|Beetroot stains your hands.
+lanttu|n|lantun, lanttua|swede (rutabaga)|B1|Lanttulaatikko on jouluruokaa.|Swede casserole is Christmas food.
+riisipuuro|n|riisipuuron, riisipuuroa|rice porridge|A2|Jouluaamuna syödään riisipuuroa.|On Christmas morning people eat rice porridge.
+kaurapuuro|n|kaurapuuron, kaurapuuroa|oatmeal|A2|Kaurapuuro pitää nälän poissa.|Oatmeal keeps hunger away.
+leikkele|n|leikkeleen, leikkelettä|cold cut|B1|Leivän päälle laitetaan leikkelettä.|Cold cuts are put on bread.
+levite|n|levitteen, levitettä|spread (margarine)|B1|Käytän kasvirasvalevitettä.|I use a vegetable spread.
+maustekurkku|n|maustekurkun, maustekurkkua|pickled cucumber|B1|Hampurilaisessa on maustekurkkua.|There's pickled cucumber in the burger.
+ketsuppi|n|ketsupin, ketsuppia|ketchup|A2|Lisää ketsuppia ranskalaisille.|Add ketchup to the fries.
+sinappi|n|sinapin, sinappia|mustard|A2|Makkara ja sinappi kuuluvat yhteen.|Sausage and mustard go together.
+majoneesi|n|majoneesin, majoneesia|mayonnaise|B1|Ilman majoneesia, kiitos.|Without mayonnaise, please.
+gluteeniton|adj|gluteenittoman, gluteenitonta|gluten-free|B1|Onko teillä gluteenitonta leipää?|Do you have gluten-free bread?
+laktoositon|adj|laktoosittoman, laktoositonta|lactose-free|B1|Ostan laktoositonta maitoa.|I buy lactose-free milk.

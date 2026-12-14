@@ -1,0 +1,75 @@
+ainoa|adj|ainoan, ainoaa|only, sole|A2|Hän on ainoa lapsi.|He's an only child.
+esimerkki|n|esimerkin, esimerkkiä|example|A2|Anna esimerkki.|Give an example.
+kauan|adv||(for) a long time|A2|Odotin kauan.|I waited a long time.
+kauemmin|adv||longer|B1|Matka kesti kauemmin kuin luulin.|The trip took longer than I thought.
+kesken|adv||unfinished; in the middle|B1|Työ on vielä kesken.|The work is still unfinished.
+puhe|n|puheen, puhetta|speech, talk|A2|Presidentti piti puheen.|The president gave a speech.
+vastaan|postp||against; to meet|A2|Tulen sinua vastaan asemalle.|I'll come to meet you at the station.
+yhä|adv||still; increasingly|B1|Sataa yhä.|It's still raining.
+yli|postp||over, across; more than|A2|Kävelin sillan yli.|I walked across the bridge.
+läpi|postp||through|A2|Juna kulkee tunnelin läpi.|The train goes through a tunnel.
+poikki|postp||across; broken off|B1|Kävelin kadun poikki.|I walked across the street.
+pitkin|postp||along|B1|Kävelimme rantaa pitkin.|We walked along the shore.
+vastapäätä|postp||opposite|A2|Kauppa on pankin vastapäätä.|The shop is opposite the bank.
+ohi|postp||past, by|A2|Ajoin talon ohi.|I drove past the house.
+kohti|postp||towards|B1|Ajoimme kohti pohjoista.|We drove towards the north.
+kuluttua|postp||after (time), in|B1|Tunnin kuluttua olemme perillä.|In an hour we'll be there.
+tilalle|postp||in place of|B1|Ostin vanhan tilalle uuden.|I bought a new one to replace the old one.
+yhteydessä|postp||in connection with|B1|Maksu suoritetaan hakemuksen yhteydessä.|The payment is made with the application.
+perusteella|postp||on the basis of|B1|Lupa myönnetään työn perusteella.|The permit is granted on the basis of work.
+avulla|postp||with the help of|B1|Opin suomea sovelluksen avulla.|I learn Finnish with the help of an app.
+ansiosta|postp||thanks to|B1|Opettajan ansiosta läpäisin kokeen.|Thanks to the teacher I passed the test.
+suhteen|postp||regarding|B1|Työn suhteen kaikki on hyvin.|Regarding work, everything is fine.
+kohtaan|postp||towards (attitude)|B1|Hän on ystävällinen kaikkia kohtaan.|He is friendly towards everyone.
+välillä|postp||between; sometimes|B1|Helsingin ja Tampereen välillä kulkee juna.|A train runs between Helsinki and Tampere.
+joukossa|postp||among|B1|Asiakkaiden joukossa oli turisteja.|There were tourists among the customers.
+alle|postp||under (motion)|A2|Kissa meni sängyn alle.|The cat went under the bed.
+päälle|postp||onto|A2|Laita kansi kattilan päälle.|Put the lid on the pot.
+viereen|postp||next to (motion)|A2|Istu minun viereeni.|Sit next to me.
+eteen|postp||in front of (motion)|A2|Aja oven eteen.|Drive up to the door.
+taakse|postp||behind (motion)|A2|Pysäköi talon taakse.|Park behind the house.
+alta|postp||from under|B1|Löysin avaimet sohvan alta.|I found the keys under the sofa.
+päältä|postp||from on top of|B1|Ota kirja pöydän päältä.|Take the book from the table.
+luo|postp||to (a person)|B1|Menen lääkärin luo.|I'm going to the doctor's.
+mukana|adv||along, with (one)|A2|Onko passi mukana?|Do you have your passport with you?
+mukaan|adv||along (motion)|A2|Ota sateenvarjo mukaan.|Take an umbrella along.
+ympäri|postp||around|B1|Ajoimme järven ympäri.|We drove around the lake.
+kauemmas|adv||further away|B1|Muutimme kauemmas keskustasta.|We moved further from the centre.
+lähemmäs|adv||closer|B1|Tule lähemmäs.|Come closer.
+lähelle|adv||(to) near|A2|Muutimme lähelle koulua.|We moved near the school.
+kauas|adv||(to) far away|A2|Älä mene liian kauas.|Don't go too far.
+kaukaa|adv||from far away|B1|Hän tuli kaukaa.|He came from far away.
+läheltä|adv||from nearby|B1|Ostin leipää läheltä.|I bought bread nearby.
+muualla|adv||elsewhere|B1|Asuin ennen muualla.|I used to live elsewhere.
+muualle|adv||(to) elsewhere|B1|Menemme muualle syömään.|We'll go elsewhere to eat.
+jossain|adv||somewhere|A2|Avaimet ovat jossain täällä.|The keys are somewhere here.
+jonnekin|adv||(to) somewhere|B1|Haluan matkustaa jonnekin lämpimään.|I want to travel somewhere warm.
+missään|adv||anywhere (negative)|B1|En ole käynyt missään tänä vuonna.|I haven't been anywhere this year.
+kaikkialla|adv||everywhere|B1|Lunta on kaikkialla.|There's snow everywhere.
+joka|pron|jonka, jota|which, who (relative)|A2|Mies, joka asuu täällä, on lääkäri.|The man who lives here is a doctor.
+mikä|pron|minkä, mitä|which (relative)|B1|Hän tuli ajoissa, mikä oli yllätys.|He came on time, which was a surprise.
+kumpikin|pron|kummankin, kumpaakin|each (of two), both|B1|Kumpikin lapsi sai lahjan.|Each child got a present.
+kumpikaan|pron|kummankaan, kumpaakaan|neither, either (negative)|B1|En pidä kummastakaan.|I don't like either of them.
+toinen toisiaan|phr||one another|B1|He auttavat toinen toisiaan.|They help one another.
+toisiaan|pron||each other|B1|He rakastavat toisiaan.|They love each other.
+itsestään|adv||by itself|B1|Ovi aukesi itsestään.|The door opened by itself.
+muutenkin|adv||anyway, in any case|B1|Olin muutenkin menossa sinne.|I was going there anyway.
+edes|adv||even (negative)|B1|En edes tiennyt sitä.|I didn't even know that.
+jopa|adv||even|B1|Jopa lapset ymmärsivät.|Even the children understood.
+vasta|adv||only (not until)|B1|Tulin kotiin vasta yöllä.|I only came home at night.
+enää|adv||(not) any more|A2|En asu siellä enää.|I don't live there any more.
+yhtä|adv||equally, as|A2|Olen yhtä pitkä kuin veljeni.|I'm as tall as my brother.
+yhtään|adv||at all (negative)|B1|En ole yhtään väsynyt.|I'm not at all tired.
+ihan|adv||quite, totally|A2|Olen ihan väsynyt.|I'm totally tired.
+aivan|adv||quite, completely|A2|Aivan oikein!|Quite right!
+täysin|adv||completely|B1|Olen täysin samaa mieltä.|I completely agree.
+lähinnä|adv||mostly|B1|Ajan lähinnä Vantaalla.|I drive mostly in Vantaa.
+hieman|adv||slightly|B1|Olen hieman myöhässä.|I'm slightly late.
+vähän|adv||a bit|A1|Odota vähän.|Wait a bit.
+hiukan|adv||a little|B1|Kahvi on hiukan kylmää.|The coffee is a little cold.
+melkoisen|adv||quite|B1|Se oli melkoisen kallis.|It was quite expensive.
+kovin|adv||very (often negative)|B1|En ole kovin nälkäinen.|I'm not very hungry.
+niin kuin|phr||as, like|A2|Tee niin kuin minä.|Do as I do.
+samoin kuin|phr||as well as, just like|B1|Samoin kuin ennenkin, tulin ajoissa.|Just like before, I came on time.
+sekä … että|konj||both … and|B1|Puhun sekä englantia että bengalia.|I speak both English and Bengali.
+vai niin|phr||is that so, I see|B1|Vai niin, en tiennyt.|I see, I didn't know.

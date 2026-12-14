@@ -1,0 +1,113 @@
+hyvä|adj|hyvän, hyvää|good|A1|Tämä on hyvä kirja.|This is a good book.
+huono|adj|huonon, huonoa|bad, poor|A1|Sää on huono.|The weather is bad.
+paha|adj|pahan, pahaa|bad, evil|A2|Minulla on paha olo.|I feel sick.
+parempi|adj|paremman, parempaa|better|A1|Tämä on parempi vaihtoehto.|This is a better option.
+paras|adj|parhaan, parasta|best|A1|Olet paras!|You're the best!
+huonompi|adj|huonomman, huonompaa|worse|A2|Sää on huonompi kuin eilen.|The weather is worse than yesterday.
+uusi|adj|uuden, uutta|new|A1|Ostin uuden puhelimen.|I bought a new phone.
+vanha|adj|vanhan, vanhaa|old|A1|Auto on vanha.|The car is old.
+nuorempi|adj|nuoremman, nuorempaa|younger|A2|Siskoni on minua nuorempi.|My sister is younger than me.
+vanhempi|adj|vanhemman, vanhempaa|older|A2|Veljeni on kaksi vuotta vanhempi.|My brother is two years older.
+oikea|adj|oikean, oikeaa|correct, real|A1|Se on oikea vastaus.|That's the right answer.
+väärä|adj|väärän, väärää|wrong|A1|Menin väärään bussiin.|I took the wrong bus.
+tärkeä|adj|tärkeän, tärkeää|important|A1|Tämä on tärkeä asia.|This is an important matter.
+mahdollinen|adj|mahdollisen, mahdollista|possible|A2|Onko se mahdollista?|Is it possible?
+mahdoton|adj|mahdottoman, mahdotonta|impossible|B1|Se on mahdotonta.|That's impossible.
+valmis|adj|valmiin, valmista|ready, finished|A1|Oletko valmis?|Are you ready?
+vapaa|adj|vapaan, vapaata|free; vacant|A1|Onko tämä taksi vapaa?|Is this taxi free?
+varattu|adj|varatun, varattua|reserved, occupied|A2|Tämä paikka on varattu.|This seat is taken.
+ilmainen|adj|ilmaisen, ilmaista|free (of charge)|A1|Pääsy on ilmainen.|Entry is free.
+avoin|adj|avoimen, avointa|open|B1|Hän on avoin ihminen.|She is an open person.
+yksinkertainen|adj|yksinkertaisen, yksinkertaista|simple|B1|Ratkaisu on yksinkertainen.|The solution is simple.
+monimutkainen|adj|monimutkaisen, monimutkaista|complicated|B1|Lomake on monimutkainen.|The form is complicated.
+selkeä|adj|selkeän, selkeää|clear|B1|Ohjeet ovat selkeät.|The instructions are clear.
+epäselvä|adj|epäselvän, epäselvää|unclear|B1|Tämä kohta on epäselvä.|This part is unclear.
+tarkka|adj|tarkan, tarkkaa|exact, precise; careful|B1|Ole tarkka rahan kanssa.|Be careful with money.
+huolellinen|adj|huolellisen, huolellista|careful|B1|Hän on huolellinen kuljettaja.|He is a careful driver.
+varovainen|adj|varovaisen, varovaista|cautious|B1|Ole varovainen, tie on liukas.|Be careful, the road is slippery.
+tavallinen|adj|tavallisen, tavallista|ordinary, usual|A2|Se oli tavallinen päivä.|It was an ordinary day.
+normaali|adj|normaalin, normaalia|normal|A2|Kaikki on normaalia.|Everything is normal.
+outo|adj|oudon, outoa|strange, weird|A2|Kuulin oudon äänen.|I heard a strange sound.
+erikoinen|adj|erikoisen, erikoista|special, unusual|B1|Tämä on erikoinen ruoka.|This is an unusual dish.
+erityinen|adj|erityisen, erityistä|special, particular|B1|Onko sinulla erityisiä toiveita?|Do you have any special requests?
+yleinen|adj|yleisen, yleistä|common, general; public|B1|Se on yleinen virhe.|That's a common mistake.
+harvinainen|adj|harvinaisen, harvinaista|rare|B1|Lumi on harvinaista lokakuussa.|Snow is rare in October.
+tuttu|adj|tutun, tuttua|familiar|A2|Tämä paikka näyttää tutulta.|This place looks familiar.
+vieras|adj|vieraan, vierasta|foreign, unfamiliar|B1|Suomi on minulle vieras kieli.|Finnish is a foreign language to me.
+ulkomainen|adj|ulkomaisen, ulkomaista|foreign|B1|Hänellä on ulkomainen tutkinto.|He has a foreign degree.
+kotimainen|adj|kotimaisen, kotimaista|domestic|B1|Ostan kotimaisia tuotteita.|I buy domestic products.
+paikallinen|adj|paikallisen, paikallista|local|B1|Luen paikallista lehteä.|I read the local paper.
+moderni|adj|modernin, modernia|modern|B1|Keittiö on moderni.|The kitchen is modern.
+perinteinen|adj|perinteisen, perinteistä|traditional|B1|Tämä on perinteinen suomalainen ruoka.|This is a traditional Finnish dish.
+nykyinen|adj|nykyisen, nykyistä|current, present|B1|Nykyinen asuntoni on pieni.|My current flat is small.
+entinen|adj|entisen, entistä|former|B1|Entinen työpaikkani oli Helsingissä.|My former workplace was in Helsinki.
+tuleva|adj|tulevan, tulevaa|future, coming|B1|Tulevana kesänä matkustamme.|This coming summer we'll travel.
+aiempi|adj|aiemman, aiempaa|previous|B1|Aiempi hakemus hylättiin.|The previous application was rejected.
+myöhäinen|adj|myöhäisen, myöhäistä|late|B1|Oli myöhäinen ilta.|It was late evening.
+aikainen|adj|aikaisen, aikaista|early|B1|Aikainen lintu madon nappaa.|The early bird catches the worm.
+lyhyt|adj|lyhyen, lyhyttä|short|A1|Kirjoita lyhyt viesti.|Write a short message.
+nopea|adj|nopean, nopeaa|quick|A1|Nopea vastaus, kiitos.|A quick answer, thanks.
+valtava|adj|valtavan, valtavaa|huge|B1|Kauppakeskus on valtava.|The shopping centre is huge.
+pikkuinen|adj|pikkuisen, pikkuista|tiny|B1|Meillä on pikkuinen parveke.|We have a tiny balcony.
+lähellä oleva|phr||nearby|B1|Menen lähellä olevaan kauppaan.|I go to the nearby shop.
+kaukainen|adj|kaukaisen, kaukaista|distant|B1|Hän tuli kaukaisesta maasta.|He came from a distant country.
+ihana|adj|ihanan, ihanaa|lovely, wonderful|A1|Mikä ihana päivä!|What a lovely day!
+hieno|adj|hienon, hienoa|great, fine; fancy|A1|Hieno juttu!|Great!
+upea|adj|upean, upeaa|gorgeous, magnificent|A2|Näköala on upea.|The view is magnificent.
+loistava|adj|loistavan, loistavaa|excellent|B1|Loistava idea!|Excellent idea!
+erinomainen|adj|erinomaisen, erinomaista|excellent|B1|Palvelu oli erinomaista.|The service was excellent.
+kamala|adj|kamalan, kamalaa|awful|A2|Sää on kamala.|The weather is awful.
+kauhea|adj|kauhean, kauheaa|terrible|A2|Minulla on kauhea nälkä.|I'm terribly hungry.
+hirveä|adj|hirveän, hirveää|horrible, terrible|A2|Liikenne oli hirveä.|The traffic was terrible.
+mahtava|adj|mahtavan, mahtavaa|awesome|A2|Konsertti oli mahtava.|The concert was awesome.
+kiva|adj|kivan, kivaa|nice|A1|Kiva nähdä sinua!|Nice to see you!
+mukava|adj|mukavan, mukavaa|comfortable|A1|Nämä kengät ovat mukavat.|These shoes are comfortable.
+epämukava|adj|epämukavan, epämukavaa|uncomfortable|B1|Tuoli on epämukava.|The chair is uncomfortable.
+miellyttävä|adj|miellyttävän, miellyttävää|pleasant|B1|Matka oli miellyttävä.|The trip was pleasant.
+ikävä|adj|ikävän, ikävää|unpleasant, sad|A2|Se oli ikävä uutinen.|That was sad news.
+hyödyllinen|adj|hyödyllisen, hyödyllistä|useful|B1|Tämä sovellus on hyödyllinen.|This app is useful.
+turha|adj|turhan, turhaa|useless, pointless|B1|Älä osta turhia tavaroita.|Don't buy useless things.
+tarpeellinen|adj|tarpeellisen, tarpeellista|necessary|B1|Onko tämä tarpeellista?|Is this necessary?
+välttämätön|adj|välttämättömän, välttämätöntä|essential|B1|Kielitaito on välttämätön.|Language skills are essential.
+pakollinen|adj|pakollisen, pakollista|compulsory|B1|Kurssi on pakollinen.|The course is compulsory.
+vapaaehtoinen|adj|vapaaehtoisen, vapaaehtoista|optional, voluntary|B1|Osallistuminen on vapaaehtoista.|Participation is voluntary.
+virallinen|adj|virallisen, virallista|official|B1|Tarvitsen virallisen todistuksen.|I need an official certificate.
+epävirallinen|adj|epävirallisen, epävirallista|informal|B1|Puhekieli on epävirallista.|Spoken language is informal.
+henkilökohtainen|adj|henkilökohtaisen, henkilökohtaista|personal|B1|Se on henkilökohtainen asia.|That's a personal matter.
+yhteinen|adj|yhteisen, yhteistä|common, shared|B1|Meillä on yhteinen ystävä.|We have a mutual friend.
+oikeudenmukainen|adj|oikeudenmukaisen, oikeudenmukaista|fair, just|B1|Päätös ei ollut oikeudenmukainen.|The decision wasn't fair.
+reilu|adj|reilun, reilua|fair|B1|Se on reilu hinta.|That's a fair price.
+tasainen|adj|tasaisen, tasaista|even, flat|B1|Tie on tasainen.|The road is flat.
+jyrkkä|adj|jyrkän, jyrkkää|steep|B1|Mäki on jyrkkä.|The hill is steep.
+suora|adj|suoran, suoraa|straight; direct|A2|Tie on suora.|The road is straight.
+kirkas|adj|kirkkaan, kirkasta|bright, clear|B1|Vesi on kirkasta.|The water is clear.
+hämärä|adj|hämärän, hämärää|dim, dusky|B1|Huoneessa on hämärää.|It's dim in the room.
+kostea|adj|kostean, kosteaa|damp, humid|B1|Kellari on kostea.|The cellar is damp.
+jäinen|adj|jäisen, jäistä|icy|B1|Piha on jäinen.|The yard is icy.
+lumen peittämä|phr||snow-covered|B1|Auto oli lumen peittämä.|The car was covered in snow.
+valmis|adj|valmiin, valmista|finished|A1|Ruoka on valmista.|The food is ready.
+kypsä|adj|kypsän, kypsää|ripe; mature; cooked|B1|Liha on kypsää.|The meat is cooked.
+raaka|adj|raa'an, raakaa|raw|B1|Älä syö raakaa lihaa.|Don't eat raw meat.
+mieto|adj|miedon, mietoa|mild|B1|Haluan mietoa ruokaa.|I want mild food.
+rasvainen|adj|rasvaisen, rasvaista|fatty, greasy|B1|Ruoka on liian rasvaista.|The food is too greasy.
+kevyt|adj|kevyen, kevyttä|light (food)|B1|Syön kevyen lounaan.|I'll eat a light lunch.
+tuoksuva|adj|tuoksuvan, tuoksuvaa|fragrant|B1|Tuoksuvat kukat ovat pöydällä.|The fragrant flowers are on the table.
+hiljainen|adj|hiljaisen, hiljaista|silent|A2|Kirjasto on hiljainen paikka.|The library is a quiet place.
+kuuluisa|adj|kuuluisan, kuuluisaa|famous|A2|Hän on kuuluisa laulaja.|She is a famous singer.
+suosittu|adj|suositun, suosittua|popular|A2|Ravintola on suosittu.|The restaurant is popular.
+tunnettu|adj|tunnetun, tunnettua|well-known|B1|Tämä on tunnettu yritys.|This is a well-known company.
+salainen|adj|salaisen, salaista|secret|B1|Tämä on salainen resepti.|This is a secret recipe.
+tosi|adj|toden, totta|true|A2|Onko se totta?|Is it true?
+väärä|adj|väärän, väärää|false|A2|Annoit väärän numeron.|You gave the wrong number.
+valheellinen|adj|valheellisen, valheellista|false, untrue|B1|Tieto oli valheellista.|The information was false.
+varma|adj|varman, varmaa|sure, certain|A2|Oletko varma?|Are you sure?
+epävarma|adj|epävarman, epävarmaa|uncertain|B1|Olen vähän epävarma.|I'm a bit unsure.
+valmiina|adv||ready|B1|Pidä passi valmiina.|Keep your passport ready.
+eläkkeellä oleva|phr||retired|B1|Eläkkeellä oleva naapuri auttaa minua.|The retired neighbour helps me.
+elossa|adv||alive|B1|Isoäitini on vielä elossa.|My grandmother is still alive.
+kuollut|adj|kuolleen, kuollutta|dead|B1|Kukka on kuollut.|The flower is dead.
+nälkäinen|adj|nälkäisen, nälkäistä|hungry|A2|Olen nälkäinen.|I'm hungry.
+janoinen|adj|janoisen, janoista|thirsty|B1|Olen janoinen.|I'm thirsty.
+humalassa|adv||drunk|B1|Asiakas oli humalassa.|The customer was drunk.
+kännissä|adv||drunk (slang)|B1|Hän oli ihan kännissä.|He was totally drunk.
+selvä|adj|selvän, selvää|sober; clear|B1|Kuljettajan pitää olla selvä.|The driver must be sober.

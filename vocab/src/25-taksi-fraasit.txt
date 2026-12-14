@@ -1,0 +1,46 @@
+mihin mennään|phr||where are we going?|A1|Hei, mihin mennään?|Hi, where are we going?
+mikä osoite|phr||what's the address?|A1|Mikä osoite, kiitos?|What's the address, please?
+haluatteko kuitin|phr||would you like a receipt?|A1|Haluatteko kuitin?|Would you like a receipt?
+maksatteko kortilla|phr||are you paying by card?|A1|Maksatteko kortilla vai käteisellä?|Are you paying by card or cash?
+olemme perillä|phr||we have arrived|A2|No niin, olemme perillä.|Right, we've arrived.
+perillä|adv||at the destination|A2|Soita, kun olet perillä.|Call when you've arrived.
+kiinnittäkää turvavyöt|phr||please fasten your seat belts|A2|Kiinnittäkää turvavyöt, kiitos.|Please fasten your seat belts.
+onko kiire|phr||are you in a hurry?|A2|Onko teillä kiire lentokentälle?|Are you in a hurry to the airport?
+ehditään kyllä|phr||we'll make it|A2|Älä huoli, ehditään kyllä.|Don't worry, we'll make it.
+pysähdynkö tähän|phr||shall I stop here?|A2|Pysähdynkö tähän vai oven eteen?|Shall I stop here or in front of the door?
+oven eteen|phr||to the front door|A2|Voitteko ajaa oven eteen?|Can you drive up to the door?
+tavaratilaan|phr||into the boot|A2|Laitetaanko laukut tavaratilaan?|Shall we put the bags in the boot?
+lämmin autossa|phr||warm in the car|A2|Onko teillä tarpeeksi lämmin autossa?|Are you warm enough in the car?
+hyvää päivänjatkoa|phr||have a nice rest of the day|A2|Kiitos ja hyvää päivänjatkoa!|Thanks and have a nice day!
+hyvää illanjatkoa|phr||have a nice evening|A2|Hyvää illanjatkoa!|Have a nice evening!
+mukavaa matkaa|phr||have a pleasant trip|A2|Mukavaa matkaa Lontooseen!|Have a pleasant trip to London!
+lentoasema|n|lentoaseman, lentoasemaa|airport|A2|Lentoasema on 20 minuutin päässä.|The airport is 20 minutes away.
+terminaali|n|terminaalin, terminaalia|terminal|B1|Mihin terminaaliin menette?|Which terminal are you going to?
+lähtöaula|n|lähtöaulan, lähtöaulaa|departures hall|B1|Jätän teidät lähtöaulan eteen.|I'll drop you in front of the departures hall.
+saapumisaula|n|saapumisaulan, saapumisaulaa|arrivals hall|B1|Odotan saapumisaulassa nimikyltin kanssa.|I'll wait in arrivals with a name sign.
+nimikyltti|n|nimikyltin, nimikylttiä|name sign|B1|Kuljettaja odotti nimikyltin kanssa.|The driver waited with a name sign.
+jättää kyydistä|phr|1: jätän|drop off|B1|Jätän teidät kyydistä tähän.|I'll drop you off here.
+noutaa|v|1: noudan|pick up, collect|B1|Noudan asiakkaan hotellilta.|I'll pick up the customer from the hotel.
+yhteiskyyti|n|yhteiskyydin, yhteiskyytiä|shared ride|B1|Yhteiskyyti on halvempi.|A shared ride is cheaper.
+tilataksi|n|tilataksin, tilataksia|large taxi, minivan taxi|B1|Kuudelle hengelle tarvitaan tilataksi.|A large taxi is needed for six people.
+invataksi|n|invataksin, invataksia|wheelchair-accessible taxi|B1|Asiakas tilasi invataksin.|The customer ordered a wheelchair taxi.
+pyörätuoli|n|pyörätuolin, pyörätuolia|wheelchair|B1|Autan pyörätuolin autoon.|I'll help the wheelchair into the car.
+Kela-kyyti|n|Kela-kyydin, Kela-kyytiä|Kela-reimbursed taxi ride|B1|Kela-kyyti tilataan omasta numerosta.|A Kela taxi is ordered from its own number.
+asiakas|n|asiakkaan, asiakasta|customer, passenger|A1|Asiakas istui takapenkille.|The customer sat in the back seat.
+tippi|n|tipin, tippiä|tip (money)|B1|Suomessa tippiä ei tarvitse antaa.|In Finland you don't have to give a tip.
+juomaraha|n|juomarahan, juomarahaa|tip, gratuity|B1|Asiakas antoi juomarahaa.|The customer gave a tip.
+pyöristää|v|1: pyöristän|round (up)|B1|Pyöristetään kahteenkymmeneen.|Let's round it to twenty.
+hinta-arvio|n|hinta-arvion, hinta-arviota|price estimate|B1|Sovellus antaa hinta-arvion.|The app gives a price estimate.
+aloitusmaksu|n|aloitusmaksun, aloitusmaksua|starting fee|B1|Aloitusmaksu on viisi euroa.|The starting fee is five euros.
+oksennusmaksu|n|oksennusmaksun, oksennusmaksua|cleaning fee (vomit)|B1|Autoon oksentaminen maksaa oksennusmaksun.|Vomiting in the car incurs a cleaning fee.
+löytää perille|phr|1: löydän|find the way|B1|Navigaattorin avulla löydän perille.|With the satnav I find my way.
+oikotie|n|oikotien, oikotietä|shortcut|B1|Otetaanko oikotie?|Shall we take a shortcut?
+kiertotie|n|kiertotien, kiertotietä|detour|B1|Tie on suljettu, ajetaan kiertotietä.|The road is closed, let's take a detour.
+tietyö|n|tietyön, tietyötä|roadworks|B1|Kehällä on tietöitä.|There are roadworks on the ring road.
+suljettu|adj|suljetun, suljettua|closed|B1|Katu on suljettu.|The street is closed.
+kääntyä ympäri|phr|1: käännyn|turn around|B1|Käännyn ympäri seuraavassa risteyksessä.|I'll turn around at the next junction.
+U-käännös|n|U-käännöksen, U-käännöstä|U-turn|B1|Tässä ei saa tehdä U-käännöstä.|You can't make a U-turn here.
+yksisuuntainen|adj|yksisuuntaisen, yksisuuntaista|one-way (street)|B1|Katu on yksisuuntainen.|The street is one-way.
+pihatie|n|pihatien, pihatietä|driveway|B1|Aja pihatielle asti.|Drive up to the driveway.
+porttikoodi|n|porttikoodin, porttikoodia|gate code|B1|Mikä on porttikoodi?|What's the gate code?
+rappu|n|rapun, rappua|staircase (entrance) of a building|B1|Asun B-rapussa.|I live in staircase B.

@@ -1,0 +1,69 @@
+arkielämä|n|arkielämän, arkielämää|everyday life|B1|Suomen kieli auttaa arkielämässä.|Finnish helps in everyday life.
+päivärytmi|n|päivärytmin, päivärytmiä|daily rhythm|B1|Yötyö sotkee päivärytmin.|Night work messes up your daily rhythm.
+aamutoimet|n|aamutoimien, aamutoimia|morning routine|B1|Aamutoimet vievät puoli tuntia.|My morning routine takes half an hour.
+kotityöt|n|kotitöiden, kotitöitä|housework|A2|Jaamme kotityöt tasan.|We share the housework equally.
+siivous|n|siivouksen, siivousta|cleaning|A2|Viikkosiivous tehdään lauantaina.|The weekly cleaning is done on Saturday.
+ruoanlaitto|n|ruoanlaiton, ruoanlaittoa|cooking|A2|Ruoanlaitto on hauskaa.|Cooking is fun.
+kauppareissu|n|kauppareissun, kauppareissua|shopping trip|B1|Teen kauppareissun töiden jälkeen.|I'll do a shopping trip after work.
+eväät|n|eväiden, eväitä|packed lunch, snacks|A2|Otan eväät mukaan töihin.|I take a packed lunch to work.
+termospullo|n|termospullon, termospulloa|thermos flask|B1|Termospullossa on kuumaa teetä.|There's hot tea in the thermos.
+vesipullo|n|vesipullon, vesipulloa|water bottle|A2|Pidän vesipulloa autossa.|I keep a water bottle in the car.
+kahvitauko|n|kahvitauon, kahvitaukoa|coffee break|A2|Pidetään kahvitauko.|Let's have a coffee break.
+nokoset|n|nokosten, nokosia|nap|B1|Otan nokoset ennen yövuoroa.|I take a nap before the night shift.
+iltapala|n|iltapalan, iltapalaa|evening snack|A2|Syön iltapalaksi jogurttia.|I eat yoghurt as an evening snack.
+vierailu|n|vierailun, vierailua|visit|B1|Kiitos vierailusta!|Thanks for the visit!
+käynti|n|käynnin, käyntiä|visit, trip|B1|Lääkärikäynti maksaa 20 euroa.|A doctor's visit costs 20 euros.
+tapaaminen|n|tapaamisen, tapaamista|meeting, appointment|A2|Meillä on tapaaminen huomenna.|We have a meeting tomorrow.
+treffit|n|treffien, treffejä|date (romantic)|B1|Hänellä on treffit perjantaina.|She has a date on Friday.
+kutsut|n|kutsujen, kutsuja|party (invitation)|B1|Järjestimme kutsut uudessa kodissa.|We had a housewarming party.
+tupaantuliaiset|n|tupaantuliaisten, tupaantuliaisia|housewarming party|B1|Tervetuloa tupaantuliaisiin!|Welcome to our housewarming!
+synttärit|n|synttäreiden, synttäreitä|birthday party (casual)|A2|Poikani synttärit ovat lauantaina.|My son's birthday party is on Saturday.
+valmistujaiset|n|valmistujaisten, valmistujaisia|graduation party|B1|Menemme serkun valmistujaisiin.|We're going to a cousin's graduation party.
+hautajaiset|n|hautajaisten, hautajaisia|funeral|B1|Hautajaiset pidettiin kirkossa.|The funeral was held in the church.
+lahjoittaa|v|1: lahjoitan|donate|B1|Lahjoitin vaatteita kirpputorille.|I donated clothes to a flea market.
+naapuriapu|n|naapuriavun, naapuriapua|neighbourly help|B1|Naapuriapu on tärkeää talvella.|Help from neighbours is important in winter.
+lumityöt|n|lumitöiden, lumitöitä|snow clearing|B1|Teen lumityöt aamulla.|I clear the snow in the morning.
+lumikola|n|lumikolan, lumikolaa|snow shovel|B1|Lumikola on varastossa.|The snow shovel is in the storage room.
+hiekoitus|n|hiekoituksen, hiekoitusta|gritting (sanding)|B1|Kadun hiekoitus on tehty.|The street has been gritted.
+kuura|n|kuuran, kuuraa|frost (on surfaces)|B1|Auton ikkunat ovat kuurassa.|The car windows are frosted over.
+raaputtaa|v|1: raaputan|scrape|B1|Raaputan jäät tuulilasista.|I scrape the ice off the windscreen.
+tuulilasi|n|tuulilasin, tuulilasia|windscreen|B1|Tuulilasissa on halkeama.|There's a crack in the windscreen.
+lohkolämmitin|n|lohkolämmittimen, lohkolämmitintä|engine block heater|B1|Laita lohkolämmitin päälle pakkasella.|Turn on the block heater in the frost.
+toppatakki|n|toppatakin, toppatakkia|padded winter jacket|B1|Ilman toppatakkia on kylmä.|It's cold without a padded jacket.
+haalari|n|haalarin, haalaria|overalls|A2|Lapsi tarvitsee talvihaalarin.|The child needs winter overalls.
+pukeutua lämpimästi|phr|1: pukeudun|dress warmly|A2|Pukeudu lämpimästi, ulkona on pakkasta.|Dress warmly, it's freezing outside.
+D-vitamiini|n|D-vitamiinin, D-vitamiinia|vitamin D|B1|Talvella kannattaa syödä D-vitamiinia.|It's worth taking vitamin D in winter.
+kirkasvalolamppu|n|kirkasvalolampun, kirkasvalolamppua|light therapy lamp|B1|Kirkasvalolamppu auttaa kaamokseen.|A light therapy lamp helps with the dark season.
+pimeys|n|pimeyden, pimeyttä|darkness|B1|Pimeys väsyttää.|The darkness makes you tired.
+valoisuus|n|valoisuuden, valoisuutta|brightness, daylight|B1|Keväällä valoisuus lisääntyy nopeasti.|In spring the daylight increases quickly.
+puhelinliittymä|n|puhelinliittymän, puhelinliittymää|phone subscription|B1|Vaihdoin halvempaan puhelinliittymään.|I switched to a cheaper phone plan.
+nettiliittymä|n|nettiliittymän, nettiliittymää|internet subscription|B1|Nettiliittymä maksaa 20 euroa kuussa.|The internet plan costs 20 euros a month.
+prepaid|n|prepaidin, prepaidia|prepaid card|B1|Vaimollani on prepaid-liittymä.|My wife has a prepaid plan.
+lasku|n|laskun, laskua|bill|A1|Maksoin sähkölaskun.|I paid the electricity bill.
+e-lasku|n|e-laskun, e-laskua|e-invoice|B1|Tilaa e-lasku verkkopankista.|Order e-invoices via the online bank.
+suoramaksu|n|suoramaksun, suoramaksua|direct debit|B1|Vuokra menee suoramaksuna.|The rent goes by direct debit.
+kuukausimaksu|n|kuukausimaksun, kuukausimaksua|monthly fee|B1|Kuntosalin kuukausimaksu on 30 euroa.|The gym's monthly fee is 30 euros.
+jäsenmaksu|n|jäsenmaksun, jäsenmaksua|membership fee|B1|Maksoin liiton jäsenmaksun.|I paid the union membership fee.
+kanta-asiakas|n|kanta-asiakkaan, kanta-asiakasta|regular customer, loyalty member|B1|Olen S-ryhmän kanta-asiakas.|I'm an S Group loyalty member.
+bonus|n|bonuksen, bonusta|bonus|B1|Sain ostoista bonusta.|I got bonus on my purchases.
+pakkaus|n|pakkauksen, pakkausta|package, packaging|B1|Lue pakkauksen ohjeet.|Read the instructions on the package.
+parasta ennen|phr||best before|B1|Maito on parasta ennen huomenna.|The milk is best before tomorrow.
+viimeinen käyttöpäivä|phr||use-by date|B1|Tarkista viimeinen käyttöpäivä.|Check the use-by date.
+hävikki|n|hävikin, hävikkiä|food waste|B1|Ruokahävikki on iso ongelma.|Food waste is a big problem.
+kaupan kassa|phr||shop till|A2|Kaupan kassalla oli jono.|There was a queue at the till.
+kassajono|n|kassajonon, kassajonoa|checkout queue|B1|Kassajono oli pitkä.|The checkout queue was long.
+pantti|n|pantin, panttia|deposit (bottle)|B1|Pullosta saa pantin takaisin.|You get the deposit back for the bottle.
+kauppalista|n|kauppalistan, kauppalistaa|shopping list|A2|Unohdin kauppalistan kotiin.|I forgot the shopping list at home.
+kampaamo|n|kampaamon, kampaamoa|hairdresser's|A2|Menen kampaamoon.|I'm going to the hairdresser's.
+parturi|n|parturin, parturia|barber|A2|Kävin parturissa.|I went to the barber.
+pesula|n|pesulan, pesulaa|dry cleaner's, laundry|B1|Vein puvun pesulaan.|I took the suit to the dry cleaner's.
+suutari|n|suutarin, suutaria|cobbler|B1|Suutari korjasi kengät.|The cobbler repaired the shoes.
+kukkakauppa|n|kukkakaupan, kukkakauppaa|flower shop|A2|Ostin ruusuja kukkakaupasta.|I bought roses at the flower shop.
+leipomo|n|leipomon, leipomoa|bakery|A2|Leipomosta saa tuoretta leipää.|You can get fresh bread at the bakery.
+lihakauppa|n|lihakaupan, lihakauppaa|butcher's|B1|Ostan halal-lihaa lihakaupasta.|I buy halal meat from the butcher's.
+etninen kauppa|phr||ethnic grocery store|B1|Etnisestä kaupasta saa mausteita.|You can get spices at the ethnic grocery store.
+apteekkari|n|apteekkarin, apteekkaria|pharmacist|B1|Apteekkari neuvoi lääkkeen käytössä.|The pharmacist advised on using the medicine.
+kirjakauppa|n|kirjakaupan, kirjakauppaa|bookshop|A2|Ostin sanakirjan kirjakaupasta.|I bought a dictionary at the bookshop.
+rautakauppa|n|rautakaupan, rautakauppaa|hardware store|B1|Haen ruuveja rautakaupasta.|I'll get screws from the hardware store.
+huonekaluliike|n|huonekaluliikkeen, huonekaluliikettä|furniture store|B1|Huonekaluliikkeessä on ale.|There's a sale at the furniture store.
+liike|n|liikkeen, liikettä|store, business; movement|B1|Liike on suljettu maanantaisin.|The store is closed on Mondays.

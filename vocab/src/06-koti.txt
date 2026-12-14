@@ -1,0 +1,124 @@
+koti|n|kodin, kotia|home|A1|Olen kotona koko päivän.|I'm at home all day.
+kotona|adv||at home|A1|Onko kukaan kotona?|Is anyone at home?
+kotiin|adv||(to) home|A1|Menen nyt kotiin.|I'm going home now.
+talo|n|talon, taloa|house, building|A1|Asumme punaisessa talossa.|We live in a red house.
+asunto|n|asunnon, asuntoa|flat, apartment|A1|Etsin uutta asuntoa.|I'm looking for a new flat.
+kerrostalo|n|kerrostalon, kerrostaloa|block of flats|A1|Asun kerrostalossa.|I live in a block of flats.
+rivitalo|n|rivitalon, rivitaloa|terraced house|A2|Rivitalossa on oma piha.|A terraced house has its own yard.
+omakotitalo|n|omakotitalon, omakotitaloa|detached house|A2|Haluamme joskus omakotitalon.|We want a detached house someday.
+yksiö|n|yksiön, yksiötä|studio flat|A2|Asun yksiössä.|I live in a studio flat.
+kaksio|n|kaksion, kaksiota|one-bedroom flat (2 rooms)|A2|Vuokraamme kaksion Tikkurilasta.|We're renting a one-bedroom flat in Tikkurila.
+kolmio|n|kolmion, kolmiota|two-bedroom flat (3 rooms)|B1|Lapsiperhe tarvitsee kolmion.|A family with children needs a two-bedroom flat.
+huone|n|huoneen, huonetta|room|A1|Asunnossa on kaksi huonetta.|The flat has two rooms.
+olohuone|n|olohuoneen, olohuonetta|living room|A1|Katsomme televisiota olohuoneessa.|We watch TV in the living room.
+makuuhuone|n|makuuhuoneen, makuuhuonetta|bedroom|A1|Makuuhuone on pieni.|The bedroom is small.
+keittiö|n|keittiön, keittiötä|kitchen|A1|Keittiössä on uusi liesi.|There is a new stove in the kitchen.
+kylpyhuone|n|kylpyhuoneen, kylpyhuonetta|bathroom|A1|Kylpyhuoneessa on suihku.|There is a shower in the bathroom.
+vessa|n|vessan, vessaa|toilet|A1|Missä on vessa?|Where is the toilet?
+sauna|n|saunan, saunaa|sauna|A1|Lauantaina mennään saunaan.|On Saturday we go to the sauna.
+eteinen|n|eteisen, eteistä|hall, entrance hall|A2|Jätä kengät eteiseen.|Leave your shoes in the hall.
+parveke|n|parvekkeen, parveketta|balcony|A1|Juon kahvia parvekkeella.|I drink coffee on the balcony.
+piha|n|pihan, pihaa|yard|A1|Lapset leikkivät pihalla.|The children play in the yard.
+puutarha|n|puutarhan, puutarhaa|garden|A2|Isoäidillä on iso puutarha.|Grandmother has a big garden.
+kellari|n|kellarin, kellaria|cellar, basement|A2|Polkupyörät ovat kellarissa.|The bicycles are in the basement.
+varasto|n|varaston, varastoa|storage room|A2|Talvirenkaat ovat varastossa.|The winter tyres are in storage.
+autotalli|n|autotallin, autotallia|garage|A2|Auto on autotallissa.|The car is in the garage.
+pyykkitupa|n|pyykkituvan, pyykkitupaa|shared laundry room|B1|Varasin vuoron pyykkitupaan.|I booked a slot in the laundry room.
+porraskäytävä|n|porraskäytävän, porraskäytävää|stairwell|B1|Porraskäytävässä on pimeää.|It's dark in the stairwell.
+hissi|n|hissin, hissiä|lift, elevator|A1|Hissi on rikki.|The lift is broken.
+portaat|n|portaiden, portaita|stairs|A2|Kävelen portaita ylös.|I walk up the stairs.
+kerros|n|kerroksen, kerrosta|floor, storey|A1|Asun neljännessä kerroksessa.|I live on the fourth floor.
+ovi|n|oven, ovea|door|A1|Sulje ovi, kiitos.|Close the door, please.
+ikkuna|n|ikkunan, ikkunaa|window|A1|Avaa ikkuna.|Open the window.
+seinä|n|seinän, seinää|wall|A1|Seinällä on kuva.|There is a picture on the wall.
+lattia|n|lattian, lattiaa|floor|A1|Lattia on likainen.|The floor is dirty.
+katto|n|katon, kattoa|ceiling; roof|A2|Katosta tippuu vettä.|Water is dripping from the ceiling.
+avain|n|avaimen, avainta|key|A1|Unohdin avaimet kotiin.|I forgot my keys at home.
+lukko|n|lukon, lukkoa|lock|A2|Ovi on lukossa.|The door is locked.
+ovikello|n|ovikellon, ovikelloa|doorbell|A2|Ovikello soi.|The doorbell is ringing.
+postilaatikko|n|postilaatikon, postilaatikkoa|mailbox|A2|Postilaatikossa oli kirje.|There was a letter in the mailbox.
+huonekalu|n|huonekalun, huonekalua|piece of furniture|A2|Ostimme käytettyjä huonekaluja.|We bought second-hand furniture.
+sänky|n|sängyn, sänkyä|bed|A1|Sänky on liian pieni.|The bed is too small.
+tuoli|n|tuolin, tuolia|chair|A1|Istu tuolille.|Sit on the chair.
+sohva|n|sohvan, sohvaa|sofa|A1|Nukahdin sohvalle.|I fell asleep on the sofa.
+nojatuoli|n|nojatuolin, nojatuolia|armchair|A2|Isä istuu nojatuolissa.|Dad sits in the armchair.
+kaappi|n|kaapin, kaappia|cupboard, wardrobe|A1|Lasit ovat kaapissa.|The glasses are in the cupboard.
+vaatekaappi|n|vaatekaapin, vaatekaappia|wardrobe|A2|Ripusta takki vaatekaappiin.|Hang the coat in the wardrobe.
+hylly|n|hyllyn, hyllyä|shelf|A1|Kirjat ovat hyllyssä.|The books are on the shelf.
+kirjahylly|n|kirjahyllyn, kirjahyllyä|bookshelf|A2|Kokosin uuden kirjahyllyn.|I assembled a new bookshelf.
+pöytä|n|pöydän, pöytää|table|A1|Avaimet ovat pöydällä.|The keys are on the table.
+lamppu|n|lampun, lamppua|lamp|A1|Sytytä lamppu.|Turn on the lamp.
+valo|n|valon, valoa|light|A1|Sammuta valot.|Turn off the lights.
+matto|n|maton, mattoa|rug, carpet|A2|Imuroin maton.|I vacuum the rug.
+verho|n|verhon, verhoa|curtain|A2|Vedä verhot kiinni.|Draw the curtains.
+peili|n|peilin, peiliä|mirror|A2|Katson peiliin.|I look in the mirror.
+tyyny|n|tyynyn, tyynyä|pillow, cushion|A2|Tarvitsen uuden tyynyn.|I need a new pillow.
+peitto|n|peiton, peittoa|duvet, blanket|A2|Talvella tarvitaan lämmin peitto.|In winter you need a warm duvet.
+lakana|n|lakanan, lakanaa|sheet|B1|Vaihdan lakanat kerran viikossa.|I change the sheets once a week.
+pyyhe|n|pyyhkeen, pyyhettä|towel|A2|Ota puhdas pyyhe.|Take a clean towel.
+liesi|n|lieden, liettä|stove, cooker|A2|Liesi on päällä.|The stove is on.
+jääkaappi|n|jääkaapin, jääkaappia|fridge|A1|Maito on jääkaapissa.|The milk is in the fridge.
+pakastin|n|pakastimen, pakastinta|freezer|A2|Laitan lihan pakastimeen.|I'll put the meat in the freezer.
+mikroaaltouuni|n|mikroaaltouunin, mikroaaltouunia|microwave|A2|Lämmitän ruoan mikroaaltouunissa.|I heat the food in the microwave.
+mikro|n|mikron, mikroa|microwave (casual)|A2|Lämmitä keitto mikrossa.|Heat the soup in the microwave.
+astianpesukone|n|astianpesukoneen, astianpesukonetta|dishwasher|A2|Laita astiat astianpesukoneeseen.|Put the dishes in the dishwasher.
+pesukone|n|pesukoneen, pesukonetta|washing machine|A2|Pesukone on rikki.|The washing machine is broken.
+astia|n|astian, astiaa|dish|A2|Kenen vuoro on tiskata astiat?|Whose turn is it to wash the dishes?
+tiskata|v|4: tiskaan|wash the dishes|A2|Minä tiskaan, sinä kuivaat.|I'll wash the dishes, you dry.
+pyykki|n|pyykin, pyykkiä|laundry|A2|Pesen pyykkiä sunnuntaina.|I do the laundry on Sunday.
+pestä|v|3: pesen|wash|A1|Pesen kädet.|I wash my hands.
+siivota|v|4: siivoan|clean, tidy|A1|Siivoan asunnon lauantaina.|I clean the flat on Saturday.
+imuroida|v|2: imuroin|vacuum|A2|Imuroin olohuoneen.|I vacuum the living room.
+roskat|n|roskien, roskia|rubbish, trash|A2|Vie roskat ulos.|Take the rubbish out.
+roskapussi|n|roskapussin, roskapussia|rubbish bag|A2|Roskapussi on täynnä.|The rubbish bag is full.
+kierrätys|n|kierrätyksen, kierrätystä|recycling|B1|Suomessa kierrätys on tärkeää.|Recycling is important in Finland.
+lajitella|v|3: lajittelen|sort (waste)|B1|Lajittelemme biojätteen, pahvin ja muovin.|We sort biowaste, cardboard and plastic.
+jäte|n|jätteen, jätettä|waste|B1|Sekajäte menee tähän astiaan.|Mixed waste goes into this bin.
+vuokra|n|vuokran, vuokraa|rent|A1|Vuokra maksetaan kuun alussa.|The rent is paid at the start of the month.
+vuokrata|v|4: vuokraan|rent|A2|Vuokrasimme asunnon Myyrmäestä.|We rented a flat in Myyrmäki.
+vuokranantaja|n|vuokranantajan, vuokranantajaa|landlord|B1|Ilmoita vuokranantajalle vesivuodosta.|Tell the landlord about the water leak.
+vuokralainen|n|vuokralaisen, vuokralaista|tenant|B1|Vuokralainen maksaa sähkön itse.|The tenant pays for electricity themselves.
+vuokrasopimus|n|vuokrasopimuksen, vuokrasopimusta|lease, rental agreement|B1|Allekirjoitimme vuokrasopimuksen.|We signed the lease.
+vakuus|n|vakuuden, vakuutta|deposit, security|B1|Vakuus on kahden kuukauden vuokra.|The deposit is two months' rent.
+irtisanoa|v|1: irtisanon|give notice, terminate|B1|Irtisanoin vuokrasopimuksen.|I gave notice on the lease.
+isännöitsijä|n|isännöitsijän, isännöitsijää|property manager|B1|Isännöitsijä vastaa talon asioista.|The property manager is responsible for the building's affairs.
+huoltoyhtiö|n|huoltoyhtiön, huoltoyhtiötä|maintenance company|B1|Soita huoltoyhtiöön, jos lämmitys ei toimi.|Call the maintenance company if the heating doesn't work.
+taloyhtiö|n|taloyhtiön, taloyhtiötä|housing company|B1|Taloyhtiön kokous on keskiviikkona.|The housing company's meeting is on Wednesday.
+järjestyssäännöt|n|järjestyssääntöjen, järjestyssääntöjä|house rules|B1|Järjestyssääntöjen mukaan hiljaisuus alkaa kymmeneltä.|According to the house rules, quiet time starts at ten.
+muuttaa|v|1: muutan|move (house); change|A1|Muutimme Suomeen vuonna 2020.|We moved to Finland in 2020.
+muutto|n|muuton, muuttoa|move, relocation|A2|Muutto on ensi viikolla.|The move is next week.
+muuttoilmoitus|n|muuttoilmoituksen, muuttoilmoitusta|change-of-address notice|B1|Tee muuttoilmoitus Postille ja DVV:lle.|Submit a change-of-address notice to Posti and DVV.
+osoite|n|osoitteen, osoitetta|address|A1|Mikä sinun osoitteesi on?|What is your address?
+naapurusto|n|naapuruston, naapurustoa|neighbourhood|B1|Naapurusto on rauhallinen.|The neighbourhood is quiet.
+asua|v|1: asun|live, reside|A1|Asun Vantaalla.|I live in Vantaa.
+asukas|n|asukkaan, asukasta|resident|B1|Asukkaat kokoontuvat kerhohuoneessa.|The residents meet in the club room.
+sähkö|n|sähkön, sähköä|electricity|A2|Sähkö on kallista talvella.|Electricity is expensive in winter.
+sähkösopimus|n|sähkösopimuksen, sähkösopimusta|electricity contract|B1|Tein uuden sähkösopimuksen.|I made a new electricity contract.
+lämmitys|n|lämmityksen, lämmitystä|heating|B1|Lämmitys ei toimi.|The heating doesn't work.
+patteri|n|patterin, patteria|radiator|B1|Patteri on kylmä.|The radiator is cold.
+hana|n|hanan, hanaa|tap, faucet|A2|Hana vuotaa.|The tap is leaking.
+vuotaa|v|1: vuotaa|leak|B1|Keittiön hana vuotaa.|The kitchen tap is leaking.
+rikki|adj||broken|A1|Puhelimeni on rikki.|My phone is broken.
+korjata|v|4: korjaan|repair, fix; correct|A2|Huoltomies korjasi oven.|The maintenance man fixed the door.
+vika|n|vian, vikaa|fault, defect|B1|Pesukoneessa on vika.|There's a fault in the washing machine.
+vikailmoitus|n|vikailmoituksen, vikailmoitusta|fault report|B1|Tein vikailmoituksen verkossa.|I filed a fault report online.
+palovaroitin|n|palovaroittimen, palovaroitinta|smoke alarm|B1|Jokaisessa asunnossa pitää olla palovaroitin.|Every flat must have a smoke alarm.
+kotivakuutus|n|kotivakuutuksen, kotivakuutusta|home insurance|B1|Kotivakuutus on pakollinen monissa vuokra-asunnoissa.|Home insurance is mandatory in many rental flats.
+siisti|adj|siistin, siistiä|tidy, neat|A2|Huone on siisti.|The room is tidy.
+sotkuinen|adj|sotkuisen, sotkuista|messy|B1|Lasten huone on sotkuinen.|The children's room is messy.
+likainen|adj|likaisen, likaista|dirty|A1|Ikkunat ovat likaiset.|The windows are dirty.
+puhdas|adj|puhtaan, puhdasta|clean|A1|Keittiö on puhdas.|The kitchen is clean.
+valoisa|adj|valoisan, valoisaa|bright, light|A2|Asunto on valoisa.|The flat is bright.
+pimeä|adj|pimeän, pimeää|dark|A1|Talvella on pimeää.|It's dark in winter.
+tilava|adj|tilavan, tilavaa|spacious|B1|Olohuone on tilava.|The living room is spacious.
+ahdas|adj|ahtaan, ahdasta|cramped|B1|Keittiö on vähän ahdas.|The kitchen is a bit cramped.
+remontti|n|remontin, remonttia|renovation|B1|Talossa on putkiremontti.|The building is having a pipe renovation.
+nukkua päiväunet|phr|1: nukun|take a nap|B1|Vauva nukkuu päiväunet.|The baby is taking a nap.
+herätä|v|4: herään|wake up|A1|Herään kuudelta.|I wake up at six.
+herätyskello|n|herätyskellon, herätyskelloa|alarm clock|A2|Herätyskello soi kuudelta.|The alarm clock rings at six.
+nousta|v|3: nousen|get up, rise|A1|Nousen sängystä heti.|I get out of bed at once.
+käydä suihkussa|phr|2: käyn|take a shower|A1|Käyn suihkussa aamulla.|I take a shower in the morning.
+harjata|v|4: harjaan|brush|A1|Harjaan hampaat.|I brush my teeth.
+pukea|v|1: puen|dress (someone); put on|A2|Puen lapselle haalarin.|I put the overalls on the child.
+pukeutua|v|1: pukeudun|get dressed|A2|Pukeudun nopeasti.|I get dressed quickly.
+riisua|v|1: riisun|take off (clothes)|A2|Riisu kengät eteisessä.|Take off your shoes in the hall.

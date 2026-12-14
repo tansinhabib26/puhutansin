@@ -1,0 +1,65 @@
+tavara|n|tavaran, tavaraa|thing, item; tavarat = stuff|A1|Minulla on liikaa tavaraa.|I have too much stuff.
+esine|n|esineen, esinettä|object|B1|Löysin taksista oudon esineen.|I found a strange object in the taxi.
+asia|n|asian, asiaa|thing, matter|A1|Minulla on tärkeä asia.|I have an important matter.
+laatikko|n|laatikon, laatikkoa|box; drawer|A1|Lusikat ovat laatikossa.|The spoons are in the drawer.
+pussi|n|pussin, pussia|bag|A1|Laita leipä pussiin.|Put the bread in a bag.
+sakset|n|saksien, saksia|scissors|A2|Missä sakset ovat?|Where are the scissors?
+teippi|n|teipin, teippiä|tape|B1|Tarvitsen teippiä.|I need some tape.
+liima|n|liiman, liimaa|glue|B1|Korjasin kupin liimalla.|I fixed the cup with glue.
+vasara|n|vasaran, vasaraa|hammer|B1|Lainaa minulle vasara.|Lend me a hammer.
+naula|n|naulan, naulaa|nail|B1|Lyön naulan seinään.|I'll hammer a nail into the wall.
+ruuvi|n|ruuvin, ruuvia|screw|B1|Ruuvi on löysällä.|The screw is loose.
+ruuvimeisseli|n|ruuvimeisselin, ruuvimeisseliä|screwdriver|B1|Tarvitsen ruuvimeisselin.|I need a screwdriver.
+työkalu|n|työkalun, työkalua|tool|B1|Työkalut ovat autossa.|The tools are in the car.
+tikkaat|n|tikkaiden, tikkaita|ladder|B1|Kiipeän tikkaille.|I climb the ladder.
+lapio|n|lapion, lapiota|shovel|B1|Lapioin lunta aamulla.|I shovelled snow in the morning.
+harja|n|harjan, harjaa|brush|A2|Lakaise lattia harjalla.|Sweep the floor with a brush.
+moppi|n|mopin, moppia|mop|B1|Pesin lattian mopilla.|I washed the floor with a mop.
+imuri|n|imurin, imuria|vacuum cleaner|A2|Imuri on kaapissa.|The vacuum cleaner is in the cupboard.
+pölynimuri|n|pölynimurin, pölynimuria|vacuum cleaner|A2|Pölynimuri meni rikki.|The vacuum cleaner broke.
+pesuaine|n|pesuaineen, pesuainetta|detergent|B1|Pesuaine on loppu.|We're out of detergent.
+saippua|n|saippuan, saippuaa|soap|A1|Pese kädet saippualla.|Wash your hands with soap.
+shampoo|n|shampoon, shampoota|shampoo|A2|Ostin uuden shampoon.|I bought a new shampoo.
+hammasharja|n|hammasharjan, hammasharjaa|toothbrush|A1|Unohdin hammasharjan.|I forgot my toothbrush.
+hammastahna|n|hammastahnan, hammastahnaa|toothpaste|A2|Hammastahna on loppu.|The toothpaste has run out.
+kampa|n|kamman, kampaa|comb|A2|Kampa on peilin vieressä.|The comb is next to the mirror.
+partakone|n|partakoneen, partakonetta|razor|B1|Partakoneen akku on loppu.|The razor's battery is dead.
+vessapaperi|n|vessapaperin, vessapaperia|toilet paper|A2|Osta vessapaperia.|Buy toilet paper.
+nenäliina|n|nenäliinan, nenäliinaa|tissue, handkerchief|A2|Tarvitsetko nenäliinan?|Do you need a tissue?
+kynttilä|n|kynttilän, kynttilää|candle|A2|Sytytämme kynttilät.|We light the candles.
+tulitikku|n|tulitikun, tulitikkua|match|B1|Onko sinulla tulitikkuja?|Do you have matches?
+taskulamppu|n|taskulampun, taskulamppua|torch, flashlight|B1|Ota taskulamppu mukaan.|Take a torch with you.
+heijastin|n|heijastimen, heijastinta|reflector|A2|Käytä heijastinta pimeällä.|Use a reflector in the dark.
+paristo|n|pariston, paristoa|battery (small)|B1|Kaukosäätimen paristot ovat loppu.|The remote's batteries are dead.
+kaukosäädin|n|kaukosäätimen, kaukosäädintä|remote control|B1|Missä on kaukosäädin?|Where's the remote control?
+pistorasia|n|pistorasian, pistorasiaa|socket|B1|Laita laturi pistorasiaan.|Plug the charger into the socket.
+johto|n|johdon, johtoa|cable, cord; management|B1|Johto on liian lyhyt.|The cable is too short.
+kello|n|kellon, kelloa|watch|A1|Kelloni on pysähtynyt.|My watch has stopped.
+herätys|n|herätyksen, herätystä|alarm (wake-up)|B1|Laitoin herätyksen kuudeksi.|I set the alarm for six.
+lelu|n|lelun, lelua|toy|A1|Lapsella on paljon leluja.|The child has a lot of toys.
+nukke|n|nuken, nukkea|doll|A2|Tyttö leikkii nukella.|The girl plays with a doll.
+pallo|n|pallon, palloa|ball|A1|Heitä pallo minulle.|Throw the ball to me.
+lastenrattaat|n|lastenrattaiden, lastenrattaita|pushchair, stroller|B1|Bussiin pääsee ilmaiseksi lastenrattaiden kanssa.|You can ride the bus for free with a pushchair.
+vaippa|n|vaipan, vaippaa|nappy, diaper|B1|Vaihdan vauvan vaipan.|I'll change the baby's nappy.
+tutti|n|tutin, tuttia|dummy, pacifier|B1|Vauva haluaa tutin.|The baby wants the dummy.
+kuvake|n|kuvakkeen, kuvaketta|icon|B1|Klikkaa kuvaketta.|Click the icon.
+ruutu|n|ruudun, ruutua|square; screen; box (on form)|B1|Rastita oikea ruutu.|Tick the right box.
+kirjekuori|n|kirjekuoren, kirjekuorta|envelope|A2|Laita kirje kirjekuoreen.|Put the letter in an envelope.
+kortti|n|kortin, korttia|card|A1|Kirjoitin kortin ystävälle.|I wrote a card to a friend.
+merkki|n|merkin, merkkiä|sign, mark; brand|B1|Minkä merkkinen auto sinulla on?|What make of car do you have?
+malli|n|mallin, mallia|model; example|B1|Tämä on uusi malli.|This is a new model.
+koriste|n|koristeen, koristetta|decoration|B1|Ripustimme joulukoristeet.|We hung up the Christmas decorations.
+taulu|n|taulun, taulua|painting|A2|Seinällä on kaunis taulu.|There is a beautiful painting on the wall.
+maljakko|n|maljakon, maljakkoa|vase|B1|Laita kukat maljakkoon.|Put the flowers in a vase.
+kori|n|korin, koria|basket|A2|Kerään sienet koriin.|I collect the mushrooms in a basket.
+ämpäri|n|ämpärin, ämpäriä|bucket|B1|Täytä ämpäri vedellä.|Fill the bucket with water.
+roskakori|n|roskakorin, roskakoria|wastebasket, bin|A2|Heitä se roskakoriin.|Throw it in the bin.
+roskis|n|roskiksen, roskista|bin (casual)|A2|Vie roskis tyhjäksi.|Empty the bin.
+avainnippu|n|avainnipun, avainnippua|bunch of keys|B1|Avainnippu löytyi takapenkiltä.|The bunch of keys was found on the back seat.
+löytötavara|n|löytötavaran, löytötavaraa|lost property|B1|Vein puhelimen löytötavaratoimistoon.|I took the phone to the lost property office.
+paperi|n|paperin, paperia|paper; document|A1|Tarvitsen paperit huomiseksi.|I need the papers for tomorrow.
+kansio|n|kansion, kansiota|folder|B1|Paperit ovat sinisessä kansiossa.|The papers are in the blue folder.
+muistikirja|n|muistikirjan, muistikirjaa|notebook|A2|Kirjoitan uudet sanat muistikirjaan.|I write new words in a notebook.
+muistilappu|n|muistilapun, muistilappua|sticky note|B1|Jätin sinulle muistilapun.|I left you a note.
+ase|n|aseen, asetta|weapon, gun|B1|Poliisilla on ase.|The police officer has a gun.
+lahjakortti|n|lahjakortin, lahjakorttia|gift card|A2|Sain lahjakortin kauppaan.|I got a gift card for the shop.

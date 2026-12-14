@@ -1,0 +1,51 @@
+Bangladesh|n|Bangladeshin, Bangladeshia|Bangladesh|A1|Olen kotoisin Bangladeshista.|I'm from Bangladesh.
+bangladeshilainen|adj|bangladeshilaisen, bangladeshilaista|Bangladeshi|A1|Hän on bangladeshilainen.|She is Bangladeshi.
+Dhaka|n|Dhakan, Dhakaa|Dhaka|A1|Serkkuni asuu Dhakassa.|My cousin lives in Dhaka.
+Intia|n|Intian, Intiaa|India|A1|Intia on Bangladeshin naapurimaa.|India is Bangladesh's neighbour.
+intialainen|adj|intialaisen, intialaista|Indian|A1|Syömme intialaisessa ravintolassa.|We eat at an Indian restaurant.
+Pakistan|n|Pakistanin, Pakistania|Pakistan|A2|Kollegani on Pakistanista.|My colleague is from Pakistan.
+Nepal|n|Nepalin, Nepalia|Nepal|A2|Ystäväni on Nepalista.|My friend is from Nepal.
+Kiina|n|Kiinan, Kiinaa|China|A1|Puhelin on tehty Kiinassa.|The phone was made in China.
+kiinalainen|adj|kiinalaisen, kiinalaista|Chinese|A1|Tilataan kiinalaista ruokaa.|Let's order Chinese food.
+Japani|n|Japanin, Japania|Japan|A2|Haluan matkustaa Japaniin.|I want to travel to Japan.
+Thaimaa|n|Thaimaan, Thaimaata|Thailand|A2|Moni suomalainen lomailee Thaimaassa.|Many Finns holiday in Thailand.
+Vietnam|n|Vietnamin, Vietnamia|Vietnam|A2|Naapurini on Vietnamista.|My neighbour is from Vietnam.
+Filippiinit|n|Filippiinien, Filippiinejä|the Philippines|A2|Sairaanhoitaja on Filippiineiltä.|The nurse is from the Philippines.
+Irak|n|Irakin, Irakia|Iraq|A2|Hän muutti Suomeen Irakista.|He moved to Finland from Iraq.
+Iran|n|Iranin, Irania|Iran|A2|Iranissa puhutaan persiaa.|Persian is spoken in Iran.
+Afganistan|n|Afganistanin, Afganistania|Afghanistan|A2|Hän on kotoisin Afganistanista.|He is from Afghanistan.
+Turkki|n|Turkin, Turkkia|Turkey|A2|Menimme lomalle Turkkiin.|We went on holiday to Turkey.
+Somalia|n|Somalian, Somaliaa|Somalia|A2|Somalia on Itä-Afrikassa.|Somalia is in East Africa.
+Afrikka|n|Afrikan, Afrikkaa|Africa|A2|Afrikka on suuri maanosa.|Africa is a big continent.
+Ruotsi|n|Ruotsin, Ruotsia|Sweden|A1|Ruotsi on Suomen naapurimaa.|Sweden is Finland's neighbour.
+ruotsalainen|adj|ruotsalaisen, ruotsalaista|Swedish|A1|Hän on ruotsalainen.|He is Swedish.
+Norja|n|Norjan, Norjaa|Norway|A1|Norjassa on vuoria.|Norway has mountains.
+Tanska|n|Tanskan, Tanskaa|Denmark|A2|Tanska on pieni maa.|Denmark is a small country.
+Viro|n|Viron, Viroa|Estonia|A1|Viro on lähellä Suomea.|Estonia is close to Finland.
+virolainen|adj|virolaisen, virolaista|Estonian|A1|Työkaverini on virolainen.|My colleague is Estonian.
+Venäjä|n|Venäjän, Venäjää|Russia|A1|Venäjä on Suomen itänaapuri.|Russia is Finland's eastern neighbour.
+venäläinen|adj|venäläisen, venäläistä|Russian|A1|Hän puhuu venäjää, koska hän on venäläinen.|He speaks Russian because he is Russian.
+Ukraina|n|Ukrainan, Ukrainaa|Ukraine|A2|Moni ukrainalainen asuu nyt Suomessa.|Many Ukrainians now live in Finland.
+Saksa|n|Saksan, Saksaa|Germany|A1|Auto on tehty Saksassa.|The car was made in Germany.
+saksalainen|adj|saksalaisen, saksalaista|German|A1|Ajan saksalaista autoa.|I drive a German car.
+Ranska|n|Ranskan, Ranskaa|France|A1|Pariisi on Ranskan pääkaupunki.|Paris is the capital of France.
+Espanja|n|Espanjan, Espanjaa|Spain|A1|Espanjassa on lämmin.|It's warm in Spain.
+Italia|n|Italian, Italiaa|Italy|A1|Pizza tulee Italiasta.|Pizza comes from Italy.
+Iso-Britannia|n|Iso-Britannian, Iso-Britanniaa|Great Britain|A2|Veljeni asuu Iso-Britanniassa.|My brother lives in Great Britain.
+Yhdysvallat|n|Yhdysvaltojen, Yhdysvaltoja|United States|A2|Serkkuni asuu Yhdysvalloissa.|My cousin lives in the United States.
+amerikkalainen|adj|amerikkalaisen, amerikkalaista|American|A1|Katson amerikkalaista sarjaa.|I watch an American series.
+Kanada|n|Kanadan, Kanadaa|Canada|A2|Kanadassa on paljon järviä.|Canada has many lakes.
+Australia|n|Australian, Australiaa|Australia|A2|Australiassa on kesä, kun Suomessa on talvi.|It's summer in Australia when it's winter in Finland.
+Pohjoismaat|n|Pohjoismaiden, Pohjoismaita|the Nordic countries|B1|Suomi kuuluu Pohjoismaihin.|Finland belongs to the Nordic countries.
+maanosa|n|maanosan, maanosaa|continent|B1|Mikä on maailman suurin maanosa?|What is the world's largest continent?
+naapurimaa|n|naapurimaan, naapurimaata|neighbouring country|B1|Viro on Suomen naapurimaa.|Estonia is Finland's neighbouring country.
+arabia|n|arabian, arabiaa|Arabic|A2|Hän puhuu arabiaa ja suomea.|He speaks Arabic and Finnish.
+hindi|n|hindin, hindiä|Hindi|A2|Ymmärrän vähän hindiä.|I understand a little Hindi.
+urdu|n|urdun, urdua|Urdu|A2|Urdu ja hindi ovat lähellä toisiaan.|Urdu and Hindi are close to each other.
+venäjä|n|venäjän, venäjää|Russian (language)|A2|Asiakas puhui venäjää.|The customer spoke Russian.
+viro|n|viron, viroa|Estonian (language)|A2|Viro muistuttaa suomea.|Estonian resembles Finnish.
+saame|n|saamen, saamea|Sámi (language)|B1|Lapissa puhutaan myös saamea.|Sámi is also spoken in Lapland.
+selkosuomi|n|selkosuomen, selkosuomea|plain Finnish|B1|Uutiset ovat myös selkosuomeksi.|The news is also available in plain Finnish.
+puhekieli|n|puhekielen, puhekieltä|spoken language, colloquial Finnish|B1|Puhekieli on erilaista kuin kirjakieli.|Spoken Finnish is different from written Finnish.
+kirjakieli|n|kirjakielen, kirjakieltä|written standard language|B1|Oppikirjoissa käytetään kirjakieltä.|Textbooks use standard written language.
+murre|n|murteen, murretta|dialect|B1|Savon murre on hauska.|The Savo dialect is fun.

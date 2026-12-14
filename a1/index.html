@@ -120,6 +120,11 @@ td:first-child{font-weight:600;white-space:nowrap}
 .score.good{color:#8a6a12}
 .fc{min-height:220px;display:grid;place-items:center;text-align:center;font:800 clamp(28px,6vw,44px)/1.1 Archivo,sans-serif;padding:20px;border:2px solid var(--blue2);border-radius:14px;background:var(--card);cursor:pointer}
 .fc small{display:block;font:500 20px Inter,sans-serif;color:var(--mut);margin-top:12px}
+.sx-meta{display:block;font-size:15px;margin-top:6px}
+.sx-ex{display:block;font-size:17px;color:var(--ink,inherit);margin-top:10px;line-height:1.35}
+.sx-list{display:grid;gap:8px}
+.sx-item{display:flex;gap:10px;justify-content:space-between;align-items:flex-start;border-top:1px solid var(--line);padding-top:8px;line-height:1.4}
+.sx-lv{font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:6px;padding:0 5px}
 #log{display:flex;flex-direction:column;gap:10px}
 .msg{max-width:min(88%,620px)}
 .msg.me{align-self:flex-end}
@@ -306,6 +311,7 @@ button.big{min-height:52px;font-size:18px;padding:10px 26px}
   <p class="mut" id="due"></p>
   <div class="fc" id="card" tabindex="0" role="button"></div>
   <div class="row" style="margin-top:10px;justify-content:center"><button id="hear">Kuuntele</button><button id="no">Not yet</button><button class="pri" id="yes">Osasin (I knew it)</button></div>
+  <div class="card" id="sanasto"></div>
 </section>
 
 <section id="v-opettaja" hidden>
@@ -324,6 +330,8 @@ button.big{min-height:52px;font-size:18px;padding:10px 26px}
   <div id="toast" class="toast" hidden></div>
 </div>
 <script src="course.js"></script>
+<script src="../vocab/sanasto-data.js"></script>
+<script src="../vocab/sanasto.js"></script>
 <script src="games.js"></script>
 <script src="../agent/harness.js"></script>
 <script src="tutor.js"></script>

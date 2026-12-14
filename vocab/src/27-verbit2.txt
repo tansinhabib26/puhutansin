@@ -1,0 +1,119 @@
+kuunnella|v|3: kuuntelen|listen|A1|Kuuntele tarkasti.|Listen carefully.
+katsella|v|3: katselen|watch, look around|A2|Katselen ikkunasta ulos.|I'm looking out of the window.
+tarkkailla|v|3: tarkkailen|observe|B1|Tarkkailen liikennettä.|I observe the traffic.
+seurata|v|4: seuraan|follow|A2|Seuraa minua.|Follow me.
+etsiskellä|v|3: etsiskelen|look around for|B1|Etsiskelen uutta asuntoa.|I'm looking around for a new flat.
+tilata|v|4: tilaan|order, subscribe|A2|Tilasin lehden.|I subscribed to a magazine.
+peruttaa|v|1: perutan|cancel (have cancelled)|B1|Perutin lääkäriajan.|I cancelled the doctor's appointment.
+perua|v|1: perun|cancel|B1|Peru aika, jos et pääse.|Cancel the appointment if you can't make it.
+siirtää|v|1: siirrän|postpone; move|B1|Voinko siirtää aikaa?|Can I move the appointment?
+varmistaa|v|1: varmistan|make sure, confirm|B1|Varmistan ajan puhelimessa.|I'll confirm the time by phone.
+vahvistaa|v|1: vahvistan|confirm; strengthen|B1|Vahvistimme varauksen.|We confirmed the booking.
+mahtua|v|1: mahdun|fit (in)|B1|Mahtuuko laukku autoon?|Will the bag fit in the car?
+sopia yhteen|phr|1: sopii|go together, match|B1|Nämä värit sopivat yhteen.|These colours go together.
+kiinnittää|v|1: kiinnitän|fasten, attach|B1|Kiinnitä turvavyö.|Fasten your seat belt.
+irrottaa|v|1: irrotan|detach, unplug|B1|Irrota laturi seinästä.|Unplug the charger from the wall.
+kytkeä|v|1: kytken|connect, switch|B1|Kytke laite päälle.|Switch the device on.
+sammuttaa|v|1: sammutan|switch off, extinguish|A2|Sammuta valot.|Turn off the lights.
+sytyttää|v|1: sytytän|light, switch on|A2|Sytytä kynttilä.|Light the candle.
+käynnistää|v|1: käynnistän|start (machine)|B1|Käynnistä auto.|Start the car.
+pysäyttää|v|1: pysäytän|stop (machine)|B1|Pysäytä video.|Stop the video.
+täyttyä|v|1: täyttyy|fill up, be filled|B1|Bussi täyttyi nopeasti.|The bus filled up quickly.
+tyhjentää|v|1: tyhjennän|empty|B1|Tyhjennä roskis.|Empty the bin.
+pakata|v|4: pakkaan|pack|A2|Pakkasin eväät.|I packed a lunch.
+purkaa|v|1: puran|unpack; dismantle|B1|Puran muuttolaatikot.|I'm unpacking the moving boxes.
+koota|v|4: kokoan|assemble, gather|B1|Kokosin huonekalut itse.|I assembled the furniture myself.
+kiivetä|v|4: kiipeän|climb|B1|Lapsi kiipesi puuhun.|The child climbed a tree.
+hypätä|v|4: hyppään|jump|A2|Hyppää veteen!|Jump into the water!
+kääntää|v|1: käännän|turn|B1|Käännä avainta.|Turn the key.
+avautua|v|1: avautuu|open (by itself)|B1|Ovi avautuu automaattisesti.|The door opens automatically.
+sulkeutua|v|1: sulkeutuu|close (by itself)|B1|Kauppa sulkeutuu kahdeksalta.|The shop closes at eight.
+alkaa sataa|phr|1: alkaa|start raining|A2|Alkoi sataa.|It started raining.
+lakata|v|4: lakkaan|cease|B1|Sade lakkasi.|The rain stopped.
+keskeyttää|v|1: keskeytän|interrupt|B1|Anteeksi, että keskeytän.|Sorry to interrupt.
+häiritä|v|5: häiritsen|disturb|B1|Anteeksi, että häiritsen.|Sorry to disturb you.
+hätkähtää|v|1: hätkähdän|startle|B1|Hätkähdin ääntä.|I was startled by the sound.
+huolestuttaa|v|1: huolestuttaa|worry (someone)|B1|Tilanne huolestuttaa minua.|The situation worries me.
+kiukutella|v|3: kiukuttelen|be grumpy, sulk|B1|Lapsi kiukuttelee, koska hän on väsynyt.|The child is sulking because he's tired.
+lohduttaa|v|1: lohdutan|comfort|B1|Lohdutin itkevää lasta.|I comforted the crying child.
+rauhoittua|v|1: rauhoitun|calm down|B1|Rauhoitu!|Calm down!
+innostua|v|1: innostun|get excited|B1|Innostuin uudesta harrastuksesta.|I got excited about a new hobby.
+kiinnostua|v|1: kiinnostun|become interested|B1|Kiinnostuin ohjelmoinnista.|I became interested in programming.
+ihastua|v|1: ihastun|fall for, be charmed|B1|Ihastuin Suomen luontoon.|I fell in love with Finnish nature.
+rakastua|v|1: rakastun|fall in love|B1|Rakastuin häneen heti.|I fell in love with her at once.
+erehtyä|v|1: erehdyn|be mistaken|B1|Erehdyin numerosta.|I got the number wrong.
+sekoittua|v|1: sekoitun|get mixed up|B1|Sanat sekoittuvat päässäni.|The words get mixed up in my head.
+hämmentyä|v|1: hämmennyn|be confused|B1|Hämmennyin kysymyksestä.|I was confused by the question.
+ihmetellä|v|3: ihmettelen|wonder, marvel|B1|Ihmettelen, miksi hän ei vastaa.|I wonder why he doesn't answer.
+kaivata|v|4: kaipaan|miss, long for|B1|Kaipaan perhettäni.|I miss my family.
+odottaa innolla|phr|1: odotan|look forward to|B1|Odotan innolla kesää.|I'm looking forward to summer.
+nauttia|v|1: nautin|enjoy|B1|Nautin auringosta.|I'm enjoying the sun.
+viihtyä|v|1: viihdyn|enjoy being, feel at home|B1|Viihdyn hyvin Suomessa.|I like living in Finland.
+huvittaa|v|1: huvittaa|amuse|B1|Minua huvittaa hänen puheensa.|His talk amuses me.
+kehua|v|1: kehun|praise|B1|Opettaja kehui minua.|The teacher praised me.
+moittia|v|1: moitin|criticise, scold|B1|Älä moiti lasta.|Don't scold the child.
+arvostella|v|3: arvostelen|criticise; review|B1|Hän arvosteli elokuvaa.|He reviewed the film.
+syyttää|v|1: syytän|blame, accuse|B1|Älä syytä minua.|Don't blame me.
+puolustautua|v|1: puolustaudun|defend oneself|B1|Hän yritti puolustautua.|He tried to defend himself.
+tunnustaa|v|1: tunnustan|confess, admit|B1|Tunnustan, että olin väärässä.|I admit I was wrong.
+kieltäytyä|v|1: kieltäydyn|refuse|B1|Hän kieltäytyi maksamasta.|He refused to pay.
+suostua|v|1: suostun|agree to, consent|B1|Suostuin ehdotukseen.|I agreed to the proposal.
+hyväksyä|v|1: hyväksyn|accept|B1|Hyväksyn ehdot.|I accept the terms.
+vastustaa|v|1: vastustan|oppose|B1|Asukkaat vastustavat uutta tietä.|Residents oppose the new road.
+kannattaa|v|1: kannatan|support (an idea)|B1|Kannatan ehdotusta.|I support the proposal.
+äänestää|v|1: äänestän|vote|B1|Kuka äänesti?|Who voted?
+tarkastaa|v|1: tarkastan|inspect|B1|Lipuntarkastaja tarkastaa liput.|The inspector checks the tickets.
+valvoa|v|1: valvon|supervise, monitor|B1|Kamera valvoo pihaa.|A camera monitors the yard.
+mitata|v|4: mittaan|measure|B1|Hoitaja mittasi kuumeen.|The nurse took my temperature.
+punnita|v|5: punnitsen|weigh|B1|Punnitse hedelmät.|Weigh the fruit.
+laskuttaa|v|1: laskutan|invoice, bill|B1|Laskutan Kelaa matkoista.|I bill Kela for the trips.
+veloittaa|v|1: veloitan|charge|B1|Pankki veloittaa palvelumaksun.|The bank charges a service fee.
+hyvittää|v|1: hyvitän|refund, credit|B1|Kauppa hyvitti summan.|The shop refunded the amount.
+tilittää|v|1: tilitän|account for, pay over|B1|Taksiyhtiö tilittää rahat viikoittain.|The taxi company pays out the money weekly.
+investoida|v|2: investoin|invest|B1|Investoin uuteen autoon.|I invested in a new car.
+sijoittaa|v|1: sijoitan|invest; place|B1|Sijoitan rahaa rahastoon.|I invest money in a fund.
+vakuuttaa|v|1: vakuutan|insure; assure|B1|Vakuutin auton.|I insured the car.
+maksaa takaisin|phr|1: maksan|repay|B1|Maksan lainan takaisin.|I'm repaying the loan.
+kirjata|v|4: kirjaan|record, log|B1|Kirjaan ajot ylös.|I log my trips.
+kirjoittaa ylös|phr|1: kirjoitan|write down|A2|Kirjoita numero ylös.|Write the number down.
+merkitä|v|5: merkitsen|mark; mean|B1|Merkitse oikea vastaus.|Mark the correct answer.
+rastittaa|v|1: rastitan|tick (a box)|B1|Rastita sopiva vaihtoehto.|Tick the suitable option.
+alleviivata|v|4: alleviivaan|underline|B1|Alleviivaa verbit.|Underline the verbs.
+lyhentää|v|1: lyhennän|shorten|B1|Lyhennä tekstiä.|Shorten the text.
+taivuttaa|v|1: taivutan|inflect; bend|B1|Taivuta sana oikeaan muotoon.|Inflect the word into the right form.
+täydentää|v|1: täydennän|complete, supplement|B1|Täydennä lauseet.|Complete the sentences.
+yhdistää|v|1: yhdistän|combine, connect, match|B1|Yhdistä sana ja kuva.|Match the word and the picture.
+valmistua|v|1: valmistun|graduate; be completed|B1|Valmistuin vuonna 2018.|I graduated in 2018.
+hakeutua|v|1: hakeudun|seek (to), apply|B1|Hakeuduin hoitoon.|I sought treatment.
+tutustuttaa|v|1: tutustutan|introduce someone to|B1|Opettaja tutustutti meidät kirjastoon.|The teacher introduced us to the library.
+ohjata|v|4: ohjaan|guide, direct; steer|B1|Lääkäri ohjasi minut erikoislääkärille.|The doctor referred me to a specialist.
+opastaa|v|1: opastan|guide, instruct|B1|Opastin turistia.|I guided the tourist.
+neuvoa|v|1: neuvon|advise|A2|Voitko neuvoa minua?|Can you advise me?
+kouluttaa|v|1: koulutan|train, educate|B1|Yritys kouluttaa uudet kuljettajat.|The company trains new drivers.
+kutsua|v|1: kutsun|call (name)|B1|Häntä kutsutaan Tansiksi.|He's called Tansi.
+nimetä|v|4: nimeän|name|B1|He nimesivät vauvan Ayaaniksi.|They named the baby Ayaan.
+tervehtiä|v|1: tervehdin|greet|B1|Tervehdin asiakasta iloisesti.|I greet the customer cheerfully.
+hyvästellä|v|3: hyvästelen|say goodbye|B1|Hyvästelimme lentokentällä.|We said goodbye at the airport.
+halata|v|4: halaan|hug|A2|Halasin äitiäni.|I hugged my mother.
+suudella|v|3: suutelen|kiss|B1|Hän suuteli vaimoaan.|He kissed his wife.
+kätellä|v|3: kättelen|shake hands|B1|Suomessa kätellään tavatessa.|In Finland people shake hands when meeting.
+tuijottaa|v|1: tuijotan|stare|B1|Älä tuijota.|Don't stare.
+vilkuttaa|v|1: vilkutan|wave|B1|Lapsi vilkutti meille.|The child waved to us.
+osoittaa|v|1: osoitan|point; show|B1|Hän osoitti karttaa.|He pointed at the map.
+koputtaa|v|1: koputan|knock|B1|Joku koputti oveen.|Someone knocked on the door.
+soida|v|2: soi|ring|A2|Puhelin soi.|The phone is ringing.
+kuulua|v|1: kuuluu|be heard|B1|Kadulta kuuluu melua.|Noise can be heard from the street.
+haukkua|v|1: haukkuu|bark; insult|B1|Koira haukkuu.|The dog barks.
+kasvattaa|v|1: kasvatan|grow (plants)|B1|Kasvatan tomaatteja parvekkeella.|I grow tomatoes on the balcony.
+istuttaa|v|1: istutan|plant|B1|Istutimme puun.|We planted a tree.
+hoitaa puutarhaa|phr|1: hoidan|do gardening|B1|Mummo hoitaa puutarhaa.|Grandma does the gardening.
+lämmittää|v|1: lämmitän|heat, warm up|A2|Lämmitän saunan.|I'll heat the sauna.
+jäähdyttää|v|1: jäähdytän|cool|B1|Jäähdytä kakku ennen tarjoilua.|Cool the cake before serving.
+pakastaa|v|1: pakastan|freeze (food)|B1|Pakastin marjat.|I froze the berries.
+sulattaa|v|1: sulatan|thaw, defrost|B1|Sulata liha yön aikana.|Thaw the meat overnight.
+kuoria|v|1: kuorin|peel|B1|Kuori perunat.|Peel the potatoes.
+pilkkoa|v|1: pilkon|chop|B1|Pilko vihannekset.|Chop the vegetables.
+kaataa|v|1: kaadan|pour; knock over|B1|Kaada vettä lasiin.|Pour water into the glass.
+annostella|v|3: annostelen|portion out, dose|B1|Annostele lääke ohjeen mukaan.|Dose the medicine according to the instructions.
+niellä|v|3: nielen|swallow|B1|Niele tabletti veden kanssa.|Swallow the tablet with water.
+pureskella|v|3: pureskelen|chew|B1|Pureskele hyvin.|Chew well.

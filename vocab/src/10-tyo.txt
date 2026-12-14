@@ -1,0 +1,95 @@
+työ|n|työn, työtä|work, job|A1|Työ alkaa kahdeksalta.|Work starts at eight.
+töissä|adv||at work|A1|Olen töissä iltaan asti.|I'm at work until the evening.
+töihin|adv||to work|A1|Menen töihin bussilla.|I go to work by bus.
+tehdä töitä|phr|1: teen|work|A1|Teen töitä joka päivä.|I work every day.
+työskennellä|v|3: työskentelen|work|A2|Työskentelen taksinkuljettajana.|I work as a taxi driver.
+työpaikka|n|työpaikan, työpaikkaa|workplace; job|A2|Sain uuden työpaikan.|I got a new job.
+ammatti|n|ammatin, ammattia|profession|A1|Mikä sinun ammattisi on?|What is your profession?
+työnantaja|n|työnantajan, työnantajaa|employer|A2|Työnantaja maksaa palkan kuun lopussa.|The employer pays the salary at the end of the month.
+työntekijä|n|työntekijän, työntekijää|employee, worker|A2|Yrityksessä on 50 työntekijää.|The company has 50 employees.
+työkaveri|n|työkaverin, työkaveria|colleague|A2|Työkaverini on mukava.|My colleague is nice.
+kollega|n|kollegan, kollegaa|colleague|B1|Kysyin neuvoa kollegalta.|I asked a colleague for advice.
+esimies|n|esimiehen, esimiestä|boss, supervisor|A2|Esimies antoi minulle vapaapäivän.|The boss gave me a day off.
+esihenkilö|n|esihenkilön, esihenkilöä|supervisor, manager|B1|Ilmoita sairastumisesta esihenkilölle.|Report your illness to your supervisor.
+pomo|n|pomon, pomoa|boss (casual)|A2|Pomo on lomalla.|The boss is on holiday.
+johtaja|n|johtajan, johtajaa|director, manager|A2|Hän on yrityksen johtaja.|She is the company's director.
+yritys|n|yrityksen, yritystä|company; attempt|A2|Perustin oman yrityksen.|I founded my own company.
+firma|n|firman, firmaa|firm, company (casual)|A2|Hän on töissä isossa firmassa.|He works in a big firm.
+palkka|n|palkan, palkkaa|salary, wage|A1|Palkka tulee tilille 15. päivä.|The salary comes into the account on the 15th.
+tuntipalkka|n|tuntipalkan, tuntipalkkaa|hourly wage|B1|Tuntipalkka on 13 euroa.|The hourly wage is 13 euros.
+palkkakuitti|n|palkkakuitin, palkkakuittia|payslip|B1|Säilytä palkkakuitit.|Keep your payslips.
+työaika|n|työajan, työaikaa|working hours|A2|Työaikani on joustava.|My working hours are flexible.
+työvuoro|n|työvuoron, työvuoroa|work shift|A2|Työvuoroni alkaa kuudelta.|My shift starts at six.
+vuorotyö|n|vuorotyön, vuorotyötä|shift work|B1|Vuorotyö on raskasta.|Shift work is hard.
+yövuoro|n|yövuoron, yövuoroa|night shift|A2|Yövuoro alkaa kymmeneltä.|The night shift starts at ten.
+ylityö|n|ylityön, ylityötä|overtime|B1|Tein viikolla kymmenen tuntia ylitöitä.|I did ten hours of overtime this week.
+osa-aikatyö|n|osa-aikatyön, osa-aikatyötä|part-time work|B1|Etsin osa-aikatyötä.|I'm looking for part-time work.
+kokoaikainen|adj|kokoaikaisen, kokoaikaista|full-time|B1|Haluan kokoaikaisen työn.|I want a full-time job.
+määräaikainen|adj|määräaikaisen, määräaikaista|fixed-term|B1|Sopimus on määräaikainen.|The contract is fixed-term.
+vakituinen|adj|vakituisen, vakituista|permanent|B1|Sain vakituisen työpaikan.|I got a permanent job.
+työsopimus|n|työsopimuksen, työsopimusta|employment contract|B1|Lue työsopimus huolellisesti.|Read the employment contract carefully.
+koeaika|n|koeajan, koeaikaa|probation period|B1|Koeaika on kuusi kuukautta.|The probation period is six months.
+työtodistus|n|työtodistuksen, työtodistusta|work certificate, reference|B1|Pyysin entiseltä työnantajalta työtodistuksen.|I asked my former employer for a work certificate.
+työehtosopimus|n|työehtosopimuksen, työehtosopimusta|collective agreement|B1|Työehtosopimus määrää minimipalkan.|The collective agreement sets the minimum wage.
+ammattiliitto|n|ammattiliiton, ammattiliittoa|trade union|B1|Liityin ammattiliittoon.|I joined a trade union.
+työttömyyskassa|n|työttömyyskassan, työttömyyskassaa|unemployment fund|B1|Työttömyyskassan jäsenenä saat ansiosidonnaista päivärahaa.|As a member of an unemployment fund you get earnings-related allowance.
+työtön|adj|työttömän, työtöntä|unemployed|A2|Olin työtön kolme kuukautta.|I was unemployed for three months.
+työttömyys|n|työttömyyden, työttömyyttä|unemployment|B1|Työttömyys on noussut.|Unemployment has risen.
+työnhakija|n|työnhakijan, työnhakijaa|jobseeker|B1|Ilmoittaudu työnhakijaksi TE-palveluihin.|Register as a jobseeker with the employment services.
+työkkäri|n|työkkärin, työkkäriä|employment office (casual)|B1|Kävin työkkärissä.|I went to the employment office.
+hakea töitä|phr|1: haen|apply for jobs|A2|Haen töitä ravintoloista.|I'm applying for jobs in restaurants.
+työhakemus|n|työhakemuksen, työhakemusta|job application|B1|Kirjoitin työhakemuksen suomeksi.|I wrote the job application in Finnish.
+ansioluettelo|n|ansioluettelon, ansioluetteloa|CV, résumé|B1|Liitä ansioluettelo hakemukseen.|Attach your CV to the application.
+CV|n|CV:n, CV:tä|CV|A2|Päivitin CV:ni.|I updated my CV.
+työpaikkailmoitus|n|työpaikkailmoituksen, työpaikkailmoitusta|job advertisement|B1|Näin kiinnostavan työpaikkailmoituksen.|I saw an interesting job ad.
+työhaastattelu|n|työhaastattelun, työhaastattelua|job interview|B1|Minulla on huomenna työhaastattelu.|I have a job interview tomorrow.
+haastattelu|n|haastattelun, haastattelua|interview|A2|Haastattelu meni hyvin.|The interview went well.
+kokemus|n|kokemuksen, kokemusta|experience|A2|Minulla on viiden vuoden kokemus asiakaspalvelusta.|I have five years' experience in customer service.
+taito|n|taidon, taitoa|skill|A2|Kielitaito on tärkeä.|Language skills are important.
+kielitaito|n|kielitaidon, kielitaitoa|language skills|B1|Kielitaitoni paranee koko ajan.|My language skills keep improving.
+koulutus|n|koulutuksen, koulutusta|education, training|A2|Minulla on IT-alan koulutus.|I have a degree in IT.
+tutkinto|n|tutkinnon, tutkintoa|degree, qualification|B1|Suoritin tutkinnon Bangladeshissa.|I completed my degree in Bangladesh.
+ala|n|alan, alaa|field, sector|A2|Millä alalla olet töissä?|Which field do you work in?
+tehtävä|n|tehtävän, tehtävää|task; duty; exercise|A2|Tehtäväni on palvella asiakkaita.|My task is to serve customers.
+vastuu|n|vastuun, vastuuta|responsibility|B1|Minulla on suuri vastuu matkustajien turvallisuudesta.|I have a big responsibility for passengers' safety.
+asiakaspalvelu|n|asiakaspalvelun, asiakaspalvelua|customer service|A2|Soita asiakaspalveluun.|Call customer service.
+palvella|v|3: palvelen|serve|B1|Miten voin palvella?|How can I help you?
+kokous|n|kokouksen, kokousta|meeting|A2|Kokous alkaa kymmeneltä.|The meeting starts at ten.
+palaveri|n|palaverin, palaveria|meeting (casual)|B1|Meillä on palaveri iltapäivällä.|We have a meeting in the afternoon.
+projekti|n|projektin, projektia|project|A2|Teen uutta projektia.|I'm working on a new project.
+tauko|n|tauon, taukoa|break|A2|Pidän tauon.|I'll take a break.
+ruokatauko|n|ruokatauon, ruokataukoa|lunch break|B1|Ruokatauko on puoli tuntia.|The lunch break is half an hour.
+lomautus|n|lomautuksen, lomautusta|temporary lay-off|B1|Tehdas ilmoitti lomautuksista.|The factory announced lay-offs.
+irtisanoutua|v|1: irtisanoudun|resign|B1|Irtisanouduin vanhasta työstä.|I resigned from my old job.
+irtisanominen|n|irtisanomisen, irtisanomista|dismissal|B1|Irtisanomisaika on kaksi viikkoa.|The notice period is two weeks.
+eläke|n|eläkkeen, eläkettä|pension|B1|Isäni jäi eläkkeelle.|My father retired.
+eläkkeellä|adv||retired|A2|Äitini on eläkkeellä.|My mother is retired.
+lomaraha|n|lomarahan, lomarahaa|holiday bonus|B1|Lomaraha maksetaan kesäkuussa.|The holiday bonus is paid in June.
+vuosiloma|n|vuosiloman, vuosilomaa|annual leave|B1|Pidän vuosiloman heinäkuussa.|I take my annual leave in July.
+työterveyshuolto|n|työterveyshuollon, työterveyshuoltoa|occupational health care|B1|Työterveyshuolto kuuluu työsuhteeseen.|Occupational health care is part of the employment.
+työsuhde|n|työsuhteen, työsuhdetta|employment relationship|B1|Työsuhde alkoi maaliskuussa.|The employment started in March.
+työturvallisuus|n|työturvallisuuden, työturvallisuutta|occupational safety|B1|Työturvallisuus on kaikkien vastuulla.|Occupational safety is everyone's responsibility.
+harjoittelu|n|harjoittelun, harjoittelua|internship, practice|B1|Tein harjoittelun sairaalassa.|I did an internship at a hospital.
+kesätyö|n|kesätyön, kesätyötä|summer job|A2|Nuoret hakevat kesätöitä.|Young people apply for summer jobs.
+opettaja|n|opettajan, opettajaa|teacher|A1|Opettaja puhuu hitaasti.|The teacher speaks slowly.
+siivooja|n|siivoojan, siivoojaa|cleaner|A2|Siivooja tulee illalla.|The cleaner comes in the evening.
+kokki|n|kokin, kokkia|cook, chef|A2|Hän on kokki hotellissa.|He's a cook at a hotel.
+myyjä|n|myyjän, myyjää|salesperson|A1|Myyjä suositteli tätä mallia.|The salesperson recommended this model.
+insinööri|n|insinöörin, insinööriä|engineer|A2|Veljeni on insinööri.|My brother is an engineer.
+ohjelmoija|n|ohjelmoijan, ohjelmoijaa|programmer|A2|Ohjelmoijille on paljon kysyntää.|There is a lot of demand for programmers.
+rakennusmies|n|rakennusmiehen, rakennusmiestä|construction worker|B1|Rakennusmiehet aloittavat aikaisin.|Construction workers start early.
+lähihoitaja|n|lähihoitajan, lähihoitajaa|practical nurse|B1|Hän opiskelee lähihoitajaksi.|She's studying to become a practical nurse.
+kuljetus|n|kuljetuksen, kuljetusta|transport, delivery|B1|Työskentelen kuljetusalalla.|I work in the transport sector.
+lähetti|n|lähetin, lähettiä|courier|B1|Ruokalähetti toi tilauksen.|The food courier brought the order.
+varasto|n|varaston, varastoa|warehouse; storage|A2|Työskentelen varastossa.|I work in a warehouse.
+tuottaa|v|1: tuotan|produce|B1|Tehdas tuottaa paperia.|The factory produces paper.
+ansaita|v|5: ansaitsen|earn|B1|Ansaitsen tarpeeksi elämiseen.|I earn enough to live.
+palkata|v|4: palkkaan|hire|B1|Yritys palkkasi kolme uutta työntekijää.|The company hired three new employees.
+perehdytys|n|perehdytyksen, perehdytystä|orientation, induction|B1|Ensimmäisellä viikolla on perehdytys.|The first week has an orientation.
+kiire|n|kiireen, kiirettä|hurry, rush; busy|A2|Minulla on kiire.|I'm in a hurry.
+kiireinen|adj|kiireisen, kiireistä|busy|A2|Tänään on kiireinen päivä.|Today is a busy day.
+ahkera|adj|ahkeran, ahkeraa|hard-working|B1|Hän on ahkera työntekijä.|She is a hard-working employee.
+luotettava|adj|luotettavan, luotettavaa|reliable|B1|Etsimme luotettavaa kuljettajaa.|We're looking for a reliable driver.
+täsmällinen|adj|täsmällisen, täsmällistä|punctual, precise|B1|Suomessa ollaan täsmällisiä.|People are punctual in Finland.
+osaava|adj|osaavan, osaavaa|skilled, competent|B1|Tarvitsemme osaavia työntekijöitä.|We need skilled workers.
+osata|v|4: osaan|know how to, can|A1|Osaan ajaa autoa.|I can drive a car.

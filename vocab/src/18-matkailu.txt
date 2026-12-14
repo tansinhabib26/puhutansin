@@ -1,0 +1,39 @@
+matkustaa|v|1: matkustan|travel|A1|Matkustamme junalla Ouluun.|We travel to Oulu by train.
+matka|n|matkan, matkaa|trip, journey|A1|Hyvää matkaa!|Have a good trip!
+lomamatka|n|lomamatkan, lomamatkaa|holiday trip|A2|Lomamatka Thaimaahan oli ihana.|The holiday trip to Thailand was lovely.
+ulkomaat|n|ulkomaiden, ulkomaita|abroad, foreign countries|A2|Matkustan usein ulkomaille.|I often travel abroad.
+ulkomailla|adv||abroad|A2|Veljeni on vielä ulkomailla.|My brother is still abroad.
+lentolippu|n|lentolipun, lentolippua|plane ticket|A2|Ostin lentolipun Dhakaan.|I bought a plane ticket to Dhaka.
+varata|v|4: varaan|book, reserve|A2|Varasin hotellihuoneen.|I booked a hotel room.
+varaus|n|varauksen, varausta|booking, reservation|A2|Minulla on varaus nimellä Virtanen.|I have a reservation under the name Virtanen.
+peruuttaa|v|1: peruutan|cancel|B1|Peruutin varauksen.|I cancelled the reservation.
+pakata|v|4: pakkaan|pack|A2|Pakkaan matkalaukun illalla.|I'll pack the suitcase in the evening.
+matkatavarat|n|matkatavaroiden, matkatavaroita|luggage|A2|Matkatavarat ovat hukassa.|The luggage is lost.
+käsimatkatavara|n|käsimatkatavaran, käsimatkatavaraa|hand luggage|B1|Käsimatkatavara saa yleensä painaa kahdeksan kiloa.|Hand luggage may weigh eight kilos.
+lähtöselvitys|n|lähtöselvityksen, lähtöselvitystä|check-in|B1|Lähtöselvitys sulkeutuu tunti ennen lähtöä.|Check-in closes an hour before departure.
+turvatarkastus|n|turvatarkastuksen, turvatarkastusta|security check|B1|Turvatarkastuksessa oli pitkä jono.|There was a long queue at security.
+passintarkastus|n|passintarkastuksen, passintarkastusta|passport control|B1|Passintarkastus meni nopeasti.|Passport control went quickly.
+tulli|n|tullin, tullia|customs|B1|Tullissa tarkistettiin laukku.|My bag was checked at customs.
+portti|n|portin, porttia|gate|A2|Lento lähtee portilta 25.|The flight leaves from gate 25.
+koneeseen nousu|phr||boarding|B1|Koneeseen nousu alkaa kello 14.|Boarding starts at 2 pm.
+laskeutua|v|1: laskeudun|land; descend|B1|Kone laskeutui Helsinki-Vantaalle.|The plane landed at Helsinki-Vantaa.
+nousta|v|3: nousen|take off; rise|A2|Kone nousee ilmaan.|The plane takes off.
+välilasku|n|välilaskun, välilaskua|stopover|B1|Lennolla on välilasku Dohassa.|The flight has a stopover in Doha.
+suora lento|phr||direct flight|B1|Dhakaan ei ole suoraa lentoa.|There's no direct flight to Dhaka.
+meno-paluu|n|meno-paluun, meno-paluuta|return (ticket)|B1|Ostin meno-paluulipun.|I bought a return ticket.
+yhdensuuntainen|adj|yhdensuuntaisen, yhdensuuntaista|one-way|B1|Yhdensuuntainen lippu on halvempi.|A one-way ticket is cheaper.
+majoitus|n|majoituksen, majoitusta|accommodation|B1|Majoitus maksaa sata euroa yöltä.|Accommodation costs a hundred euros a night.
+huone|n|huoneen, huonetta|room|A1|Haluaisin huoneen kahdelle.|I'd like a room for two.
+vastaanotto|n|vastaanoton, vastaanottoa|reception (hotel)|A2|Avain on vastaanotossa.|The key is at reception.
+yöpyä|v|1: yövyn|stay overnight|B1|Yövyimme hotellissa.|We stayed overnight at a hotel.
+yö|n|yön, yötä|night (stay)|A1|Jäämme kolmeksi yöksi.|We'll stay for three nights.
+matkatoimisto|n|matkatoimiston, matkatoimistoa|travel agency|A2|Varasin matkan matkatoimistosta.|I booked the trip from a travel agency.
+opas|n|oppaan, opasta|guide|A2|Opas kertoi kaupungin historiasta.|The guide told us about the city's history.
+nähtävyys|n|nähtävyyden, nähtävyyttä|sight|B1|Mitä nähtävyyksiä täällä on?|What sights are there here?
+matkamuisto|n|matkamuiston, matkamuistoa|souvenir|A2|Ostin matkamuistoja.|I bought souvenirs.
+valuutta|n|valuutan, valuuttaa|currency|B1|Vaihdoin valuuttaa lentokentällä.|I exchanged currency at the airport.
+aikaero|n|aikaeron, aikaeroa|time difference|B1|Talvella Suomen ja Bangladeshin aikaero on neljä tuntia.|In winter the time difference between Finland and Bangladesh is four hours.
+kotimaanmatkailu|n|kotimaanmatkailun, kotimaanmatkailua|domestic tourism|B1|Kotimaanmatkailu on suosittua kesällä.|Domestic tourism is popular in summer.
+Lappi|n|Lapin, Lappia|Lapland|A2|Haluan nähdä Lapin talvella.|I want to see Lapland in winter.
+Tallinna|n|Tallinnan, Tallinnaa|Tallinn|A2|Laiva Tallinnaan lähtee aamulla.|The ship to Tallinn leaves in the morning.
+risteily|n|risteilyn, risteilyä|cruise|B1|Menimme risteilylle Tukholmaan.|We went on a cruise to Stockholm.
