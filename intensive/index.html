@@ -142,8 +142,11 @@ details summary{cursor:pointer;font-weight:600;min-height:32px}
 .ex input{width:min(100%,260px)}
 @media(max-width:700px){.tin{grid-template-columns:minmax(0,1fr)}.meters{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.week{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.node.now,.alien{animation:none}.mt .bar i,.lb i{transition:none}.pop{animation:none}}
+.tchips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}.tchips span{font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
 </style>
 <script src="../standalone.js"></script>
+<script src="../agent/harness.js"></script>
+<script src="tutor.js"></script>
 </head>
 <body>
 <header class="top"><div class="tin">
@@ -410,11 +413,14 @@ const inMine=fi=>S.custom.some(w=>w.fi===fi);
 function renderChat(){ensureChat();$('#scn').value=S.scn;$('#auto').checked=!!S.auto;
  $('#log').innerHTML=S.chat.map((m,i)=>{
   if(m.r==='m')return `<div class="msg me"><div class="bub">${esc(m.fi)}</div>${m.cor?`<div class="pen" style="text-align:left">${esc(m.cor.better)}${(m.cor.notes||[]).map(n=>`<span class="why"><s>${esc(n.wrong)}</s> → <b>${esc(n.right)}</b>: ${esc(n.why)}</span>`).join('')}</div>`:m.checked?'<div class="ok">Oikein! Hyvä.</div>':''}</div>`;
-  return `<div class="msg"><div class="bub"><div>${esc(m.fi)}</div>${m.show?`<div class="en">${esc(m.en)}</div>`:''}<div class="tools"><button class="sm" data-say="${i}">Kuuntele</button><button class="sm" data-en="${i}">${m.show?'Piilota':'English'}</button>${(m.words||[]).map((w,j)=>`<button class="chip ${inMine(w.fi)?'on':''}" data-add="${i}:${j}">${inMine(w.fi)?'✓':'+'} ${esc(w.fi)}</button>`).join('')}</div></div></div>`}).join('');
+  const chips=(m.tools||[]).length?`<div class="tchips">${m.tools.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:'';
+  const acts=(m.acts||[]).map(a=>`<button class="sm pri" data-act="${esc(a.kind)}:${esc(a.skill||'')}">${a.kind==='yki'?'YKI: '+esc(SKEN[a.skill]||''):a.kind==='lesson'?'Avaa oppitunti':'Sanat'} ›</button>`).join('');
+  return `<div class="msg">${chips}<div class="bub"><div>${esc(m.fi)}</div>${m.show?`<div class="en">${esc(m.en)}</div>`:''}<div class="tools">${acts}<button class="sm" data-say="${i}">Kuuntele</button><button class="sm" data-en="${i}">${m.show?'Piilota':'English'}</button>${(m.words||[]).map((w,j)=>`<button class="chip ${inMine(w.fi)?'on':''}" data-add="${i}:${j}">${inMine(w.fi)?'✓':'+'} ${esc(w.fi)}</button>`).join('')}</div></div></div>`}).join('');
 }
 $('#log').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.say)say(S.chat[d.say].fi);
  if(d.en){S.chat[d.en].show=!S.chat[d.en].show;renderChat()}
+ if(d.act){const[k,sk]=d.act.split(':');if(k==='yki'){skill=sk;renderSkills();location.hash='yki';newTask()}else if(k==='lesson'){location.hash='ohjelma';$('#lessonBtn').click()}else location.hash='sanat';return}
  if(d.add){const[i,j]=d.add.split(':');const w=S.chat[i].words[j];if(!inMine(w.fi)){S.custom.push({fi:w.fi,en:w.en});if(S.custom.length>400)S.custom.shift();save();renderChat();renderMine();renderDeck()}}};
 $('#scn').onchange=e=>{S.scn=e.target.value;S.chat=[];save();renderChat()};
 $('#reset').onclick=()=>{S.chat=[];save();renderChat()};
@@ -422,19 +428,17 @@ $('#auto').onchange=e=>{S.auto=e.target.checked;save()};
 let busy=false;
 async function send(){const txt=$('#msg').value.trim();if(!txt||busy)return;if(dOn&&D)D.stop().catch(()=>{});busy=true;$('#send').disabled=true;$('#msg').value='';
  const m={r:'m',fi:txt};S.chat.push(m);renderChat();$('#chatSt').className='st';$('#chatSt').textContent='PuhuTansin kirjoittaa…';
- const s=SCN[S.scn]||SCN.vapaa;const tr=S.chat.slice(-14).map(x=>(x.r==='m'?'Learner: ':'Teacher: ')+x.fi).join('\n');
- try{const j=await ask(`You are PuhuTansin, a warm, patient Finnish teacher chatting with one adult learner. ${who()}
-Scenario: ${s[1]}
-Rules: Reply in natural standard Finnish suited to the learner's level, pushing slightly above it: 1-3 short sentences, then one question that keeps the conversation going. Stay in the role. If the learner writes English or asks how to say something, give the Finnish phrase, then continue. Check the learner's LAST message: if it has real mistakes (case endings, verb forms, word choice, word order, missing words), give the corrected full sentence and up to 3 notes with a short, friendly English explanation. If it is correct or the learner wrote English, correction is null. Ignore capital letters and punctuation. Pick up to 3 useful words or phrases from your reply in basic form for the learner's word list.
-Conversation so far:
-${tr}
-Return ONLY JSON: {"reply":"...","reply_en":"English translation of reply","correction":null,"words":[{"fi":"...","en":"..."}]} where correction, if needed, is {"better":"...","notes":[{"wrong":"...","right":"...","why":"..."}]}`);
-  m.checked=true;m.cor=j.correction&&j.correction.better?j.correction:null;
-  S.chat.push({r:'t',fi:String(j.reply||''),en:String(j.reply_en||''),words:(Array.isArray(j.words)?j.words:[]).slice(0,3).map(w=>({fi:String(w.fi),en:String(w.en)}))});
+ try{const j=await teacher.reply({onStatus:t=>{$('#chatSt').textContent=t}});
+  m.checked=j.reviewed;m.cor=j.cor;
+  S.chat.push({r:'t',fi:j.fi,en:j.en,words:j.words.map(w=>({fi:String(w.fi),en:String(w.en)})),tools:j.tools,acts:j.acts});
   if(S.chat.length>60)S.chat=S.chat.slice(-60);addXP(m.cor?5:10,m.cor?'':'no mistakes');$('#chatSt').textContent='';renderChat();
   if(S.auto)say(S.chat[S.chat.length-1].fi);
  }catch(e){$('#chatSt').className='st err';$('#chatSt').textContent=errText(e);$('#msg').value=txt;S.chat.pop();renderChat()}
  busy=false;$('#send').disabled=false;$('#log').lastElementChild?.scrollIntoView({block:'end',behavior:'smooth'})}
+/* the teacher is an agent with tools: intensive/tutor.js on top of agent/harness.js */
+const teacher=PT_TEACHER.mount({getState:()=>S,save,today,use,decks:()=>V,scenario:()=>(SCN[S.scn]||SCN.vapaa)[1],
+ plan:()=>{const n=dayN(),w=Math.floor((n-1)/7);return{day:n,week:w+1,phase:PH(w),aim:AIM(w),grammar_topic:WEEKS[w][0]+': '+WEEKS[w][1],tasks:tasksFor(n).map((t,i)=>({task:t[1],minutes:t[2],done:isDone(n,i)}))}},
+ review:(fi,r)=>{const v=S.vocab[fi]||{box:0};v.box=r==='again'?0:Math.min(6,v.box+(r==='easy'?2:1));v.due=addD(today(),BOX[v.box]);S.vocab[fi]=v;return{box:v.box,due:v.due}}});
 $('#send').onclick=send;
 $('#msg').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send()}};
 
