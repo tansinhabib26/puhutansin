@@ -1,0 +1,106 @@
+nolla|num|nollan, nollaa|zero|A1|Puhelinnumeroni alkaa nollalla.|My phone number starts with zero.
+yksi|num|yhden, yhtä|one|A1|Minulla on yksi sisko.|I have one sister.
+kaksi|num|kahden, kahta|two|A1|Ostan kaksi lippua.|I'll buy two tickets.
+kolme|num|kolmen, kolmea|three|A1|Meillä on kolme lasta.|We have three children.
+neljä|num|neljän, neljää|four|A1|Kauppa sulkeutuu neljältä.|The shop closes at four.
+viisi|num|viiden, viittä|five|A1|Matka kestää viisi minuuttia.|The trip takes five minutes.
+kuusi|num|kuuden, kuutta|six|A1|Herään kuudelta.|I wake up at six.
+seitsemän|num|seitsemän, seitsemää|seven|A1|Viikossa on seitsemän päivää.|There are seven days in a week.
+kahdeksan|num|kahdeksan, kahdeksaa|eight|A1|Työ alkaa kahdeksalta.|Work starts at eight.
+yhdeksän|num|yhdeksän, yhdeksää|nine|A1|Asun talossa numero yhdeksän.|I live in house number nine.
+kymmenen|num|kymmenen, kymmentä|ten|A1|Odotin kymmenen minuuttia.|I waited ten minutes.
+yksitoista|num|yhdentoista, yhtätoista|eleven|A1|Menen nukkumaan yhdeltätoista.|I go to bed at eleven.
+kaksitoista|num|kahdentoista, kahtatoista|twelve|A1|Vuodessa on kaksitoista kuukautta.|There are twelve months in a year.
+kaksikymmentä|num|kahdenkymmenen, kahtakymmentä|twenty|A1|Lippu maksaa kaksikymmentä euroa.|The ticket costs twenty euros.
+sata|num|sadan, sataa|hundred|A1|Hinta on sata euroa.|The price is a hundred euros.
+tuhat|num|tuhannen, tuhatta|thousand|A2|Vuokra on tuhat euroa kuussa.|The rent is a thousand euros a month.
+miljoona|num|miljoonan, miljoonaa|million|A2|Suomessa asuu noin viisi ja puoli miljoonaa ihmistä.|About five and a half million people live in Finland.
+puoli|num|puolen, puolta|half|A1|Kello on puoli kolme.|It's half past two.
+numero|n|numeron, numeroa|number|A1|Mikä sinun puhelinnumerosi on?|What is your phone number?
+ensimmäinen|num|ensimmäisen, ensimmäistä|first|A1|Tämä on ensimmäinen kertani Suomessa.|This is my first time in Finland.
+kolmas|num|kolmannen, kolmatta|third|A1|Asun kolmannessa kerroksessa.|I live on the third floor.
+viimeinen|adj|viimeisen, viimeistä|last|A1|Tämä on viimeinen bussi tänään.|This is the last bus today.
+seuraava|adj|seuraavan, seuraavaa|next, following|A1|Seuraava juna lähtee kymmenen minuutin päästä.|The next train leaves in ten minutes.
+kerta|n|kerran, kertaa|time, occasion|A1|Kävin siellä kaksi kertaa.|I went there twice.
+kello|n|kellon, kelloa|clock, watch; o'clock|A1|Paljonko kello on?|What time is it?
+tunti|n|tunnin, tuntia|hour; lesson|A1|Työpäivä on kahdeksan tuntia.|The working day is eight hours.
+minuutti|n|minuutin, minuuttia|minute|A1|Odota hetki, tulen viiden minuutin päästä.|Wait a moment, I'll come in five minutes.
+sekunti|n|sekunnin, sekuntia|second|A2|Se kesti vain muutaman sekunnin.|It took only a few seconds.
+hetki|n|hetken, hetkeä|moment|A1|Hetki, olen kohta valmis.|One moment, I'm almost ready.
+päivä|n|päivän, päivää|day|A1|Hyvää päivää!|Good day!
+viikko|n|viikon, viikkoa|week|A1|Olen lomalla kaksi viikkoa.|I'm on holiday for two weeks.
+kuukausi|n|kuukauden, kuukautta|month|A1|Maksan vuokran kerran kuukaudessa.|I pay the rent once a month.
+vuosi|n|vuoden, vuotta|year|A1|Olen asunut täällä viisi vuotta.|I have lived here for five years.
+aamu|n|aamun, aamua|morning|A1|Juon aamulla kahvia.|I drink coffee in the morning.
+aamupäivä|n|aamupäivän, aamupäivää|late morning, forenoon|A1|Lääkäriaika on aamupäivällä.|The doctor's appointment is in the late morning.
+iltapäivä|n|iltapäivän, iltapäivää|afternoon|A1|Tulen kotiin iltapäivällä.|I come home in the afternoon.
+ilta|n|illan, iltaa|evening|A1|Mitä teet tänä iltana?|What are you doing this evening?
+yö|n|yön, yötä|night|A1|Ajan taksia yöllä.|I drive a taxi at night.
+keskiyö|n|keskiyön, keskiyötä|midnight|A2|Kauppa on auki keskiyöhön asti.|The shop is open until midnight.
+tänään|adv||today|A1|Tänään on maanantai.|Today is Monday.
+huomenna|adv||tomorrow|A1|Huomenna on vapaapäivä.|Tomorrow is a day off.
+eilen|adv||yesterday|A1|Eilen satoi lunta.|It snowed yesterday.
+ylihuomenna|adv||the day after tomorrow|A2|Lähden matkalle ylihuomenna.|I leave on a trip the day after tomorrow.
+toissapäivänä|adv||the day before yesterday|A2|Toissapäivänä oli kylmä.|It was cold the day before yesterday.
+maanantai|n|maanantain, maanantaita|Monday|A1|Kurssi alkaa maanantaina.|The course starts on Monday.
+tiistai|n|tiistain, tiistaita|Tuesday|A1|Tiistaina minulla on vapaata.|I'm off on Tuesday.
+keskiviikko|n|keskiviikon, keskiviikkoa|Wednesday|A1|Nähdään keskiviikkona!|See you on Wednesday!
+torstai|n|torstain, torstaita|Thursday|A1|Torstaina syön hernekeittoa.|On Thursday I eat pea soup.
+perjantai|n|perjantain, perjantaita|Friday|A1|Perjantaina menemme ulos.|On Friday we go out.
+lauantai|n|lauantain, lauantaita|Saturday|A1|Lauantaina siivoan kotia.|On Saturday I clean the house.
+sunnuntai|n|sunnuntain, sunnuntaita|Sunday|A1|Sunnuntaina lepään.|On Sunday I rest.
+viikonloppu|n|viikonlopun, viikonloppua|weekend|A1|Hyvää viikonloppua!|Have a nice weekend!
+arkipäivä|n|arkipäivän, arkipäivää|weekday|A2|Arkipäivisin herään kuudelta.|On weekdays I wake up at six.
+tammikuu|n|tammikuun, tammikuuta|January|A1|Tammikuussa on todella kylmä.|It's really cold in January.
+helmikuu|n|helmikuun, helmikuuta|February|A1|Helmikuu on lyhyt kuukausi.|February is a short month.
+maaliskuu|n|maaliskuun, maaliskuuta|March|A1|Maaliskuussa päivät pitenevät.|In March the days get longer.
+huhtikuu|n|huhtikuun, huhtikuuta|April|A1|Huhtikuussa lumi sulaa.|In April the snow melts.
+toukokuu|n|toukokuun, toukokuuta|May|A1|YKI-testi on toukokuussa.|The YKI test is in May.
+kesäkuu|n|kesäkuun, kesäkuuta|June|A1|Juhannus on kesäkuussa.|Midsummer is in June.
+heinäkuu|n|heinäkuun, heinäkuuta|July|A1|Monet suomalaiset lomailevat heinäkuussa.|Many Finns go on holiday in July.
+elokuu|n|elokuun, elokuuta|August|A1|Koulu alkaa elokuussa.|School starts in August.
+syyskuu|n|syyskuun, syyskuuta|September|A1|Syyskuussa lehdet muuttuvat keltaisiksi.|In September the leaves turn yellow.
+lokakuu|n|lokakuun, lokakuuta|October|A1|Lokakuussa sataa paljon.|It rains a lot in October.
+marraskuu|n|marraskuun, marraskuuta|November|A1|Marraskuu on pimeä.|November is dark.
+joulukuu|n|joulukuun, joulukuuta|December|A1|Joulu on joulukuussa.|Christmas is in December.
+kevät|n|kevään, kevättä|spring|A1|Keväällä linnut palaavat.|In spring the birds come back.
+kesä|n|kesän, kesää|summer|A1|Kesällä on valoisaa koko yön.|In summer it's light all night.
+syksy|n|syksyn, syksyä|autumn|A1|Syksyllä sienestän metsässä.|In autumn I pick mushrooms in the forest.
+talvi|n|talven, talvea|winter|A1|Talvella on lunta.|In winter there is snow.
+vuodenaika|n|vuodenajan, vuodenaikaa|season|A2|Mikä on lempivuodenaikasi?|What is your favourite season?
+päivämäärä|n|päivämäärän, päivämäärää|date|A2|Kirjoita päivämäärä tähän.|Write the date here.
+kalenteri|n|kalenterin, kalenteria|calendar|A2|Merkitsen ajan kalenteriin.|I'll mark the time in the calendar.
+aika|n|ajan, aikaa|time; appointment|A1|Minulla ei ole aikaa nyt.|I don't have time now.
+ajoissa|adv||on time|A1|Juna tuli ajoissa.|The train came on time.
+myöhässä|adv||late, delayed|A1|Bussi on myöhässä.|The bus is late.
+etuajassa|adv||early, ahead of time|B1|Juna saapui etuajassa.|The train arrived ahead of time.
+tulevaisuus|n|tulevaisuuden, tulevaisuutta|future|A2|Tulevaisuudessa haluan opiskella lisää.|In the future I want to study more.
+menneisyys|n|menneisyyden, menneisyyttä|past|B1|Älä mieti menneisyyttä liikaa.|Don't think about the past too much.
+nykyään|adv||nowadays|A2|Nykyään kaikki maksavat kortilla.|Nowadays everyone pays by card.
+ennen|adv||before, earlier; in the past|A2|Ennen asuin Bangladeshissa.|Before, I lived in Bangladesh.
+äsken|adv||a moment ago|A2|Hän lähti äsken.|He left a moment ago.
+juuri|adv||just; exactly|A2|Tulin juuri kotiin.|I just came home.
+tällä hetkellä|phr||at the moment|A2|Tällä hetkellä asun Vantaalla.|At the moment I live in Vantaa.
+viime|adj||last (viime viikolla)|A1|Viime viikolla olin sairas.|Last week I was sick.
+ensi|adj||next (ensi vuonna)|A1|Ensi vuonna menen YKI-testiin.|Next year I'll take the YKI test.
+tämä viikko|phr||this week|A1|Tällä viikolla teen paljon töitä.|This week I'm working a lot.
+päästä|postp||in (time from now)|A2|Lähdemme tunnin päästä.|We leave in an hour.
+sitten|postp||ago|A2|Muutin Suomeen kolme vuotta sitten.|I moved to Finland three years ago.
+mennessä|postp||by (a time)|B1|Hakemus pitää jättää perjantaihin mennessä.|The application must be submitted by Friday.
+aikaisemmin|adv||earlier|A2|Tulin töihin aikaisemmin kuin yleensä.|I came to work earlier than usual.
+yleensä|adv||usually|A2|Yleensä syön lounasta kahdeltatoista.|I usually eat lunch at twelve.
+joka päivä|phr||every day|A1|Opiskelen suomea joka päivä.|I study Finnish every day.
+päivittäin|adv||daily|B1|Harjoittelen päivittäin.|I practise daily.
+viikoittain|adv||weekly|B1|Siivous tehdään viikoittain.|Cleaning is done weekly.
+loma|n|loman, lomaa|holiday, vacation|A1|Olen lomalla heinäkuussa.|I'm on holiday in July.
+vapaapäivä|n|vapaapäivän, vapaapäivää|day off|A2|Sunnuntai on minun vapaapäiväni.|Sunday is my day off.
+juhlapyhä|n|juhlapyhän, juhlapyhää|public holiday|B1|Monet kaupat ovat kiinni juhlapyhinä.|Many shops are closed on public holidays.
+joulu|n|joulun, joulua|Christmas|A1|Hyvää joulua!|Merry Christmas!
+uusi vuosi|n|uuden vuoden, uutta vuotta|New Year|A1|Hyvää uutta vuotta!|Happy New Year!
+juhannus|n|juhannuksen, juhannusta|Midsummer|A2|Juhannuksena monet menevät mökille.|At Midsummer many people go to a cottage.
+pääsiäinen|n|pääsiäisen, pääsiäistä|Easter|A2|Pääsiäisenä syödään mämmiä.|At Easter people eat mämmi.
+itsenäisyyspäivä|n|itsenäisyyspäivän, itsenäisyyspäivää|Independence Day|B1|Suomen itsenäisyyspäivä on 6. joulukuuta.|Finland's Independence Day is on 6 December.
+syntymäpäivä|n|syntymäpäivän, syntymäpäivää|birthday|A1|Hyvää syntymäpäivää!|Happy birthday!
+vuosikymmen|n|vuosikymmenen, vuosikymmentä|decade|B1|Kaupunki on muuttunut paljon vuosikymmenessä.|The city has changed a lot in a decade.
+vuorokausi|n|vuorokauden, vuorokautta|24 hours, day and night|B1|Apteekki on auki ympäri vuorokauden.|The pharmacy is open around the clock.
+ajanvaraus|n|ajanvarauksen, ajanvarausta|appointment booking|A2|Ajanvaraus onnistuu verkossa.|You can book an appointment online.

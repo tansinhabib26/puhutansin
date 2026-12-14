@@ -1,0 +1,86 @@
+sää|n|sään, säätä|weather|A1|Millainen sää tänään on?|What's the weather like today?
+sääennuste|n|sääennusteen, sääennustetta|weather forecast|A2|Katso sääennuste ennen lähtöä.|Check the weather forecast before leaving.
+aurinko|n|auringon, aurinkoa|sun|A1|Aurinko paistaa.|The sun is shining.
+aurinkoinen|adj|aurinkoisen, aurinkoista|sunny|A1|Tänään on aurinkoinen päivä.|Today is a sunny day.
+paistaa|v|1: paistaa|shine (sun)|A1|Aurinko paistaa koko päivän.|The sun shines all day.
+pilvi|n|pilven, pilveä|cloud|A1|Taivaalla on pilviä.|There are clouds in the sky.
+pilvinen|adj|pilvisen, pilvistä|cloudy|A1|On pilvistä.|It's cloudy.
+sade|n|sateen, sadetta|rain|A1|Sade alkaa iltapäivällä.|The rain starts in the afternoon.
+sataa|v|1: sataa|rain; fall (snow)|A1|Ulkona sataa.|It's raining outside.
+sateinen|adj|sateisen, sateista|rainy|A2|Syksy on sateinen.|Autumn is rainy.
+lumi|n|lumen, lunta|snow|A1|Maassa on lunta.|There is snow on the ground.
+sataa lunta|phr|1: sataa|snow|A1|Huomenna sataa lunta.|It will snow tomorrow.
+räntä|n|rännän, räntää|sleet|B1|Sataa räntää.|It's sleeting.
+jää|n|jään, jäätä|ice|A1|Järvi on jäässä.|The lake is frozen.
+tuuli|n|tuulen, tuulta|wind|A1|Tuuli on kova.|The wind is strong.
+tuulla|v|3: tuulee|be windy|A2|Tänään tuulee paljon.|It's very windy today.
+myrsky|n|myrskyn, myrskyä|storm|A2|Yöllä oli myrsky.|There was a storm in the night.
+ukkonen|n|ukkosen, ukkosta|thunder, thunderstorm|B1|Illalla tulee ukkonen.|A thunderstorm is coming in the evening.
+salama|n|salaman, salamaa|lightning|B1|Salama iski puuhun.|Lightning struck a tree.
+sumu|n|sumun, sumua|fog|A2|Aamulla oli sumua.|There was fog in the morning.
+pakkanen|n|pakkasen, pakkasta|frost, below-zero temperature|A2|Ulkona on kaksikymmentä astetta pakkasta.|It's twenty degrees below zero outside.
+helle|n|helteen, hellettä|heatwave, hot weather|B1|Heinäkuussa oli helle.|There was a heatwave in July.
+lämpötila|n|lämpötilan, lämpötilaa|temperature|A2|Lämpötila on nolla astetta.|The temperature is zero degrees.
+aste|n|asteen, astetta|degree|A1|Ulkona on viisi astetta lämmintä.|It's five degrees above zero outside.
+kylmä|adj|kylmän, kylmää|cold|A1|Talvella on kylmä.|It's cold in winter.
+lämmin|adj|lämpimän, lämmintä|warm|A1|Tänään on lämmin päivä.|Today is a warm day.
+kuuma|adj|kuuman, kuumaa|hot|A1|Sauna on kuuma.|The sauna is hot.
+viileä|adj|viileän, viileää|cool|A2|Ilta on viileä.|The evening is cool.
+märkä|adj|märän, märkää|wet|A2|Vaatteet ovat märät.|The clothes are wet.
+kuiva|adj|kuivan, kuivaa|dry|A2|Pyykki on jo kuivaa.|The laundry is already dry.
+ilma|n|ilman, ilmaa|air; weather|A2|Tänään on kaunis ilma.|The weather is beautiful today.
+taivas|n|taivaan, taivasta|sky; heaven|A1|Taivas on sininen.|The sky is blue.
+kuu|n|kuun, kuuta|moon; month|A2|Kuu paistaa kirkkaasti.|The moon is shining brightly.
+tähti|n|tähden, tähteä|star|A2|Talvella näkyy paljon tähtiä.|In winter you can see many stars.
+revontulet|n|revontulten, revontulia|northern lights|B1|Näimme revontulet Lapissa.|We saw the northern lights in Lapland.
+kaamos|n|kaamoksen, kaamosta|polar night, dark season|B1|Kaamos on vaikeaa monelle.|The dark season is hard for many.
+yötön yö|phr||nightless night, midnight sun|B1|Kesällä Lapissa on yötön yö.|In summer there's a nightless night in Lapland.
+luonto|n|luonnon, luontoa|nature|A2|Suomen luonto on kaunis.|Finland's nature is beautiful.
+metsä|n|metsän, metsää|forest|A1|Kävelemme metsässä.|We walk in the forest.
+puu|n|puun, puuta|tree; wood|A1|Pihalla on iso puu.|There's a big tree in the yard.
+koivu|n|koivun, koivua|birch|A2|Koivu on Suomen kansallispuu.|The birch is Finland's national tree.
+kuusi|n|kuusen, kuusta|spruce; Christmas tree|A2|Ostimme joulukuusen.|We bought a Christmas tree.
+mänty|n|männyn, mäntyä|pine|B1|Metsässä kasvaa mäntyjä.|Pines grow in the forest.
+kukka|n|kukan, kukkaa|flower|A1|Ostin äidille kukkia.|I bought flowers for my mother.
+ruoho|n|ruohon, ruohoa|grass|A2|Lapset istuvat ruoholla.|The children sit on the grass.
+nurmikko|n|nurmikon, nurmikkoa|lawn|B1|Leikkaan nurmikon.|I'm mowing the lawn.
+lehti|n|lehden, lehteä|leaf|A2|Lehdet putoavat syksyllä.|Leaves fall in autumn.
+kasvi|n|kasvin, kasvia|plant|A2|Kastelen kasveja.|I water the plants.
+kasvaa|v|1: kasvan|grow|A2|Lapset kasvavat nopeasti.|Children grow fast.
+järvi|n|järven, järveä|lake|A1|Suomessa on paljon järviä.|There are many lakes in Finland.
+meri|n|meren, merta|sea|A1|Helsinki on meren rannalla.|Helsinki is by the sea.
+joki|n|joen, jokea|river|A1|Vantaanjoki virtaa Vantaan läpi.|The Vantaa river flows through Vantaa.
+ranta|n|rannan, rantaa|shore, beach|A1|Kesällä menemme rannalle.|In summer we go to the beach.
+saari|n|saaren, saarta|island|A2|Mökki on saaressa.|The cottage is on an island.
+vuori|n|vuoren, vuorta|mountain|A2|Suomessa ei ole korkeita vuoria.|There are no high mountains in Finland.
+tunturi|n|tunturin, tunturia|fell (Lapland hill)|B1|Kiipesimme tunturin huipulle.|We climbed to the top of the fell.
+mäki|n|mäen, mäkeä|hill|A2|Lapset laskevat mäkeä.|The children are sledging down the hill.
+kallio|n|kallion, kalliota|rock, cliff|B1|Istuimme kalliolla meren rannalla.|We sat on a rock by the sea.
+kivi|n|kiven, kiveä|stone, rock|A2|Lapsi heitti kiven veteen.|The child threw a stone into the water.
+hiekka|n|hiekan, hiekkaa|sand|A2|Rannalla on pehmeää hiekkaa.|There is soft sand on the beach.
+pelto|n|pellon, peltoa|field (farm)|B1|Pellolla kasvaa ohraa.|Barley grows in the field.
+suo|n|suon, suota|bog, swamp|B1|Suolla kasvaa hilloja.|Cloudberries grow in the bog.
+eläin|n|eläimen, eläintä|animal|A1|Pidän eläimistä.|I like animals.
+koira|n|koiran, koiraa|dog|A1|Naapurilla on iso koira.|The neighbour has a big dog.
+kissa|n|kissan, kissaa|cat|A1|Kissa nukkuu sohvalla.|The cat sleeps on the sofa.
+lintu|n|linnun, lintua|bird|A1|Linnut laulavat aamulla.|Birds sing in the morning.
+hevonen|n|hevosen, hevosta|horse|A2|Tyttö ratsastaa hevosella.|The girl rides a horse.
+lehmä|n|lehmän, lehmää|cow|A2|Maatilalla on lehmiä.|There are cows on the farm.
+karhu|n|karhun, karhua|bear|A2|Karhu on Suomen kansalliseläin.|The bear is Finland's national animal.
+hirvi|n|hirven, hirveä|elk, moose|A2|Varo hirviä tiellä!|Watch out for elk on the road!
+poro|n|poron, poroa|reindeer|A2|Lapissa näkee poroja.|You can see reindeer in Lapland.
+susi|n|suden, sutta|wolf|B1|Itä-Suomessa elää susia.|Wolves live in Eastern Finland.
+kettu|n|ketun, kettua|fox|B1|Näin ketun metsässä.|I saw a fox in the forest.
+orava|n|oravan, oravaa|squirrel|A2|Orava kiipesi puuhun.|The squirrel climbed up the tree.
+jänis|n|jäniksen, jänistä|hare|B1|Pihalla juoksi jänis.|A hare ran in the yard.
+hiiri|n|hiiren, hiirtä|mouse|A2|Kellarissa on hiiri.|There's a mouse in the cellar.
+hyönteinen|n|hyönteisen, hyönteistä|insect|B1|Kesällä on paljon hyönteisiä.|There are lots of insects in summer.
+hyttynen|n|hyttysen, hyttystä|mosquito|A2|Hyttyset ovat kesän riesa.|Mosquitoes are the nuisance of summer.
+ympäristönsuojelu|n|ympäristönsuojelun, ympäristönsuojelua|environmental protection|B1|Ympäristönsuojelu on tärkeää.|Environmental protection is important.
+ilmasto|n|ilmaston, ilmastoa|climate|B1|Suomen ilmasto on kylmä.|Finland's climate is cold.
+ilmastonmuutos|n|ilmastonmuutoksen, ilmastonmuutosta|climate change|B1|Ilmastonmuutos vaikuttaa kaikkiin.|Climate change affects everyone.
+saastuminen|n|saastumisen, saastumista|pollution|B1|Ilman saastuminen on ongelma suurkaupungeissa.|Air pollution is a problem in big cities.
+luonnonvara|n|luonnonvaran, luonnonvaraa|natural resource|B1|Metsä on Suomen tärkein luonnonvara.|The forest is Finland's most important natural resource.
+kansallispuisto|n|kansallispuiston, kansallispuistoa|national park|B1|Nuuksio on kansallispuisto lähellä Helsinkiä.|Nuuksio is a national park near Helsinki.
+sulaa|v|1: sulaa|melt|B1|Lumi sulaa keväällä.|The snow melts in spring.
+jäätyä|v|1: jäätyy|freeze|B1|Järvi jäätyy joulukuussa.|The lake freezes in December.

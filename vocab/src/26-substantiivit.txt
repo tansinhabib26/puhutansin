@@ -1,0 +1,104 @@
+idea|n|idean, ideaa|idea|A2|Minulla on idea!|I have an idea!
+ajatus|n|ajatuksen, ajatusta|thought, idea|B1|Hyvä ajatus!|Good thought!
+asenne|n|asenteen, asennetta|attitude|B1|Hänellä on positiivinen asenne.|She has a positive attitude.
+arvo|n|arvon, arvoa|value; worth|B1|Perhe on minulle tärkeä arvo.|Family is an important value to me.
+tavoite|n|tavoitteen, tavoitetta|goal, objective|B1|Tavoitteeni on taso B1.|My goal is level B1.
+päämäärä|n|päämäärän, päämäärää|aim|B1|Kaikilla on sama päämäärä.|Everyone has the same aim.
+suunnitelma|n|suunnitelman, suunnitelmaa|plan|A2|Mikä on suunnitelma huomiseksi?|What's the plan for tomorrow?
+ohjelma|n|ohjelman, ohjelmaa|programme, schedule|A2|Mitä ohjelmaa teillä on viikonloppuna?|What's your programme for the weekend?
+aihe|n|aiheen, aihetta|topic, subject|B1|Mikä on kirjoitustehtävän aihe?|What's the topic of the writing task?
+teema|n|teeman, teemaa|theme|B1|Kurssin teema on työelämä.|The course theme is working life.
+otsikko|n|otsikon, otsikkoa|title, heading|B1|Kirjoita otsikko ylös.|Write the heading at the top.
+teksti|n|tekstin, tekstiä|text|A2|Lue teksti ja vastaa kysymyksiin.|Read the text and answer the questions.
+kappale|n|kappaleen, kappaletta|paragraph; chapter|B1|Kirjoita kolme kappaletta.|Write three paragraphs.
+tarina|n|tarinan, tarinaa|story|A2|Kerro minulle tarina.|Tell me a story.
+satu|n|sadun, satua|fairy tale|A2|Luen lapselle sadun.|I read a fairy tale to the child.
+vitsi|n|vitsin, vitsiä|joke|A2|Kerro vitsi!|Tell a joke!
+leikki|n|leikin, leikkiä|play, game (children's)|A2|Se oli vain leikkiä.|It was just a game.
+totuus|n|totuuden, totuutta|truth|B1|Kerro totuus.|Tell the truth.
+valhe|n|valheen, valhetta|lie|B1|Se oli valhe.|That was a lie.
+valehdella|v|3: valehtelen|lie (tell lies)|B1|Älä valehtele minulle.|Don't lie to me.
+salaisuus|n|salaisuuden, salaisuutta|secret|B1|Osaatko pitää salaisuuden?|Can you keep a secret?
+yllätys|n|yllätyksen, yllätystä|surprise|A2|Minulla on sinulle yllätys.|I have a surprise for you.
+onnettomuus|n|onnettomuuden, onnettomuutta|accident; misfortune|A2|Onnettomuus tapahtui aamulla.|The accident happened in the morning.
+vaara|n|vaaran, vaaraa|danger|B1|Liukkaus on suuri vaara.|Slipperiness is a big danger.
+apu|n|avun, apua|help|A1|Kiitos avusta!|Thanks for the help!
+neuvo|n|neuvon, neuvoa|advice|A2|Tarvitsen neuvoa.|I need advice.
+tuki|n|tuen, tukea|support|A2|Kiitos tuesta.|Thanks for the support.
+huolenpito|n|huolenpidon, huolenpitoa|care|B1|Lapset tarvitsevat huolenpitoa.|Children need care.
+luottamus|n|luottamuksen, luottamusta|trust|B1|Luottamus on tärkeää.|Trust is important.
+kunnioitus|n|kunnioituksen, kunnioitusta|respect|B1|Kohtele kaikkia kunnioituksella.|Treat everyone with respect.
+ystävyys|n|ystävyyden, ystävyyttä|friendship|B1|Ystävyys on arvokasta.|Friendship is precious.
+suhde|n|suhteen, suhdetta|relationship; ratio|B1|Meillä on hyvä suhde naapureihin.|We have a good relationship with the neighbours.
+ero|n|eron, eroa|difference; divorce|A2|Mikä on ero näiden sanojen välillä?|What's the difference between these words?
+yhteys|n|yhteyden, yhteyttä|connection|B1|Nettiyhteys on huono.|The internet connection is poor.
+yhteistyö|n|yhteistyön, yhteistyötä|cooperation|B1|Kiitos hyvästä yhteistyöstä.|Thanks for the good cooperation.
+ryhmä|n|ryhmän, ryhmää|group|A2|Työskentelemme ryhmissä.|We work in groups.
+joukko|n|joukon, joukkoa|crowd, group, set|B1|Joukko ihmisiä odotti bussia.|A crowd of people waited for the bus.
+jäsen|n|jäsenen, jäsentä|member|B1|Olen kirjaston jäsen.|I'm a member of the library.
+yhdistys|n|yhdistyksen, yhdistystä|association|B1|Liityin bangladeshilaisten yhdistykseen.|I joined the Bangladeshi association.
+järjestö|n|järjestön, järjestöä|organisation|B1|Järjestö auttaa maahanmuuttajia.|The organisation helps immigrants.
+tila|n|tilan, tilaa|space; state; farm|B1|Autossa on tilaa neljälle.|There's room for four in the car.
+paikka|n|paikan, paikkaa|place, spot|A1|Tämä on hyvä paikka.|This is a good spot.
+suunta|n|suunnan, suuntaa|direction|A2|Mihin suuntaan menet?|Which direction are you going?
+etäisyys|n|etäisyyden, etäisyyttä|distance|B1|Pidä turvallinen etäisyys.|Keep a safe distance.
+koko|n|koon, kokoa|size|A1|Mikä kenkäkoko sinulla on?|What shoe size are you?
+laatu|n|laadun, laatua|quality|B1|Laatu maksaa.|Quality costs.
+määrä|n|määrän, määrää|amount|B1|Lisää pieni määrä suolaa.|Add a small amount of salt.
+luku|n|luvun, lukua|number, figure; chapter|B1|Kirjoita luku sanoina.|Write the number in words.
+lista|n|listan, listaa|list|A2|Tein listan.|I made a list.
+järjestys|n|järjestyksen, järjestystä|order (sequence)|B1|Laita sanat oikeaan järjestykseen.|Put the words in the right order.
+vuoro|n|vuoron, vuoroa|turn; shift|A2|Nyt on sinun vuorosi.|Now it's your turn.
+tapa|n|tavan, tapaa|way, manner|A2|Se on hyvä tapa oppia.|That's a good way to learn.
+keino|n|keinon, keinoa|means, way|B1|Etsin keinoa säästää rahaa.|I'm looking for a way to save money.
+menetelmä|n|menetelmän, menetelmää|method|B1|Tämä menetelmä toimii hyvin.|This method works well.
+prosessi|n|prosessin, prosessia|process|B1|Hakuprosessi kestää kauan.|The application process takes a long time.
+vaihe|n|vaiheen, vaihetta|stage, phase|B1|Missä vaiheessa hakemus on?|What stage is the application at?
+askel|n|askeleen, askelta|step|B1|Tämä on ensimmäinen askel.|This is the first step.
+alku|n|alun, alkua|beginning|A2|Alku on aina vaikea.|The beginning is always hard.
+loppu|n|lopun, loppua|end|A2|Elokuvan loppu oli surullinen.|The end of the film was sad.
+puoli|n|puolen, puolta|side; half|A2|Kadun toisella puolella on kauppa.|There is a shop on the other side of the street.
+reuna|n|reunan, reunaa|edge|B1|Älä seiso laiturin reunalla.|Don't stand at the edge of the platform.
+pinta|n|pinnan, pintaa|surface|B1|Tien pinta on jäässä.|The road surface is icy.
+sisältö|n|sisällön, sisältöä|content|B1|Kirjeen sisältö oli tärkeä.|The letter's content was important.
+merkitys|n|merkityksen, merkitystä|meaning, significance|B1|Mikä on tämän sanan merkitys?|What is the meaning of this word?
+tarkoitus|n|tarkoituksen, tarkoitusta|purpose, intention|B1|Se ei ollut tarkoitus.|That wasn't the intention.
+syy|n|syyn, syytä|reason|A2|Kerro syy.|Tell me the reason.
+tarve|n|tarpeen, tarvetta|need|B1|Tarpeen mukaan voit soittaa.|You can call as needed.
+toive|n|toiveen, toivetta|wish|B1|Onko sinulla toiveita?|Do you have any wishes?
+pyyntö|n|pyynnön, pyyntöä|request|B1|Hyväksyin pyynnön.|I accepted the request.
+vastaus|n|vastauksen, vastausta|reply|A1|Odotan vastausta.|I'm waiting for an answer.
+palaute|n|palautteen, palautetta|feedback|B1|Anna palautetta kurssista.|Give feedback about the course.
+valitus|n|valituksen, valitusta|complaint|B1|Asiakas teki valituksen.|The customer made a complaint.
+kiitos|n|kiitoksen, kiitosta|thanks|A1|Suuri kiitos kaikille.|Big thanks to everyone.
+anteeksipyyntö|n|anteeksipyynnön, anteeksipyyntöä|apology|B1|Hän esitti anteeksipyynnön.|He made an apology.
+lupa|n|luvan, lupaa|permission; permit|A2|Saanko luvan?|May I have permission?
+kielto|n|kiellon, kieltoa|ban, prohibition|B1|Tupakointikielto koskee koko taloa.|The smoking ban applies to the whole building.
+velvoite|n|velvoitteen, velvoitetta|obligation|B1|Työnantajalla on velvoitteita.|The employer has obligations.
+kyky|n|kyvyn, kykyä|ability|B1|Hänellä on kyky oppia nopeasti.|He has the ability to learn fast.
+lahjakkuus|n|lahjakkuuden, lahjakkuutta|talent|B1|Hänellä on lahjakkuutta musiikkiin.|She has a talent for music.
+voima|n|voiman, voimaa|power, strength|B1|Minulla ei ole voimia.|I have no strength.
+energia|n|energian, energiaa|energy|B1|Kahvi antaa energiaa.|Coffee gives energy.
+elämä|n|elämän, elämää|life|A1|Elämä Suomessa on hyvää.|Life in Finland is good.
+elää|v|1: elän|live, be alive|A2|Haluan elää terveesti.|I want to live healthily.
+arki|n|arjen, arkea|everyday life; weekdays|B1|Arki on kiireistä.|Everyday life is busy.
+elämäntapa|n|elämäntavan, elämäntapaa|lifestyle|B1|Terveelliset elämäntavat ovat tärkeitä.|Healthy lifestyles are important.
+tottumus|n|tottumuksen, tottumusta|habit|B1|Se on huono tottumus.|That's a bad habit.
+rutiini|n|rutiinin, rutiinia|routine|B1|Aamurutiinini on yksinkertainen.|My morning routine is simple.
+vapaus|n|vapauden, vapautta|freedom|B1|Yrittäjänä minulla on vapautta.|As an entrepreneur I have freedom.
+menestys|n|menestyksen, menestystä|success|B1|Toivotan sinulle menestystä!|I wish you success!
+epäonni|n|epäonnen, epäonnea|bad luck|B1|Se oli puhdasta epäonnea.|It was pure bad luck.
+virhe|n|virheen, virhettä|error|A2|Kaikki tekevät virheitä.|Everyone makes mistakes.
+vahinko|n|vahingon, vahinkoa|damage; accident (oops)|B1|Se oli vahinko.|It was an accident.
+riski|n|riskin, riskiä|risk|B1|Se on liian suuri riski.|That's too big a risk.
+etu|n|edun, etua|advantage, benefit|B1|Kielitaidosta on etua.|Language skills are an advantage.
+haitta|n|haitan, haittaa|disadvantage, harm|B1|Mitä haittoja siinä on?|What are the disadvantages?
+hyöty|n|hyödyn, hyötyä|benefit, use|B1|Mitä hyötyä siitä on?|What's the use of it?
+vaihtoehto|n|vaihtoehdon, vaihtoehtoa|option, alternative|B1|Meillä on kaksi vaihtoehtoa.|We have two options.
+valinta|n|valinnan, valintaa|choice|B1|Se oli hyvä valinta.|It was a good choice.
+mielikuvitus|n|mielikuvituksen, mielikuvitusta|imagination|B1|Lapsilla on hyvä mielikuvitus.|Children have a good imagination.
+muisti|n|muistin, muistia|memory|B1|Minulla on huono muisti.|I have a bad memory.
+muisto|n|muiston, muistoa|memory (of something)|B1|Minulla on hyviä muistoja lapsuudesta.|I have good memories of childhood.
+lapsuus|n|lapsuuden, lapsuutta|childhood|B1|Vietin lapsuuteni Dhakassa.|I spent my childhood in Dhaka.
+nuoruus|n|nuoruuden, nuoruutta|youth|B1|Nuoruudessani pelasin krikettiä.|In my youth I played cricket.
+vanhuus|n|vanhuuden, vanhuutta|old age|B1|Vanhuus tulee kaikille.|Old age comes to everyone.

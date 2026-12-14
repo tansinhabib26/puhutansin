@@ -1,0 +1,98 @@
+tietysti|adv||of course|A2|Tietysti autan sinua.|Of course I'll help you.
+tietenkin|adv||of course|A2|Tietenkin tulen!|Of course I'm coming!
+varmasti|adv||certainly, surely|A2|Hän tulee varmasti.|He'll certainly come.
+varmaan|adv||probably|A2|Varmaan sataa huomenna.|It'll probably rain tomorrow.
+luultavasti|adv||probably|B1|Hän on luultavasti töissä.|He's probably at work.
+todennäköisesti|adv||most likely|B1|Juna on todennäköisesti myöhässä.|The train is most likely late.
+ilmeisesti|adv||apparently|B1|Ilmeisesti kokous peruttiin.|Apparently the meeting was cancelled.
+oikeastaan|adv||actually|B1|Oikeastaan en halua lähteä.|Actually I don't want to go.
+itse asiassa|phr||in fact|B1|Itse asiassa olen jo syönyt.|In fact, I've already eaten.
+muuten|adv||by the way; otherwise|A2|Muuten, missä avaimet ovat?|By the way, where are the keys?
+ainoastaan|adv||only|B1|Ainoastaan yksi henkilö tuli.|Only one person came.
+erityisesti|adv||especially|B1|Pidän erityisesti suomalaisesta leivästä.|I especially like Finnish bread.
+etenkin|adv||especially|B1|Etenkin talvella ajaminen on vaikeaa.|Especially in winter, driving is hard.
+varsinkin|adv||particularly|B1|Varsinkin aamuisin on ruuhkaa.|There are jams particularly in the mornings.
+lähinnä|adv||mainly|B1|Ajan lähinnä öisin.|I drive mainly at night.
+pääasiassa|adv||mainly|B1|Asiakkaat ovat pääasiassa turisteja.|The customers are mainly tourists.
+yhtäkkiä|adv||suddenly|B1|Yhtäkkiä alkoi sataa.|Suddenly it started to rain.
+äkkiä|adv||quickly, suddenly|B1|Tule äkkiä!|Come quick!
+vähitellen|adv||gradually|B1|Suomen kieli helpottuu vähitellen.|Finnish gets easier gradually.
+hiljalleen|adv||slowly, little by little|B1|Lumi sulaa hiljalleen.|The snow is melting slowly.
+jatkuvasti|adv||constantly|B1|Puhelin soi jatkuvasti.|The phone rings constantly.
+koko ajan|phr||all the time|A2|Sataa koko ajan.|It rains all the time.
+heti kun|phr||as soon as|B1|Soitan heti kun pääsen kotiin.|I'll call as soon as I get home.
+sillä välin|phr||meanwhile|B1|Sillä välin minä teen ruokaa.|Meanwhile I'll make the food.
+samalla|adv||at the same time|B1|Kuuntelen podcastia ja ajan samalla.|I listen to a podcast and drive at the same time.
+samaan aikaan|phr||at the same time|B1|Emme voi olla kaikki samaan aikaan lomalla.|We can't all be on holiday at the same time.
+lopulta|adv||in the end, finally|B1|Lopulta löysin avaimet.|In the end I found the keys.
+vihdoin|adv||at last|B1|Vihdoin kesä!|Summer at last!
+viimein|adv||finally|B1|Ystäväni sai viimein luvan.|My friend finally got the permit.
+aluksi|adv||at first|B1|Aluksi suomi oli tosi vaikeaa.|At first Finnish was really hard.
+alussa|adv||in the beginning|A2|Alussa en ymmärtänyt mitään.|In the beginning I didn't understand anything.
+lopussa|adv||at the end|A2|Kuun lopussa maksan vuokran.|At the end of the month I pay the rent.
+keskellä|adv||in the middle|A2|Pöytä on keskellä huonetta.|The table is in the middle of the room.
+toisaalta|adv||on the other hand|B1|Toisaalta asunto on halpa.|On the other hand, the flat is cheap.
+sen sijaan|phr||instead|B1|En mennyt ulos, vaan katsoin sen sijaan elokuvan.|I didn't go out but watched a film instead.
+vaan|konj||but (rather)|A2|En ole intialainen vaan bangladeshilainen.|I'm not Indian but Bangladeshi.
+siksi|adv||therefore, that's why|A2|Olin sairas, siksi en tullut.|I was sick, that's why I didn't come.
+sen takia|phr||because of that|A2|Satoi, ja sen takia jäimme kotiin.|It rained and because of that we stayed home.
+sen vuoksi|phr||for that reason|B1|Sen vuoksi hakemus hylättiin.|For that reason the application was rejected.
+niin että|phr||so that|B1|Puhu kovempaa, niin että kaikki kuulevat.|Speak louder so that everyone hears.
+mikäli|konj||if, provided that|B1|Mikäli sinulla on kysyttävää, soita.|If you have questions, call.
+paitsi|prep||except|B1|Kaikki tulivat paitsi Matti.|Everyone came except Matti.
+kuten|konj||as, like|B1|Kuten sanoin, olen kiireinen.|As I said, I'm busy.
+ikään kuin|phr||as if|B1|Hän puhui ikään kuin tietäisi kaiken.|He spoke as if he knew everything.
+kunnes|konj||until|B1|Odota, kunnes valo vaihtuu.|Wait until the light changes.
+ennen kuin|phr||before|B1|Syö ennen kuin lähdet.|Eat before you leave.
+sen jälkeen kun|phr||after|B1|Sen jälkeen kun muutin, kaikki muuttui.|After I moved, everything changed.
+sitä paitsi|phr||besides|B1|Sitä paitsi on jo myöhä.|Besides, it's already late.
+ylipäätään|adv||in general, at all|B1|Onko tämä ylipäätään mahdollista?|Is this possible at all?
+yleisesti|adv||generally|B1|Yleisesti ottaen olen tyytyväinen.|Generally speaking I'm satisfied.
+esim.|abbr||e.g. (esimerkiksi)|A2|Ota mukaan esim. passi tai henkilökortti.|Bring e.g. a passport or ID card.
+jne.|abbr||etc. (ja niin edelleen)|B1|Ostin leipää, maitoa, juustoa jne.|I bought bread, milk, cheese etc.
+ks.|abbr||see (katso)|B1|Lisätietoja ks. sivu 5.|For more information see page 5.
+klo|abbr||o'clock (kello)|A1|Kokous on klo 10.|The meeting is at 10.
+n.|abbr||approx. (noin)|B1|Matka kestää n. tunnin.|The trip takes approx. an hour.
+ent.|abbr||former (entinen)|B1|Hän on ent. opettaja.|He is a former teacher.
+puh.|abbr||tel. (puhelin)|A2|Toimiston puh. on 040 123 4567.|The office tel. is 040 123 4567.
+mm.|abbr||among others (muun muassa)|B1|Kurssilla opiskellaan mm. kielioppia.|On the course we study grammar among other things.
+muun muassa|phr||among other things|B1|Ostin muun muassa uuden takin.|Among other things I bought a new coat.
+ja niin edelleen|phr||and so on|B1|Siivosin, pesin pyykkiä ja niin edelleen.|I cleaned, did the laundry and so on.
+eikö niin|phr||isn't it, right?|A2|Sinä olet Rina, eikö niin?|You're Rina, right?
+eikö totta|phr||isn't that so?|B1|Hieno päivä, eikö totta?|Lovely day, isn't it?
+no niin|phr||well then, okay|A2|No niin, lähdetäänkö?|Okay then, shall we go?
+no|interj||well|A1|No, en tiedä.|Well, I don't know.
+ai|interj||oh|A1|Ai, sinäkin olet täällä!|Oh, you're here too!
+aijaa|interj||oh really|A2|Aijaa, en tiennytkään.|Oh really, I didn't know.
+ihanko totta|phr||really?|A2|Ihanko totta? Onnea!|Really? Congratulations!
+oho|interj||oops, whoa|A2|Oho, kaadoin kahvin.|Oops, I spilled the coffee.
+hups|interj||oops|A2|Hups, anteeksi!|Oops, sorry!
+voi ei|phr||oh no|A1|Voi ei, unohdin lompakon!|Oh no, I forgot my wallet!
+harmi|interj||too bad, what a pity|A2|Harmi, että et päässyt.|Too bad you couldn't come.
+sääli|interj||pity, shame|B1|Sääli, että kesä loppui.|A pity that summer ended.
+ei se mitään|phr||never mind, it's okay|A1|Anteeksi! – Ei se mitään.|Sorry! – It's okay.
+ei haittaa|phr||it doesn't matter|A2|Ei haittaa, voin odottaa.|It doesn't matter, I can wait.
+ei hätää|phr||no worries|A2|Ei hätää, ehdimme kyllä.|No worries, we'll make it.
+kaikki hyvin|phr||all good|A1|Onko kaikki hyvin?|Is everything okay?
+mitä sinulle kuuluu|phr||how are you doing|A1|Mitä sinulle kuuluu nykyään?|How are you doing these days?
+kuinka voit|phr||how are you (health)|A2|Kuinka voit tänään?|How are you feeling today?
+anteeksi, mitä|phr||sorry, what? pardon?|A1|Anteeksi, mitä sanoit?|Sorry, what did you say?
+voisitko|phr||could you|A2|Voisitko puhua hitaammin?|Could you speak more slowly?
+saisinko|phr||could I have|A1|Saisinko kahvin?|Could I have a coffee?
+haluaisin|phr||I would like|A1|Haluaisin varata ajan.|I would like to book an appointment.
+olisiko|phr||would there be; would it be|B1|Olisiko teillä aikaa huomenna?|Would you have time tomorrow?
+minun mielestäni|phr||in my opinion|A2|Minun mielestäni tämä on hyvä idea.|In my opinion this is a good idea.
+olla samaa mieltä|phr|3: olen|agree|A2|Olen samaa mieltä kanssasi.|I agree with you.
+olla eri mieltä|phr|3: olen|disagree|B1|Olen eri mieltä.|I disagree.
+riippuu tilanteesta|phr||it depends on the situation|B1|Riippuu tilanteesta, mutta yleensä kyllä.|It depends on the situation, but usually yes.
+toisin sanoen|phr||in other words|B1|Toisin sanoen et tule.|In other words, you're not coming.
+ensinnäkin|adv||firstly|B1|Ensinnäkin haluan kiittää teitä.|Firstly I want to thank you.
+toiseksi|adv||secondly|B1|Toiseksi meidän pitää säästää.|Secondly we must save.
+lopuksi|adv||lastly|B1|Lopuksi haluan sanoa kiitos.|Lastly I want to say thank you.
+yhteenvetona|adv||in summary|B1|Yhteenvetona voin sanoa, että olen tyytyväinen.|In summary I can say that I'm satisfied.
+näin ollen|phr||consequently|B1|Näin ollen hakemus on puutteellinen.|Consequently the application is incomplete.
+kiitos etukäteen|phr||thanks in advance|B1|Kiitos etukäteen avustanne.|Thanks in advance for your help.
+ystävällisin terveisin|phr||kind regards|B1|Lopetan virallisen kirjeen: Ystävällisin terveisin, Anna Virtanen.|I end a formal letter: Kind regards, Anna Virtanen.
+hyvä vastaanottaja|phr||dear recipient (formal letter)|B1|Hyvä vastaanottaja, kirjoitan teille vuokra-asiasta.|Dear recipient, I'm writing to you about the rent.
+terveisin|phr||regards|A2|Kirjoitin viestin loppuun: Terveisin, Rina.|At the end of the message I wrote: Regards, Rina.
+terveisiä|n||greetings|A2|Kerro terveisiä perheellesi!|Say hello to your family!

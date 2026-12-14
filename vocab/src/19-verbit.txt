@@ -1,0 +1,199 @@
+olla|v|3: olen|be; have (minulla on)|A1|Olen kotona.|I'm at home.
+tehdä|v|2: teen|do, make|A1|Mitä teet huomenna?|What are you doing tomorrow?
+haluta|v|4: haluan|want|A1|Haluan oppia suomea.|I want to learn Finnish.
+voida|v|2: voin|can, be able to|A1|Voinko auttaa?|Can I help?
+pitää|v|1: pidän|must (minun pitää); hold|A1|Minun pitää lähteä nyt.|I have to leave now.
+täytyä|v|1: täytyy|must (minun täytyy)|A1|Minun täytyy mennä töihin.|I must go to work.
+tarvita|v|5: tarvitsen|need|A1|Tarvitsen apua.|I need help.
+saada|v|2: saan|may, be allowed|A1|Saanko istua tähän?|May I sit here?
+antaa|v|1: annan|give; let|A1|Anna minulle vettä, kiitos.|Give me water, please.
+ottaa|v|1: otan|take|A1|Otan kahvin.|I'll take a coffee.
+panna|v|3: panen|put|A2|Pane maito jääkaappiin.|Put the milk in the fridge.
+laittaa|v|1: laitan|put; make|A1|Laita takki päälle.|Put your coat on.
+auttaa|v|1: autan|help|A1|Voitko auttaa minua?|Can you help me?
+alkaa|v|1: alkaa|begin, start|A1|Elokuva alkaa kahdeksalta.|The film starts at eight.
+aloittaa|v|1: aloitan|begin (something)|A2|Aloitan uuden työn maanantaina.|I start a new job on Monday.
+loppua|v|1: loppuu|end, run out|A2|Maito loppui.|We ran out of milk.
+lopettaa|v|1: lopetan|stop, quit|A2|Lopetin tupakoinnin.|I quit smoking.
+jatkaa|v|1: jatkan|continue|A2|Jatketaan huomenna.|Let's continue tomorrow.
+jatkua|v|1: jatkuu|go on, continue|B1|Sade jatkuu koko viikon.|The rain continues all week.
+päättyä|v|1: päättyy|end|B1|Kurssi päättyy toukokuussa.|The course ends in May.
+päättää|v|1: päätän|decide; end|A2|Päätin muuttaa Suomeen.|I decided to move to Finland.
+valita|v|5: valitsen|choose|A2|Valitse yksi vaihtoehto.|Choose one option.
+ajatella|v|3: ajattelen|think|A1|Ajattelen sinua.|I'm thinking of you.
+miettiä|v|1: mietin|think about, ponder|A2|Mietin asiaa.|I'm thinking about it.
+uskoa|v|1: uskon|believe|A2|Uskon, että onnistut.|I believe you'll succeed.
+luulla|v|3: luulen|think, suppose|A2|Luulen, että hän tulee.|I think he's coming.
+epäillä|v|3: epäilen|doubt, suspect|B1|Epäilen, että hinta on liian halpa.|I suspect the price is too cheap.
+arvata|v|4: arvaan|guess|A2|Arvaa, mitä tapahtui!|Guess what happened!
+huomata|v|4: huomaan|notice|A2|Huomasin virheen.|I noticed a mistake.
+huomioida|v|2: huomioin|take into account|B1|Huomioi muut matkustajat.|Take other passengers into account.
+tunnistaa|v|1: tunnistan|recognise|B1|En tunnistanut sinua.|I didn't recognise you.
+verrata|v|4: vertaan|compare|B1|Vertaa hintoja ennen ostamista.|Compare prices before buying.
+tutkia|v|1: tutkin|examine, study, research|B1|Lääkäri tutki potilaan.|The doctor examined the patient.
+selvittää|v|1: selvitän|find out, sort out|B1|Selvitän asian huomenna.|I'll sort the matter out tomorrow.
+ratkaista|v|3: ratkaisen|solve|B1|Ratkaisimme ongelman yhdessä.|We solved the problem together.
+suunnitella|v|3: suunnittelen|plan, design|B1|Suunnittelemme matkaa.|We're planning a trip.
+järjestää|v|1: järjestän|organise, arrange|B1|Järjestämme juhlat.|We're organising a party.
+valmistaa|v|1: valmistan|prepare, make, manufacture|B1|Valmistan illallisen.|I'm preparing dinner.
+rakentaa|v|1: rakennan|build|A2|He rakentavat uutta taloa.|They're building a new house.
+tehdä päätös|phr|2: teen|make a decision|B1|Teimme päätöksen yhdessä.|We made the decision together.
+kokeilla|v|3: kokeilen|try (out)|A2|Kokeile tätä!|Try this!
+testata|v|4: testaan|test|B1|Testasin uutta sovellusta.|I tested the new app.
+harkita|v|5: harkitsen|consider|B1|Harkitsen opiskelua.|I'm considering studying.
+olettaa|v|1: oletan|assume|B1|Oletan, että olet samaa mieltä.|I assume you agree.
+odottaa|v|1: odotan|expect; wait|A2|En odottanut sitä.|I didn't expect that.
+yllättää|v|1: yllätän|surprise|B1|Halusin yllättää vaimoni.|I wanted to surprise my wife.
+pelottaa|v|1: pelottaa|frighten (minua pelottaa)|B1|Minua pelottaa ajaa liukkaalla.|Driving on slippery roads scares me.
+väsyttää|v|1: väsyttää|make tired (minua väsyttää)|A2|Minua väsyttää.|I feel sleepy.
+naurattaa|v|1: naurattaa|make laugh|B1|Vitsi nauratti kaikkia.|The joke made everyone laugh.
+harmittaa|v|1: harmittaa|annoy, upset (minua harmittaa)|B1|Minua harmittaa, että myöhästyin.|I'm annoyed that I was late.
+ärsyttää|v|1: ärsyttää|irritate|B1|Melu ärsyttää minua.|The noise irritates me.
+nukahtaa|v|1: nukahdan|fall asleep|A2|Nukahdin sohvalle.|I fell asleep on the sofa.
+herättää|v|1: herätän|wake someone|A2|Herätä minut kuudelta.|Wake me at six.
+istua|v|1: istun|sit|A1|Istu alas.|Sit down.
+seistä|v|3: seison|stand|A2|Seison bussissa.|I stand on the bus.
+maata|v|4: makaan|lie (down)|A2|Makaan sängyssä.|I'm lying in bed.
+käydä|v|2: käyn|visit, go (and come back)|A1|Käyn kaupassa.|I'll pop to the shop.
+kulkea|v|1: kuljen|go, travel, run (bus)|A2|Bussi kulkee joka kymmenes minuutti.|The bus runs every ten minutes.
+liikkua|v|1: liikun|move|B1|Liiku vähintään puoli tuntia päivässä.|Move at least half an hour a day.
+liikuttaa|v|1: liikutan|move (something); touch emotionally|B1|Elokuva liikutti minua.|The film moved me.
+siirtyä|v|1: siirryn|move, shift (oneself)|B1|Siirrytään seuraavaan aiheeseen.|Let's move on to the next topic.
+palata|v|4: palaan|return, come back|A2|Palaan kotiin illalla.|I'll come back home in the evening.
+jäädä|v|2: jään|stay, remain|A2|Jään kotiin.|I'll stay at home.
+pysyä|v|1: pysyn|stay, remain|B1|Pysy autossa.|Stay in the car.
+poistua|v|1: poistun|leave, exit|B1|Poistu rakennuksesta.|Leave the building.
+tulla toimeen|phr|3: tulen|get along; make ends meet|B1|Tulen hyvin toimeen naapureiden kanssa.|I get along well with the neighbours.
+kantaa|v|1: kannan|carry|A2|Kannan laukut sisälle.|I'll carry the bags inside.
+nostaa|v|1: nostan|lift; withdraw (money)|A2|Nostin rahaa automaatista.|I withdrew money from the ATM.
+laskea|v|1: lasken|count; calculate; lower|A2|Laske rahat.|Count the money.
+heittää|v|1: heitän|throw|A2|Heitä roskat roskikseen.|Throw the rubbish in the bin.
+pudota|v|4: putoan|fall, drop|A2|Puhelin putosi maahan.|The phone fell on the ground.
+pudottaa|v|1: pudotan|drop (something)|B1|Pudotin avaimet.|I dropped the keys.
+kaatua|v|1: kaadun|fall over|A2|Kaaduin jäällä.|I fell on the ice.
+vetää|v|1: vedän|pull|A2|Vedä ovesta.|Pull the door.
+työntää|v|1: työnnän|push|A2|Työnnä ovea.|Push the door.
+koskea|v|1: kosken|touch|A2|Älä koske tähän.|Don't touch this.
+pitää kiinni|phr|1: pidän|hold on to|B1|Pidä kiinni kaiteesta.|Hold on to the railing.
+saattaa|v|1: saatan|may (possibility); accompany|B1|Huomenna saattaa sataa.|It may rain tomorrow.
+saavuttaa|v|1: saavutan|reach, achieve|B1|Saavutin tavoitteeni.|I reached my goal.
+menestyä|v|1: menestyn|succeed, do well|B1|Hän menestyi hyvin kokeessa.|She did well in the test.
+voittaa|v|1: voitan|win, beat|A2|Hän voitti arpajaisissa.|He won in the lottery.
+menettää|v|1: menetän|lose (something)|B1|Menetin työpaikkani.|I lost my job.
+kadottaa|v|1: kadotan|lose (misplace)|A2|Kadotin avaimeni.|I lost my keys.
+kadota|v|4: katoan|disappear, get lost|B1|Lompakko katosi.|The wallet disappeared.
+löytyä|v|1: löytyy|be found|A2|Avaimet löytyivät taskusta.|The keys were found in my pocket.
+puuttua|v|1: puuttuu|be missing; intervene|B1|Lomakkeesta puuttuu allekirjoitus.|The signature is missing from the form.
+sisältää|v|1: sisältää|contain, include|B1|Hinta sisältää aamiaisen.|The price includes breakfast.
+kuulua|v|1: kuulun|belong; be heard|A2|Tämä kuuluu minulle.|This belongs to me.
+koostua|v|1: koostuu|consist of|B1|Testi koostuu neljästä osasta.|The test consists of four parts.
+riippua|v|1: riippuu|depend; hang|B1|Se riippuu säästä.|It depends on the weather.
+vaikuttaa|v|1: vaikutan|affect; seem|B1|Sää vaikuttaa liikenteeseen.|The weather affects traffic.
+aiheuttaa|v|1: aiheutan|cause|B1|Liukkaus aiheuttaa onnettomuuksia.|Slipperiness causes accidents.
+johtaa|v|1: johdan|lead, manage|B1|Hän johtaa yritystä.|She runs the company.
+johtua|v|1: johtuu|be due to|B1|Myöhästyminen johtui ruuhkasta.|The delay was due to the traffic jam.
+tapahtua|v|1: tapahtuu|happen|A2|Mitä tapahtui?|What happened?
+muuttua|v|1: muutun|change (become different)|A2|Sää muuttui kylmäksi.|The weather turned cold.
+muuttaa|v|1: muutan|change (something)|A2|Muutin suunnitelmaa.|I changed the plan.
+kasvattaa|v|1: kasvatan|grow, increase|B1|Yritys kasvatti myyntiään.|The company increased its sales.
+lisääntyä|v|1: lisääntyy|increase|B1|Liikenne lisääntyy iltapäivällä.|Traffic increases in the afternoon.
+vähentää|v|1: vähennän|reduce|B1|Vähennän kahvin juontia.|I'm cutting down on coffee.
+vähentyä|v|1: vähentyy|decrease|B1|Työttömyys on vähentynyt.|Unemployment has decreased.
+nousta|v|3: nousee|rise, go up (prices)|A2|Hinnat nousevat.|Prices are rising.
+laskea|v|1: laskee|fall, go down|B1|Lämpötila laskee yöllä.|The temperature drops at night.
+parantaa|v|1: parannan|improve (something)|B1|Haluan parantaa ääntämistäni.|I want to improve my pronunciation.
+pahentua|v|1: pahenee|get worse|B1|Yskä paheni yöllä.|The cough got worse in the night.
+helpottaa|v|1: helpotan|make easier, relieve|B1|Sanakirja helpottaa opiskelua.|A dictionary makes studying easier.
+vaikeuttaa|v|1: vaikeutan|make difficult|B1|Lumi vaikeuttaa liikennettä.|Snow makes traffic difficult.
+estää|v|1: estän|prevent|B1|Rokote estää taudin.|The vaccine prevents the disease.
+sallia|v|1: sallin|allow|B1|Tupakointi ei ole sallittua.|Smoking is not allowed.
+kieltää|v|1: kiellän|forbid; deny|B1|Pysäköinti on kielletty.|Parking is forbidden.
+käskeä|v|1: käsken|order, command|B1|Poliisi käski pysähtyä.|The police ordered us to stop.
+vaatia|v|1: vaadin|demand, require|B1|Työ vaatii kielitaitoa.|The job requires language skills.
+tarjota|v|4: tarjoan|offer|A2|Saanko tarjota kahvit?|May I offer you a coffee?
+suositella|v|3: suosittelen|recommend|B1|Suosittelen tätä ravintolaa.|I recommend this restaurant.
+neuvotella|v|3: neuvottelen|negotiate|B1|Neuvottelimme palkasta.|We negotiated the salary.
+osallistua|v|1: osallistun|participate|B1|Osallistuin kokoukseen.|I took part in the meeting.
+liittyä|v|1: liityn|join; relate to|B1|Kysymys liittyy veroihin.|The question relates to taxes.
+kuulostaa|v|1: kuulostaa|sound|A2|Se kuulostaa hyvältä.|That sounds good.
+näyttää|v|1: näytän|show; look, seem|A2|Näytä passi, kiitos.|Show your passport, please.
+näkyä|v|1: näkyy|be visible|B1|Revontulet näkyivät taivaalla.|The northern lights were visible in the sky.
+tuntua|v|1: tuntuu|feel, seem|A2|Tuntuu hyvältä.|It feels good.
+haista|v|3: haisee|smell (give off)|B1|Täällä haisee savulta.|It smells of smoke here.
+haistaa|v|1: haistan|smell (perceive)|B1|Haistan kahvin tuoksun.|I smell the coffee.
+tuoksua|v|1: tuoksuu|smell (pleasant)|B1|Leipä tuoksuu hyvältä.|The bread smells good.
+koskettaa|v|1: kosketan|touch|B1|Tarina kosketti minua.|The story touched me.
+maistaa|v|1: maistan|taste|A2|Saanko maistaa?|May I taste?
+käyttäytyä|v|1: käyttäydyn|behave|B1|Lapset käyttäytyivät hyvin.|The children behaved well.
+totella|v|3: tottelen|obey|B1|Koira tottelee hyvin.|The dog obeys well.
+välittää|v|1: välitän|care; forward|B1|Välitän sinusta.|I care about you.
+luottaa|v|1: luotan|trust|B1|Luotan sinuun.|I trust you.
+kunnioittaa|v|1: kunnioitan|respect|B1|Kunnioitan vanhempiani.|I respect my parents.
+arvostaa|v|1: arvostan|appreciate, value|B1|Arvostan apuasi.|I appreciate your help.
+hyötyä|v|1: hyödyn|benefit|B1|Hyödyn kurssista paljon.|I benefit a lot from the course.
+kärsiä|v|1: kärsin|suffer|B1|Kärsin selkäkivuista.|I suffer from back pain.
+selviytyä|v|1: selviydyn|cope, survive|B1|Selviydyin ensimmäisestä talvesta.|I survived my first winter.
+tottua|v|1: totun|get used to|B1|Olen tottunut kylmään.|I'm used to the cold.
+sopeutua|v|1: sopeudun|adapt|B1|Sopeuduin nopeasti Suomeen.|I adapted to Finland quickly.
+kuvitella|v|3: kuvittelen|imagine|B1|Kuvittele, että olet lomalla.|Imagine you're on holiday.
+unelmoida|v|2: unelmoin|dream|B1|Unelmoin omasta talosta.|I dream of my own house.
+tarkoittaa|v|1: tarkoitan|mean, intend|A2|Mitä tarkoitat?|What do you mean?
+aikoa|v|1: aion|intend, be going to|A2|Aion mennä YKI-testiin.|I'm going to take the YKI test.
+viitsiä|v|1: viitsin|bother to|B1|En viitsi lähteä ulos sateessa.|I can't be bothered to go out in the rain.
+jaksaa|v|1: jaksan|have the energy, manage|A2|En jaksa enää.|I can't manage any more.
+uskaltaa|v|1: uskallan|dare|B1|Uskallan nyt puhua suomea.|I now dare to speak Finnish.
+ehtiä|v|1: ehdin|have time to|A2|En ehdi syödä aamiaista.|I don't have time to eat breakfast.
+kannattaa|v|1: kannattaa|be worth it; support|B1|Kannattaa varata aika etukäteen.|It's worth booking in advance.
+onnistua|v|1: onnistuu|succeed, work out|A2|Onnistuuko se?|Will it work out?
+menestyä|v|1: menestyn|prosper|B1|Toivon, että yrityksesi menestyy.|I hope your business prospers.
+kehittää|v|1: kehitän|develop|B1|Kehitän uutta sovellusta.|I'm developing a new app.
+luoda|v|2: luon|create|B1|Loin oman verkkosivun.|I created my own website.
+keksiä|v|1: keksin|invent, come up with|B1|Keksin hyvän idean.|I came up with a good idea.
+julkaista|v|3: julkaisen|publish|B1|Julkaisin sovelluksen GitHubissa.|I published the app on GitHub.
+painottaa|v|1: painotan|emphasise|B1|Opettaja painotti ääntämistä.|The teacher emphasised pronunciation.
+kuvata|v|4: kuvaan|film; describe|B1|Kuvasin videon.|I filmed a video.
+esittää|v|1: esitän|present, perform; ask (a question)|B1|Saanko esittää kysymyksen?|May I ask a question?
+tukea|v|1: tuen|support|B1|Perhe tukee minua.|My family supports me.
+puolustaa|v|1: puolustan|defend|B1|Hän puolusti ystäväänsä.|He defended his friend.
+suojata|v|4: suojaan|protect|B1|Suojaa kasvot pakkaselta.|Protect your face from the frost.
+suojella|v|3: suojelen|protect, preserve|B1|Meidän pitää suojella luontoa.|We must protect nature.
+pelastaa|v|1: pelastan|save, rescue|B1|Palomies pelasti lapsen.|The firefighter rescued the child.
+varoa|v|1: varon|beware, be careful|A2|Varo autoa!|Watch out for the car!
+varoittaa|v|1: varoitan|warn|B1|Poliisi varoittaa liukkaista teistä.|The police warn about slippery roads.
+uhata|v|4: uhkaan|threaten|B1|Asiakas uhkasi kuljettajaa.|The customer threatened the driver.
+pelätä|v|4: pelkään|be afraid|A2|Pelkään pimeää.|I'm afraid of the dark.
+varastaa|v|1: varastan|steal|B1|Joku varasti pyöräni.|Someone stole my bike.
+rikkoa|v|1: rikon|break|A2|Rikoin lasin.|I broke a glass.
+mennä rikki|phr|3: menee|break (get broken)|A2|Puhelin meni rikki.|The phone broke.
+korvata|v|4: korvaan|compensate, replace|B1|Vakuutus korvaa vahingon.|The insurance covers the damage.
+vahingoittaa|v|1: vahingoitan|damage, harm|B1|Myrsky vahingoitti taloa.|The storm damaged the house.
+pestä|v|3: pesen|wash|A1|Pese kädet.|Wash your hands.
+kuivata|v|4: kuivaan|dry|A2|Kuivaan pyykit parvekkeella.|I dry the laundry on the balcony.
+silittää|v|1: silitän|iron; stroke|B1|Silitän paidan.|I'm ironing the shirt.
+ommella|v|3: ompelen|sew|B1|Ompelin napin takkiin.|I sewed a button onto the coat.
+neuloa|v|1: neulon|knit|B1|Mummo neuloo sukkia.|Grandma knits socks.
+kastella|v|3: kastelen|water (plants)|B1|Kastelen kukat.|I water the flowers.
+kerätä|v|4: kerään|collect, gather|B1|Keräämme marjoja.|We collect berries.
+jakaa|v|1: jaan|share; divide; deliver|B1|Jaetaan pizza.|Let's share the pizza.
+lainata|v|4: lainaan|borrow|A2|Lainasin kirjan kirjastosta.|I borrowed a book from the library.
+palauttaa|v|1: palautan|return|A2|Palauta kirja ajoissa.|Return the book on time.
+vuokrata|v|4: vuokraan|rent|A2|Vuokrasin auton.|I rented a car.
+omistaa|v|1: omistan|own|B1|Omistan oman taksin.|I own my own taxi.
+kuulua|v|1: kuuluu|be included|B1|Aamiainen kuuluu hintaan.|Breakfast is included in the price.
+hoitaa|v|1: hoidan|look after, take care of|A2|Hoidan lapsia illalla.|I look after the children in the evening.
+auttaa|v|1: autan|help|A1|Autan sinua.|I'll help you.
+kiirehtiä|v|1: kiirehdin|hurry|B1|Kiirehdi, juna lähtee!|Hurry, the train is leaving!
+odotella|v|3: odottelen|wait around|B1|Odottelin asiakasta puoli tuntia.|I waited around for the customer for half an hour.
+viipyä|v|1: viivyn|stay, linger|B1|Viivyn siellä viikon.|I'll stay there for a week.
+myöhästellä|v|3: myöhästelen|be habitually late|B1|Älä myöhästele.|Don't keep being late.
+juhlia|v|1: juhlin|celebrate|A2|Juhlimme Eidiä ystävien kanssa.|We celebrate Eid with friends.
+rukoilla|v|3: rukoilen|pray|B1|Rukoilen viisi kertaa päivässä.|I pray five times a day.
+paastota|v|4: paastoan|fast|B1|Paastoamme ramadanin aikana.|We fast during Ramadan.
+uskoa|v|1: uskon|believe (in)|B1|Uskon Jumalaan.|I believe in God.
+äänestää|v|1: äänestän|vote|B1|Äänestin kuntavaaleissa.|I voted in the municipal elections.
+valvoa|v|1: valvon|stay awake; supervise|B1|Valvoin koko yön.|I stayed up all night.
+harjoitella|v|3: harjoittelen|practise, train|A2|Harjoittelen puhetta peilin edessä.|I practise my speech in front of the mirror.
+treenata|v|4: treenaan|work out|A2|Treenaan salilla.|I work out at the gym.
+venytellä|v|3: venyttelen|stretch|B1|Venyttele treenin jälkeen.|Stretch after the workout.
+hengittää|v|1: hengitän|breathe|B1|Hengitä rauhallisesti.|Breathe calmly.
+juoda|v|2: juon|drink|A1|Juon vettä.|I drink water.

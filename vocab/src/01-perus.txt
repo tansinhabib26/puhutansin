@@ -1,0 +1,162 @@
+hei|interj||hello, hi|A1|Hei, olen Tansin.|Hi, I'm Tansin.
+moi|interj||hi; bye (casual)|A1|Moi, nähdään huomenna!|Bye, see you tomorrow!
+terve|interj||hello (casual); healthy|A1|Terve, mitä kuuluu?|Hello, how are you?
+hyvää huomenta|phr||good morning|A1|Hyvää huomenta, oletko jo herännyt?|Good morning, are you awake already?
+hyvää päivää|phr||good day (formal)|A1|Hyvää päivää, miten voin auttaa?|Good day, how can I help?
+hyvää iltaa|phr||good evening|A1|Hyvää iltaa ja tervetuloa!|Good evening and welcome!
+hyvää yötä|phr||good night|A1|Hyvää yötä, nuku hyvin.|Good night, sleep well.
+näkemiin|interj||goodbye (polite)|A1|Kiitos ja näkemiin!|Thank you and goodbye!
+nähdään|phr||see you|A1|Nähdään maanantaina.|See you on Monday.
+kiitos|interj||thank you; please (when accepting)|A1|Kiitos avusta!|Thanks for the help!
+kiitti|interj||thanks (casual)|A1|Kiitti kyydistä!|Thanks for the ride!
+ole hyvä|phr||here you are; you're welcome|A1|Tässä on kahvisi, ole hyvä.|Here is your coffee, here you are.
+olkaa hyvä|phr||here you are (polite or plural)|A1|Olkaa hyvä ja istukaa.|Please sit down.
+anteeksi|interj||sorry; excuse me|A1|Anteeksi, missä on asema?|Excuse me, where is the station?
+ei kestä|phr||you're welcome, no problem|A1|Kiitos! – Ei kestä.|Thanks! – You're welcome.
+kyllä|adv||yes|A1|Kyllä, puhun vähän suomea.|Yes, I speak a little Finnish.
+joo|interj||yeah (casual)|A1|Joo, tulen kohta.|Yeah, I'm coming soon.
+ei|v|en, et, ei|no; not (negative verb)|A1|Ei, en ole väsynyt.|No, I'm not tired.
+okei|interj||okay|A1|Okei, soitan sinulle illalla.|Okay, I'll call you in the evening.
+tervetuloa|interj||welcome|A1|Tervetuloa Suomeen!|Welcome to Finland!
+hauska tutustua|phr||nice to meet you|A1|Hauska tutustua, minä olen Rina.|Nice to meet you, I'm Rina.
+mitä kuuluu|phr||how are you|A1|Hei Liisa, mitä kuuluu?|Hi Liisa, how are you?
+hyvää kuuluu|phr||I'm fine (answer to mitä kuuluu)|A1|Kiitos, hyvää kuuluu.|Thanks, I'm fine.
+samoin|adv||likewise, the same to you|A1|Hyvää viikonloppua! – Kiitos, samoin.|Have a nice weekend! – Thanks, you too.
+onnea|interj||congratulations; good luck|A1|Onnea uudessa työssä!|Good luck in your new job!
+hyvää ruokahalua|phr||enjoy your meal|A1|Ruoka on valmis, hyvää ruokahalua!|The food is ready, enjoy your meal!
+minä|pron|minun, minua|I|A1|Minä asun Vantaalla.|I live in Vantaa.
+sinä|pron|sinun, sinua|you (singular)|A1|Sinä puhut hyvin suomea.|You speak Finnish well.
+hän|pron|hänen, häntä|he, she|A1|Hän on minun vaimoni.|She is my wife.
+me|pron|meidän, meitä|we|A1|Me syömme yhdessä illalla.|We eat together in the evening.
+te|pron|teidän, teitä|you (plural; polite)|A1|Mistä te olette kotoisin?|Where are you from?
+he|pron|heidän, heitä|they (people)|A1|He tulevat huomenna.|They are coming tomorrow.
+se|pron|sen, sitä|it; that|A1|Se on hyvä idea.|That's a good idea.
+ne|pron|niiden, niitä|they (things); those|A1|Ne ovat minun avaimeni.|Those are my keys.
+tämä|pron|tämän, tätä|this|A1|Tämä on minun kotini.|This is my home.
+tuo|pron|tuon, tuota|that (over there)|A1|Tuo talo on vanha.|That house is old.
+nämä|pron|näiden, näitä|these|A1|Nämä kengät ovat uudet.|These shoes are new.
+nuo|pron|noiden, noita|those (over there)|A1|Nuo ihmiset odottavat bussia.|Those people are waiting for the bus.
+kuka|pron|kenen, ketä|who|A1|Kuka tuo mies on?|Who is that man?
+mikä|pron|minkä, mitä|what, which|A1|Mikä sinun nimesi on?|What is your name?
+mitä|pron||what (partitive)|A1|Mitä sinä teet?|What are you doing?
+missä|adv||where (in what place)|A1|Missä sinä asut?|Where do you live?
+mistä|adv||where from|A1|Mistä sinä olet kotoisin?|Where are you from?
+mihin|adv||where to|A1|Mihin sinä menet?|Where are you going?
+minne|adv||where to|A1|Minne tämä bussi menee?|Where does this bus go?
+milloin|adv||when|A1|Milloin kurssi alkaa?|When does the course start?
+miksi|adv||why|A1|Miksi olet myöhässä?|Why are you late?
+miten|adv||how|A1|Miten pääsen rautatieasemalle?|How do I get to the railway station?
+kuinka|adv||how|A1|Kuinka vanha sinä olet?|How old are you?
+paljonko|adv||how much|A1|Paljonko tämä maksaa?|How much does this cost?
+montako|adv||how many|A1|Montako lasta teillä on?|How many children do you have?
+kuinka paljon|phr||how much, how many|A1|Kuinka paljon maksoit asunnosta?|How much did you pay for the flat?
+kumpi|pron|kumman, kumpaa|which (of two)|A2|Kumpi on parempi, tee vai kahvi?|Which is better, tea or coffee?
+millainen|pron|millaisen, millaista|what kind of|A1|Millainen sää huomenna on?|What will the weather be like tomorrow?
+mikä tahansa|pron||anything, whatever|B1|Voit valita mikä tahansa näistä.|You can choose any of these.
+kuka tahansa|pron||anyone|B1|Kuka tahansa voi oppia suomea.|Anyone can learn Finnish.
+ja|konj||and|A1|Minä ja vaimoni asumme Vantaalla.|My wife and I live in Vantaa.
+tai|konj||or|A1|Haluatko teetä tai kahvia?|Would you like tea or coffee?
+vai|konj||or (in questions)|A1|Tuletko tänään vai huomenna?|Are you coming today or tomorrow?
+mutta|konj||but|A1|Olen väsynyt, mutta onnellinen.|I'm tired but happy.
+koska|konj||because; when (question)|A1|En tule, koska olen sairas.|I'm not coming because I'm sick.
+että|konj||that|A1|Tiedän, että se on vaikeaa.|I know that it's difficult.
+kun|konj||when; as, since|A1|Kun tulen kotiin, syön.|When I come home, I eat.
+jos|konj||if|A1|Jos sataa, otan sateenvarjon.|If it rains, I'll take an umbrella.
+myös|adv||also, too|A1|Minä puhun myös englantia.|I also speak English.
+-kin|part||also, too (suffix)|A2|Minäkin olen väsynyt.|I'm tired too.
+-ko/-kö|part||question suffix|A1|Puhutko suomea?|Do you speak Finnish?
+vain|adv||only, just|A1|Minulla on vain kaksi euroa.|I have only two euros.
+vielä|adv||still; yet; more|A1|Onko kauppa vielä auki?|Is the shop still open?
+jo|adv||already|A1|Oletko jo syönyt?|Have you already eaten?
+ehkä|adv||maybe, perhaps|A1|Ehkä tulen huomenna.|Maybe I'll come tomorrow.
+nyt|adv||now|A1|Nyt minulla on aikaa.|Now I have time.
+sitten|adv||then; ago|A1|Syödään ensin ja sitten lähdetään.|Let's eat first and then leave.
+täällä|adv||here|A1|Täällä on kylmä.|It's cold here.
+tuolla|adv||over there|A1|Bussipysäkki on tuolla.|The bus stop is over there.
+siellä|adv||there|A1|Asuin siellä kaksi vuotta.|I lived there for two years.
+tänne|adv||(to) here|A1|Tule tänne!|Come here!
+sinne|adv||(to) there|A1|Menen sinne bussilla.|I'll go there by bus.
+täältä|adv||from here|A1|Täältä on lyhyt matka keskustaan.|It's a short trip to the centre from here.
+sieltä|adv||from there|A1|Tulin juuri sieltä.|I just came from there.
+tässä|adv||here (very near)|A1|Tässä on passini.|Here is my passport.
+siinä|adv||there; in it|A1|Siinä on virhe.|There is a mistake in it.
+hyvin|adv||well; very|A1|Nukuin hyvin.|I slept well.
+paljon|adv||a lot, much, many|A1|Kiitos paljon!|Thanks a lot!
+vähän|adv||a little|A1|Puhun vähän suomea.|I speak a little Finnish.
+liian|adv||too (much)|A1|Tämä on liian kallis.|This is too expensive.
+tosi|adv||really, very (casual)|A1|Tämä on tosi hyvää.|This is really good.
+todella|adv||really, truly|A2|Olen todella iloinen.|I'm really glad.
+aika|adv||quite, rather|A2|Se oli aika vaikea tehtävä.|It was quite a difficult task.
+melko|adv||fairly, rather|A2|Asunto on melko pieni.|The flat is fairly small.
+erittäin|adv||extremely, very|B1|Tämä asia on erittäin tärkeä.|This matter is extremely important.
+aina|adv||always|A1|Juon aina kahvia aamulla.|I always drink coffee in the morning.
+usein|adv||often|A1|Käyn usein kirjastossa.|I often go to the library.
+joskus|adv||sometimes|A1|Joskus teen töitä yöllä.|Sometimes I work at night.
+harvoin|adv||rarely|A2|Syön harvoin lihaa.|I rarely eat meat.
+ei koskaan|phr||never|A1|En ole koskaan käynyt Lapissa.|I have never been to Lapland.
+koskaan|adv||ever|A2|Oletko koskaan nähnyt revontulia?|Have you ever seen the northern lights?
+taas|adv||again|A1|Sataa taas.|It's raining again.
+uudestaan|adv||again, once more|A2|Voitko sanoa sen uudestaan?|Can you say it again?
+heti|adv||at once, right away|A1|Tulen heti.|I'm coming right away.
+kohta|adv||soon, in a moment|A1|Bussi tulee kohta.|The bus is coming soon.
+pian|adv||soon|A2|Nähdään pian!|See you soon!
+myöhemmin|adv||later|A2|Soitan sinulle myöhemmin.|I'll call you later.
+aikaisin|adv||early|A1|Herään aikaisin.|I wake up early.
+myöhään|adv||late|A1|Menin nukkumaan myöhään.|I went to bed late.
+ensin|adv||first|A1|Ensin pese kädet.|First wash your hands.
+lopuksi|adv||finally, at the end|A2|Lopuksi kiitän kaikkia.|Finally, I thank everyone.
+yhdessä|adv||together|A1|Me opiskelemme yhdessä.|We study together.
+yksin|adv||alone|A1|Asun yksin.|I live alone.
+kanssa|postp||with (after genitive)|A1|Menen elokuviin ystävän kanssa.|I'm going to the movies with a friend.
+ilman|prep||without (with partitive)|A2|Juon kahvin ilman sokeria.|I drink coffee without sugar.
+luona|postp||at someone's place|A2|Olin eilen ystävän luona.|I was at a friend's place yesterday.
+luokse|postp||to someone's place|A2|Menen illalla äidin luokse.|I'm going to my mother's in the evening.
+luota|postp||from someone's place|A2|Tulin juuri lääkärin luota.|I just came from the doctor's.
+vieressä|postp||next to|A1|Pankki on kaupan vieressä.|The bank is next to the shop.
+edessä|postp||in front of|A1|Odotan sinua aseman edessä.|I'll wait for you in front of the station.
+takana|postp||behind|A1|Auto on talon takana.|The car is behind the house.
+päällä|postp||on top of|A1|Avaimet ovat pöydän päällä.|The keys are on the table.
+alla|postp||under|A1|Kissa on sängyn alla.|The cat is under the bed.
+välissä|postp||between|A2|Kauppa on pankin ja kirjaston välissä.|The shop is between the bank and the library.
+lähellä|postp||near|A1|Asun lähellä asemaa.|I live near the station.
+kaukana|adv||far away|A1|Koulu on kaukana.|The school is far away.
+keskellä|postp||in the middle of|A2|Talo on keskellä metsää.|The house is in the middle of the forest.
+ympärillä|postp||around|B1|Pöydän ympärillä istui perhe.|The family sat around the table.
+kautta|postp||via, through|B1|Lensin Dohan kautta.|I flew via Doha.
+mukaan|postp||according to; along|A2|Sääennusteen mukaan huomenna sataa.|According to the forecast, it will rain tomorrow.
+jälkeen|postp||after|A1|Ruoan jälkeen juon kahvia.|After the meal I drink coffee.
+ennen|prep||before|A1|Ennen töitä käyn suihkussa.|Before work I take a shower.
+aikana|postp||during|A2|Kesän aikana opin paljon.|During the summer I learned a lot.
+asti|postp||until; as far as|A2|Kauppa on auki kymmeneen asti.|The shop is open until ten.
+saakka|postp||until, up to|B1|Olen töissä iltaan saakka.|I'm at work until the evening.
+lähtien|postp||since, starting from|B1|Asun Suomessa vuodesta 2019 lähtien.|I've lived in Finland since 2019.
+vuoksi|postp||because of|B1|Lento peruttiin sään vuoksi.|The flight was cancelled because of the weather.
+takia|postp||because of|A2|En nukkunut melun takia.|I didn't sleep because of the noise.
+puolesta|postp||on behalf of; for|B1|Kiitos kaikkien puolesta.|Thanks on behalf of everyone.
+sijaan|postp||instead of|B1|Otan teetä kahvin sijaan.|I'll have tea instead of coffee.
+lisäksi|adv||in addition, besides|B1|Lisäksi tarvitset passikuvan.|In addition, you need a passport photo.
+esimerkiksi|adv||for example|A2|Pidän urheilusta, esimerkiksi jalkapallosta.|I like sport, for example football.
+eli|konj||that is, in other words|B1|Tule ajoissa eli ennen kahdeksaa.|Come on time, that is before eight.
+siis|adv||so, therefore|A2|Olet siis uusi täällä?|So you're new here?
+kuitenkin|adv||however, still|B1|Sää oli huono, mutta lähdimme kuitenkin.|The weather was bad, but we left anyway.
+vaikka|konj||although, even if|B1|Menin töihin, vaikka olin väsynyt.|I went to work although I was tired.
+jotta|konj||so that|B1|Puhun hitaasti, jotta ymmärrät.|I speak slowly so that you understand.
+kuin|konj||than; as, like|A2|Helsinki on isompi kuin Vantaa.|Helsinki is bigger than Vantaa.
+niin|adv||so; yes (agreeing)|A2|Olen niin väsynyt.|I'm so tired.
+sekä|konj||and, as well as|B1|Tarvitset passin sekä oleskeluluvan.|You need a passport as well as a residence permit.
+joko … tai|konj||either … or|B1|Maksa joko kortilla tai käteisellä.|Pay either by card or in cash.
+ei … eikä|konj||neither … nor|B1|En juo kahvia enkä teetä.|I drink neither coffee nor tea.
+jotain|pron||something|A2|Haluatko jotain juotavaa?|Do you want something to drink?
+joku|pron|jonkun, jotakuta|someone|A2|Joku soitti ovikelloa.|Someone rang the doorbell.
+jokin|pron|jonkin, jotakin|something, some|B1|Jokin on vialla.|Something is wrong.
+kaikki|pron|kaikkien, kaikkia|all, everything, everyone|A1|Kaikki ovat tervetulleita.|Everyone is welcome.
+jokainen|pron|jokaisen, jokaista|every, each|A2|Jokainen päivä on erilainen.|Every day is different.
+mikään|pron|minkään, mitään|nothing, anything (negative)|A2|En ymmärrä mitään.|I don't understand anything.
+kukaan|pron|kenenkään, ketään|nobody, anybody (negative)|A2|Kukaan ei vastannut.|Nobody answered.
+oma|adj|oman, omaa|own|A2|Minulla on oma auto.|I have my own car.
+itse|pron|itsensä|self, myself|A2|Tein tämän itse.|I made this myself.
+toinen|pron|toisen, toista|other, another; second|A1|Haluan toisen kupin kahvia.|I want another cup of coffee.
+muu|pron|muun, muuta|other, else|A2|Tarvitsetko muuta?|Do you need anything else?
+sama|adj|saman, samaa|same|A1|Meillä on sama opettaja.|We have the same teacher.
+eri|adj||different (indeclinable)|A2|Asumme eri kaupungeissa.|We live in different cities.
+molemmat|pron|molempien, molempia|both|A2|Molemmat lapset ovat koulussa.|Both children are at school.

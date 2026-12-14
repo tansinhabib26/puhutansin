@@ -1,0 +1,97 @@
+ihminen|n|ihmisen, ihmistä|person, human|A1|Hän on mukava ihminen.|He is a nice person.
+ihmiset|n|ihmisten, ihmisiä|people|A1|Ihmiset odottavat bussia.|People are waiting for the bus.
+mies|n|miehen, miestä|man; husband|A1|Tuo mies on minun naapurini.|That man is my neighbour.
+nainen|n|naisen, naista|woman|A1|Nainen kysyi tietä.|A woman asked for directions.
+lapsi|n|lapsen, lasta|child|A1|Lapsi leikkii pihalla.|The child is playing in the yard.
+lapset|n|lasten, lapsia|children|A1|Lapset menevät kouluun kahdeksaksi.|The children go to school by eight.
+poika|n|pojan, poikaa|boy; son|A1|Meidän poikamme on viisivuotias.|Our son is five years old.
+tyttö|n|tytön, tyttöä|girl|A1|Tyttö lukee kirjaa.|The girl is reading a book.
+tytär|n|tyttären, tytärtä|daughter|A1|Heidän tyttärensä opiskelee Tampereella.|Their daughter studies in Tampere.
+vauva|n|vauvan, vauvaa|baby|A1|Vauva nukkuu.|The baby is sleeping.
+nuori|adj|nuoren, nuorta|young; a young person|A1|Hän on vielä nuori.|He is still young.
+aikuinen|n|aikuisen, aikuista|adult|A2|Aikuisten lippu maksaa kolme euroa.|An adult ticket costs three euros.
+vanhus|n|vanhuksen, vanhusta|elderly person|B1|Autan vanhusta kantamaan kassit.|I help the old person carry the bags.
+perhe|n|perheen, perhettä|family|A1|Minun perheeni asuu Bangladeshissa.|My family lives in Bangladesh.
+vanhemmat|n|vanhempien, vanhempia|parents|A1|Vanhempani tulevat kylään kesällä.|My parents are coming to visit in summer.
+äiti|n|äidin, äitiä|mother|A1|Soitan äidille joka sunnuntai.|I call my mother every Sunday.
+isä|n|isän, isää|father|A1|Isäni on eläkkeellä.|My father is retired.
+vaimo|n|vaimon, vaimoa|wife|A1|Vaimoni opiskelee suomea.|My wife is studying Finnish.
+aviomies|n|aviomiehen, aviomiestä|husband|A1|Hänen aviomiehensä on lääkäri.|Her husband is a doctor.
+puoliso|n|puolison, puolisoa|spouse|A2|Puoliso voi hakea oleskelulupaa perhesiteen perusteella.|A spouse can apply for a residence permit on the basis of family ties.
+veli|n|veljen, veljeä|brother|A1|Veljeni asuu Lontoossa.|My brother lives in London.
+sisko|n|siskon, siskoa|sister|A1|Minulla on kaksi siskoa.|I have two sisters.
+sisar|n|sisaren, sisarta|sister (formal)|A2|Hänellä ei ole sisaria.|She has no sisters.
+sisarus|n|sisaruksen, sisarusta|sibling|A2|Montako sisarusta sinulla on?|How many siblings do you have?
+isoäiti|n|isoäidin, isoäitiä|grandmother|A1|Isoäitini on 80-vuotias.|My grandmother is 80 years old.
+isoisä|n|isoisän, isoisää|grandfather|A1|Isoisä kertoo hauskoja tarinoita.|Grandfather tells funny stories.
+mummo|n|mummon, mummoa|grandma|A1|Lapset menevät mummolle viikonlopuksi.|The children go to grandma's for the weekend.
+pappa|n|papan, pappaa|grandpa|A1|Pappa lukee lehteä.|Grandpa reads the paper.
+lapsenlapsi|n|lapsenlapsen, lapsenlasta|grandchild|A2|Heillä on neljä lapsenlasta.|They have four grandchildren.
+setä|n|sedän, setää|uncle (father's brother)|A2|Setäni asuu Dhakassa.|My uncle lives in Dhaka.
+eno|n|enon, enoa|uncle (mother's brother)|A2|Eno tuli kylään.|My uncle came to visit.
+täti|n|tädin, tätiä|aunt|A2|Tätini on opettaja.|My aunt is a teacher.
+serkku|n|serkun, serkkua|cousin|A2|Serkkuni asuu myös Suomessa.|My cousin also lives in Finland.
+anoppi|n|anopin, anoppia|mother-in-law|B1|Anoppi tulee meille jouluksi.|My mother-in-law is coming to us for Christmas.
+appi|n|apen, appea|father-in-law|B1|Appeni on hyvin ystävällinen.|My father-in-law is very kind.
+sukulainen|n|sukulaisen, sukulaista|relative|A2|Monet sukulaiseni asuvat ulkomailla.|Many of my relatives live abroad.
+suku|n|suvun, sukua|family, relatives (extended)|A2|Koko suku kokoontui juhliin.|The whole family gathered for the party.
+ystävä|n|ystävän, ystävää|friend|A1|Hän on minun paras ystäväni.|He is my best friend.
+kaveri|n|kaverin, kaveria|friend, buddy|A1|Menen kaverin kanssa uimaan.|I'm going swimming with a friend.
+tuttu|n|tutun, tuttua|acquaintance; familiar|A2|Tapasin kaupassa vanhan tutun.|I met an old acquaintance at the shop.
+naapuri|n|naapurin, naapuria|neighbour|A1|Naapuri auttoi minua muutossa.|The neighbour helped me with the move.
+poikaystävä|n|poikaystävän, poikaystävää|boyfriend|A2|Hänen poikaystävänsä on suomalainen.|Her boyfriend is Finnish.
+tyttöystävä|n|tyttöystävän, tyttöystävää|girlfriend|A2|Hänen tyttöystävänsä opiskelee lääketiedettä.|His girlfriend studies medicine.
+kumppani|n|kumppanin, kumppania|partner|B1|Kumppanini ja minä asumme yhdessä.|My partner and I live together.
+naimisissa|adv||married|A1|Olemme olleet naimisissa kaksi vuotta.|We have been married for two years.
+naimaton|adj|naimattoman, naimatonta|unmarried, single|A2|Hän on vielä naimaton.|She is still unmarried.
+eronnut|adj|eronneen, eronnutta|divorced|A2|Hän on eronnut ja asuu yksin.|He is divorced and lives alone.
+leski|n|lesken, leskeä|widow, widower|B1|Hänestä tuli leski nuorena.|She became a widow young.
+avioliitto|n|avioliiton, avioliittoa|marriage|B1|Avioliitto on rekisteröity Bangladeshissa.|The marriage is registered in Bangladesh.
+häät|n|häiden, häitä|wedding|A2|Häät pidettiin kesällä.|The wedding was held in summer.
+mennä naimisiin|phr|1: menen|get married|A2|He menivät naimisiin viime vuonna.|They got married last year.
+erota|v|4: eroan|divorce; resign; separate|B1|He erosivat kolme vuotta sitten.|They divorced three years ago.
+raskaana|adv||pregnant|B1|Siskoni on raskaana.|My sister is pregnant.
+syntyä|v|1: synnyn|be born|A2|Synnyin Bangladeshissa.|I was born in Bangladesh.
+kuolla|v|3: kuolen|die|A2|Isoisäni kuoli viime vuonna.|My grandfather died last year.
+nimi|n|nimen, nimeä|name|A1|Mikä sinun nimesi on?|What is your name?
+etunimi|n|etunimen, etunimeä|first name|A1|Kirjoita etunimi ja sukunimi.|Write your first name and surname.
+sukunimi|n|sukunimen, sukunimeä|surname|A1|Mikä on sukunimesi?|What is your surname?
+ikä|n|iän, ikää|age|A1|Ikä on vain numero.|Age is just a number.
+vuotias|adj|vuotiaan, vuotiasta|years old|A1|Olen kolmekymmentävuotias.|I am thirty years old.
+syntymäaika|n|syntymäajan, syntymäaikaa|date of birth|A2|Kirjoita syntymäaikasi lomakkeeseen.|Write your date of birth on the form.
+kotimaa|n|kotimaan, kotimaata|home country|A1|Mikä on sinun kotimaasi?|What is your home country?
+kotoisin|adv||originally (from)|A1|Olen kotoisin Bangladeshista.|I'm originally from Bangladesh.
+kansalaisuus|n|kansalaisuuden, kansalaisuutta|citizenship, nationality|A2|Haen Suomen kansalaisuutta.|I'm applying for Finnish citizenship.
+suomalainen|adj|suomalaisen, suomalaista|Finnish; a Finn|A1|Hän on suomalainen.|He is Finnish.
+ulkomaalainen|n|ulkomaalaisen, ulkomaalaista|foreigner|A2|Vantaalla asuu paljon ulkomaalaisia.|Many foreigners live in Vantaa.
+maahanmuuttaja|n|maahanmuuttajan, maahanmuuttajaa|immigrant|A2|Kurssi on tarkoitettu maahanmuuttajille.|The course is meant for immigrants.
+kieli|n|kielen, kieltä|language; tongue|A1|Puhun kolmea kieltä.|I speak three languages.
+äidinkieli|n|äidinkielen, äidinkieltä|mother tongue|A2|Äidinkieleni on bengali.|My mother tongue is Bengali.
+suomi|n|suomen, suomea|Finnish (language); Finland (Suomi)|A1|Opiskelen suomea joka päivä.|I study Finnish every day.
+ruotsi|n|ruotsin, ruotsia|Swedish (language); Sweden (Ruotsi)|A2|Suomessa puhutaan myös ruotsia.|Swedish is also spoken in Finland.
+englanti|n|englannin, englantia|English (language); England (Englanti)|A1|Puhutko englantia?|Do you speak English?
+bengali|n|bengalin, bengalia|Bengali|A1|Puhumme kotona bengalia.|We speak Bengali at home.
+maa|n|maan, maata|country; land; ground|A1|Suomi on kaunis maa.|Finland is a beautiful country.
+kaupunki|n|kaupungin, kaupunkia|city, town|A1|Vantaa on iso kaupunki.|Vantaa is a big city.
+asukas|n|asukkaan, asukasta|resident, inhabitant|B1|Vantaalla on yli 240 000 asukasta.|Vantaa has over 240,000 inhabitants.
+herra|n|herran, herraa|Mr; gentleman|A2|Herra Virtanen, tervetuloa.|Mr Virtanen, welcome.
+rouva|n|rouvan, rouvaa|Mrs; lady|A2|Rouva Korhonen odottaa sinua.|Mrs Korhonen is waiting for you.
+neiti|n|neidin, neitiä|Miss|B1|Neiti, saisinko laskun?|Miss, could I have the bill?
+nuoriso|n|nuorison, nuorisoa|youth, young people|B1|Nuorisotalo on auki iltaisin.|The youth centre is open in the evenings.
+sukupolvi|n|sukupolven, sukupolvea|generation|B1|Nuori sukupolvi käyttää paljon puhelimia.|The young generation uses phones a lot.
+kasvattaa|v|1: kasvatan|raise, bring up; grow|B1|On vaikea kasvattaa lapsia yksin.|It's hard to raise children alone.
+huolehtia|v|1: huolehdin|take care of|B1|Huolehdin isästäni, kun hän on sairas.|I take care of my father when he is ill.
+tavata|v|4: tapaan|meet|A1|Tapasin vaimoni yliopistossa.|I met my wife at university.
+tutustua|v|1: tutustun|get to know|A2|Haluan tutustua uusiin ihmisiin.|I want to get to know new people.
+esitellä|v|3: esittelen|introduce, present|B1|Saanko esitellä vaimoni?|May I introduce my wife?
+rakastaa|v|1: rakastan|love|A1|Rakastan sinua.|I love you.
+ikävöidä|v|2: ikävöin|miss, long for|B1|Ikävöin perhettäni.|I miss my family.
+ikävä|n|ikävän, ikävää|longing; (minulla on ikävä) I miss|A2|Minulla on ikävä sinua.|I miss you.
+yhteys|n|yhteyden, yhteyttä|contact, connection|A2|Pidämme yhteyttä videopuheluilla.|We keep in touch by video calls.
+vieras|n|vieraan, vierasta|guest; stranger; foreign|A2|Meille tulee vieraita lauantaina.|We're having guests on Saturday.
+kylään|adv||(go) visiting|A2|Tule meille kylään!|Come and visit us!
+käydä kylässä|phr|2: käyn|visit someone|A2|Kävimme kylässä naapurin luona.|We visited the neighbour.
+juhlia|v|1: juhlin|celebrate|A2|Juhlimme syntymäpäivää ravintolassa.|We celebrated the birthday at a restaurant.
+juhla|n|juhlan, juhlaa|party, celebration|A1|Juhla alkaa kuudelta.|The party starts at six.
+lahja|n|lahjan, lahjaa|gift, present|A1|Ostin äidille lahjan.|I bought a gift for my mother.
+onnitella|v|3: onnittelen|congratulate|B1|Onnittelen sinua uudesta työpaikasta!|I congratulate you on your new job!

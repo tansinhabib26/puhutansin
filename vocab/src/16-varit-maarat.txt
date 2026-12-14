@@ -1,0 +1,74 @@
+väri|n|värin, väriä|colour|A1|Mikä on lempivärisi?|What is your favourite colour?
+punainen|adj|punaisen, punaista|red|A1|Talo on punainen.|The house is red.
+sininen|adj|sinisen, sinistä|blue|A1|Suomen lipussa on sininen risti.|Finland's flag has a blue cross.
+keltainen|adj|keltaisen, keltaista|yellow|A1|Keltainen auto on minun.|The yellow car is mine.
+vihreä|adj|vihreän, vihreää|green|A1|Kesällä kaikki on vihreää.|In summer everything is green.
+musta|adj|mustan, mustaa|black|A1|Juon mustaa kahvia.|I drink black coffee.
+valkoinen|adj|valkoisen, valkoista|white|A1|Lumi on valkoista.|Snow is white.
+harmaa|adj|harmaan, harmaata|grey|A1|Taivas on harmaa.|The sky is grey.
+ruskea|adj|ruskean, ruskeaa|brown|A1|Minulla on ruskeat kengät.|I have brown shoes.
+oranssi|adj|oranssin, oranssia|orange|A1|Hänellä on oranssi pipo.|He has an orange beanie.
+violetti|adj|violetin, violettia|purple|A2|Ostin violetin paidan.|I bought a purple shirt.
+vaaleanpunainen|adj|vaaleanpunaisen, vaaleanpunaista|pink|A2|Tyttö haluaa vaaleanpunaisen pyörän.|The girl wants a pink bike.
+muoto|n|muodon, muotoa|shape, form|B1|Pöytä on pyöreän muotoinen.|The table is round in shape.
+pyöreä|adj|pyöreän, pyöreää|round|A2|Meillä on pyöreä pöytä.|We have a round table.
+neliö|n|neliön, neliötä|square; square metre|A2|Asunto on 50 neliötä.|The flat is 50 square metres.
+kolmio|n|kolmion, kolmiota|triangle|B1|Piirrä kolmio.|Draw a triangle.
+ympyrä|n|ympyrän, ympyrää|circle|B1|Lapset seisovat ympyrässä.|The children stand in a circle.
+viiva|n|viivan, viivaa|line|B1|Allekirjoita viivalle.|Sign on the line.
+materiaali|n|materiaalin, materiaalia|material|B1|Mistä materiaalista tämä on tehty?|What material is this made of?
+puu|n|puun, puuta|wood|A2|Pöytä on tehty puusta.|The table is made of wood.
+metalli|n|metallin, metallia|metal|B1|Tuoli on metallia.|The chair is metal.
+muovi|n|muovin, muovia|plastic|A2|Lajittele muovi erikseen.|Sort plastic separately.
+lasi|n|lasin, lasia|glass (material)|A2|Lasi meni rikki.|The glass broke.
+pahvi|n|pahvin, pahvia|cardboard|B1|Pahvilaatikot kierrätetään.|Cardboard boxes are recycled.
+villa|n|villan, villaa|wool|A2|Sukat ovat villaa.|The socks are wool.
+puuvilla|n|puuvillan, puuvillaa|cotton|B1|Paita on puuvillaa.|The shirt is cotton.
+nahka|n|nahan, nahkaa|leather|B1|Ostin nahkatakin.|I bought a leather jacket.
+kulta|n|kullan, kultaa|gold; darling|A2|Sormus on kultaa.|The ring is gold.
+hopea|n|hopean, hopeaa|silver|B1|Hän voitti hopeaa.|He won silver.
+määrä|n|määrän, määrää|amount, quantity|B1|Määrä on liian pieni.|The amount is too small.
+osa|n|osan, osaa|part|A2|Osa ihmisistä tuli myöhässä.|Some of the people came late.
+puolet|n|puolien, puolia|half (of)|A2|Puolet ajasta olen autossa.|Half of the time I'm in the car.
+kaikki|pron|kaikkien, kaikkia|all|A1|Söin kaikki keksit.|I ate all the biscuits.
+enemmän|adv||more|A1|Haluan oppia enemmän.|I want to learn more.
+vähemmän|adv||less, fewer|A2|Syön vähemmän sokeria.|I eat less sugar.
+eniten|adv||most|A2|Pidän eniten kesästä.|I like summer most.
+vähiten|adv||least|B1|Kuka teki vähiten virheitä?|Who made the fewest mistakes?
+lisää|adv||more (additional)|A1|Saisinko lisää kahvia?|Could I have more coffee?
+tarpeeksi|adv||enough|A2|Onko sinulla tarpeeksi rahaa?|Do you have enough money?
+liikaa|adv||too much|A2|Söin liikaa.|I ate too much.
+muutama|pron|muutaman, muutamaa|a few|A2|Odota muutama minuutti.|Wait a few minutes.
+moni|pron|monen, monta|many (a)|A1|Monta ihmistä tuli juhlaan.|Many people came to the party.
+monet|pron|monien, monia|many|A2|Monet suomalaiset käyvät saunassa.|Many Finns go to the sauna.
+useat|pron|useiden, useita|several|B1|Soitin sinulle useita kertoja.|I called you several times.
+jonkin verran|phr||to some extent, somewhat|B1|Ymmärrän ruotsia jonkin verran.|I understand Swedish to some extent.
+noin|adv||about, approximately; like that|A1|Matka kestää noin tunnin.|The trip takes about an hour.
+suunnilleen|adv||roughly|B1|Hinta on suunnilleen sama.|The price is roughly the same.
+melkein|adv||almost|A2|Olen melkein valmis.|I'm almost ready.
+lähes|adv||nearly|B1|Lähes kaikki tulivat.|Nearly everyone came.
+ainakin|adv||at least|A2|Tarvitsen ainakin tunnin.|I need at least an hour.
+korkeintaan|adv||at most|B1|Odota korkeintaan viisi minuuttia.|Wait five minutes at most.
+vähintään|adv||at least (minimum)|B1|Vuokrasopimus on vähintään vuoden mittainen.|The lease is for at least a year.
+yhteensä|adv||in total|A2|Yhteensä se tekee 25 euroa.|In total that makes 25 euros.
+prosentti|n|prosentin, prosenttia|per cent|B1|Hinta nousi kymmenen prosenttia.|The price rose ten per cent.
+pari|n|parin, paria|pair; a couple of|A2|Odotin pari minuuttia.|I waited a couple of minutes.
+kappale|n|kappaleen, kappaletta|piece, item; paragraph; song|A2|Ostin viisi kappaletta.|I bought five pieces.
+kerros|n|kerroksen, kerrosta|layer; floor|B1|Pukeudu kerroksittain.|Dress in layers.
+koko|adj||whole, entire|A1|Nukuin koko päivän.|I slept the whole day.
+tyhjä|adj|tyhjän, tyhjää|empty|A2|Jääkaappi on tyhjä.|The fridge is empty.
+täynnä|adv||full|A2|Bussi on täynnä.|The bus is full.
+täysi|adj|täyden, täyttä|full, complete|B1|Lasi on täysi.|The glass is full.
+paksu|adj|paksun, paksua|thick|A2|Kirja on paksu.|The book is thick.
+ohut|adj|ohuen, ohutta|thin|A2|Jää on vielä ohut.|The ice is still thin.
+leveä|adj|leveän, leveää|wide|B1|Tie on leveä.|The road is wide.
+kapea|adj|kapean, kapeaa|narrow|B1|Katu on kapea.|The street is narrow.
+korkea|adj|korkean, korkeaa|high, tall|A2|Talo on korkea.|The building is tall.
+matala|adj|matalan, matalaa|low, shallow|A2|Vesi on matalaa.|The water is shallow.
+syvä|adj|syvän, syvää|deep|A2|Järvi on syvä.|The lake is deep.
+raskas|adj|raskaan, raskasta|heavy; hard|A2|Laukku on raskas.|The bag is heavy.
+painava|adj|painavan, painavaa|heavy|A2|Tämä laatikko on painava.|This box is heavy.
+kevyt|adj|kevyen, kevyttä|light (weight)|A2|Laukku on kevyt.|The bag is light.
+pehmeä|adj|pehmeän, pehmeää|soft|A2|Sänky on pehmeä.|The bed is soft.
+kova|adj|kovan, kovaa|hard|A2|Tuoli on kova.|The chair is hard.
+terävä|adj|terävän, terävää|sharp|B1|Varo, veitsi on terävä.|Careful, the knife is sharp.

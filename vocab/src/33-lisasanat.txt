@@ -1,0 +1,59 @@
+tasku|n|taskun, taskua|pocket|A1|Puhelin on taskussa.|The phone is in my pocket.
+vetoketju|n|vetoketjun, vetoketjua|zip|B1|Takin vetoketju on rikki.|The coat's zip is broken.
+kangas|n|kankaan, kangasta|fabric, cloth|B1|Tämä kangas on pehmeää.|This fabric is soft.
+raidallinen|adj|raidallisen, raidallista|striped|B1|Hänellä on raidallinen paita.|He has a striped shirt.
+ruudullinen|adj|ruudullisen, ruudullista|checked|B1|Ostin ruudullisen kauluspaidan.|I bought a checked shirt.
+kauluspaita|n|kauluspaidan, kauluspaitaa|collared shirt|A2|Pidän töissä kauluspaitaa.|I wear a collared shirt at work.
+koti-ikävä|n|koti-ikävän, koti-ikävää|homesickness|B1|Minulla on joskus koti-ikävä.|I'm sometimes homesick.
+ilmastointi|n|ilmastoinnin, ilmastointia|air conditioning|B1|Laita ilmastointi päälle.|Turn on the air conditioning.
+ilmanvaihto|n|ilmanvaihdon, ilmanvaihtoa|ventilation|B1|Kylpyhuoneen ilmanvaihto ei toimi.|The bathroom ventilation doesn't work.
+tuulettaa|v|1: tuuletan|air, ventilate|B1|Tuuleta huone aamulla.|Air the room in the morning.
+kosteus|n|kosteuden, kosteutta|moisture, humidity|B1|Kellarissa on kosteutta.|There's moisture in the basement.
+home|n|homeen, hometta|mould|B1|Kylpyhuoneessa on hometta.|There's mould in the bathroom.
+tulva|n|tulvan, tulvaa|flood|B1|Bangladeshissa on usein tulvia.|There are often floods in Bangladesh.
+tulipalo|n|tulipalon, tulipaloa|fire (blaze)|B1|Talossa syttyi tulipalo.|A fire broke out in the building.
+palo|n|palon, paloa|fire|B1|Palo saatiin sammutettua.|The fire was put out.
+savu|n|savun, savua|smoke|B1|Keittiössä on savua.|There's smoke in the kitchen.
+hälytys|n|hälytyksen, hälytystä|alarm|B1|Palohälytys soi.|The fire alarm is ringing.
+vartija|n|vartijan, vartijaa|security guard|B1|Vartija tarkisti henkilökortin.|The guard checked the ID card.
+tavaratalo|n|tavaratalon, tavarataloa|department store|A2|Stockmann on iso tavaratalo.|Stockmann is a big department store.
+lähikauppa|n|lähikaupan, lähikauppaa|local shop|A2|Lähikauppa on kulman takana.|The local shop is around the corner.
+alennusmyynti|n|alennusmyynnin, alennusmyyntiä|sale|B1|Alennusmyynti alkaa joulun jälkeen.|The sale starts after Christmas.
+aukio|n|aukion, aukiota|square, plaza|B1|Tavataan aukiolla.|Let's meet at the square.
+patsas|n|patsaan, patsasta|statue|B1|Patsas on torin keskellä.|The statue is in the middle of the square.
+penkki|n|penkin, penkkiä|bench; seat|A2|Istumme puiston penkillä.|We sit on a park bench.
+pyöräteline|n|pyörätelineen, pyörätelinettä|bicycle rack|B1|Lukitse pyörä pyörätelineeseen.|Lock the bike to the rack.
+parkkihalli|n|parkkihallin, parkkihallia|multi-storey car park|B1|Auto on parkkihallissa.|The car is in the car park.
+pysäköintikiekko|n|pysäköintikiekon, pysäköintikiekkoa|parking disc|B1|Laita pysäköintikiekko tuulilasiin.|Put the parking disc on the windscreen.
+mittari|n|mittarin, mittaria|meter, gauge|B1|Bensamittari näyttää tyhjää.|The fuel gauge shows empty.
+kaulakoru|n|kaulakorun, kaulakorua|necklace|B1|Ostin vaimolle kaulakorun.|I bought my wife a necklace.
+korvakorut|n|korvakorujen, korvakoruja|earrings|B1|Hänellä on kultaiset korvakorut.|She has gold earrings.
+rannekello|n|rannekellon, rannekelloa|wristwatch|A2|Sain rannekellon lahjaksi.|I got a wristwatch as a present.
+aurinkolasit|n|aurinkolasien, aurinkolaseja|sunglasses|A2|Tarvitsen aurinkolasit ajaessa.|I need sunglasses when driving.
+sandaalit|n|sandaalien, sandaaleja|sandals|A2|Kesällä käytän sandaaleja.|In summer I wear sandals.
+tossut|n|tossujen, tossuja|slippers|A2|Sisällä pidän tossuja.|Indoors I wear slippers.
+yöpaita|n|yöpaidan, yöpaitaa|nightshirt|B1|Lapsi puki yöpaidan päälle.|The child put on a nightshirt.
+pyjama|n|pyjaman, pyjamaa|pyjamas|A2|Lapset ovat jo pyjamoissa.|The children are already in their pyjamas.
+uimapuku|n|uimapuvun, uimapukua|swimsuit|A2|Pakkaa uimapuku mukaan.|Pack your swimsuit.
+uimahousut|n|uimahousujen, uimahousuja|swimming trunks|A2|Unohdin uimahousut.|I forgot my swimming trunks.
+kypärä|n|kypärän, kypärää|helmet|A2|Käytä pyöräillessä kypärää.|Wear a helmet when cycling.
+sadetakki|n|sadetakin, sadetakkia|raincoat|A2|Ota sadetakki mukaan.|Take a raincoat with you.
+kumisaappaat|n|kumisaappaiden, kumisaappaita|rubber boots|A2|Lapsi hyppii lätäkössä kumisaappailla.|The child jumps in the puddle in rubber boots.
+lätäkkö|n|lätäkön, lätäkköä|puddle|B1|Auto ajoi lätäkön läpi.|The car drove through the puddle.
+muistitikku|n|muistitikun, muistitikkua|USB stick|B1|Tallensin tiedostot muistitikulle.|I saved the files on a USB stick.
+pilvipalvelu|n|pilvipalvelun, pilvipalvelua|cloud service|B1|Kuvat ovat pilvipalvelussa.|The photos are in a cloud service.
+viestisovellus|n|viestisovelluksen, viestisovellusta|messaging app|B1|Lähetä viesti viestisovelluksella.|Send a message with the messaging app.
+ryhmäkeskustelu|n|ryhmäkeskustelun, ryhmäkeskustelua|group chat|B1|Perheellä on oma ryhmäkeskustelu.|The family has its own group chat.
+kommentti|n|kommentin, kommenttia|comment|B1|Kirjoitin kommentin.|I wrote a comment.
+kommentoida|v|2: kommentoin|comment|B1|Kommentoi kuvaa.|Comment on the picture.
+tykkäys|n|tykkäyksen, tykkäystä|like (social media)|B1|Kuva sai sata tykkäystä.|The photo got a hundred likes.
+seuraaja|n|seuraajan, seuraajaa|follower|B1|Hänellä on paljon seuraajia.|She has many followers.
+video|n|videon, videota|video|A1|Katsoin videon YouTubesta.|I watched a video on YouTube.
+kanava|n|kanavan, kanavaa|channel|B1|Millä kanavalla uutiset tulevat?|Which channel is the news on?
+suoratoistopalvelu|n|suoratoistopalvelun, suoratoistopalvelua|streaming service|B1|Katson sarjoja suoratoistopalvelusta.|I watch series on a streaming service.
+pelikonsoli|n|pelikonsolin, pelikonsolia|games console|B1|Pojalla on uusi pelikonsoli.|The boy has a new games console.
+lukulasit|n|lukulasien, lukulaseja|reading glasses|B1|Isä tarvitsee lukulasit.|Dad needs reading glasses.
+piilolinssit|n|piilolinssien, piilolinssejä|contact lenses|B1|Käytän piilolinssejä.|I wear contact lenses.
+optikko|n|optikon, optikkoa|optician|B1|Kävin optikolla.|I went to the optician.
+näkö|n|näön, näköä|eyesight|B1|Näköni on heikentynyt.|My eyesight has got worse.
+kuulo|n|kuulon, kuuloa|hearing|B1|Isoisän kuulo on huono.|Grandfather's hearing is poor.

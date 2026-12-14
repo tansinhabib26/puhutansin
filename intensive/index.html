@@ -99,6 +99,11 @@ label.f{display:block;font-size:14px;color:var(--mut);margin-bottom:4px}
 .q .g{color:#8a6a12}
 .fc{min-height:220px;display:grid;place-items:center;text-align:center;font:800 clamp(28px,6vw,44px)/1.1 Archivo,sans-serif;padding:20px;border:2px solid var(--blue2);border-radius:14px;background:var(--card);cursor:pointer}
 .fc small{display:block;font:500 20px Inter,sans-serif;color:var(--mut);margin-top:12px}
+.sx-meta{display:block;font-size:15px;margin-top:6px}
+.sx-ex{display:block;font-size:17px;margin-top:10px;line-height:1.35}
+.sx-list{display:grid;gap:8px}
+.sx-item{display:flex;gap:10px;justify-content:space-between;align-items:flex-start;border-top:1px solid var(--line);padding-top:8px;line-height:1.4}
+.sx-lv{font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:6px;padding:0 5px}
 .space{margin:16px calc(-1*max(3vw,14px));padding:22px max(3vw,14px) 30px;background-color:#252c47;color:#f3f1ea;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#cfe0ff,transparent),radial-gradient(1.5px 1.5px at 160px 60px,#ffe9a8,transparent),radial-gradient(1px 1px at 230px 170px,#fff,transparent),radial-gradient(2px 2px at 300px 90px,#fff,transparent),radial-gradient(1px 1px at 50px 210px,#9fc1ff,transparent);background-size:340px 240px}
 @media(min-width:900px){.space{margin-inline:0;border-radius:16px}}
 .space h2{color:#fff}.space .sp{color:#e6e9f2;max-width:640px}
@@ -147,6 +152,8 @@ details summary{cursor:pointer;font-weight:600;min-height:32px}
 <script src="../standalone.js"></script>
 <script src="../agent/harness.js"></script>
 <script src="tutor.js"></script>
+<script src="../vocab/sanasto-data.js"></script>
+<script src="../vocab/sanasto.js"></script>
 </head>
 <body>
 <header class="top"><div class="tin">
@@ -223,6 +230,7 @@ details summary{cursor:pointer;font-weight:600;min-height:32px}
  <p class="mut" id="due"></p>
  <div class="fc" id="card" tabindex="0" role="button"></div>
  <div class="row" style="margin-top:10px;justify-content:center"><button id="hear">Kuuntele</button><button id="no">Vielä harjoittelen</button><button class="pri" id="yes">Osasin</button></div>
+ <div class="card" id="sanasto"></div>
  <div class="card" id="sp">
   <div class="row" style="justify-content:space-between"><div><h3>Sanapeli: 60 sekuntia</h3><p class="mut">How many words can you get in one minute? Combos give double and triple XP.</p></div><button class="pri" id="spGo">Pelaa</button></div>
   <div id="spBox"></div>
@@ -515,20 +523,22 @@ const V=[['Taksi ja työ',[['asiakas','customer'],['kyyti','ride, lift'],['osoit
  ['Arki',[['alennus','discount'],['pantti','bottle deposit'],['säätiedotus','weather forecast'],['liukas','slippery'],['pakkanen','frost, below-zero weather'],['tarjous','special offer'],['jono','queue'],['loma','holiday']]],
  ['YKI-fraasit',[['Minun mielestäni…','In my opinion…'],['Toisaalta…','On the other hand…'],['Olen samaa mieltä.','I agree.'],['Olen eri mieltä.','I disagree.'],['Voisitteko toistaa?','Could you repeat that?'],['Haluaisin valittaa…','I would like to complain…'],['Ystävällisin terveisin','Kind regards (formal sign-off)'],['Kiitos etukäteen','Thanks in advance'],['Lisäksi…','In addition…'],['Tämän vuoksi…','Because of this…']]]];
 const BOX=[0,1,2,4,8,16,32];
-$('#deck').innerHTML='<option value="all">Kaikki (all)</option><option value="mine">Omat sanat (my words)</option>'+V.map((d,i)=>`<option value="${i}">${esc(d[0])}</option>`).join('');
+const SX=window.SANASTO;
+$('#deck').innerHTML='<option value="all">Kaikki (all)</option><option value="mine">Omat sanat (my words)</option>'+V.map((d,i)=>`<option value="${i}">${esc(d[0])}</option>`).join('')+(SX?`<optgroup label="Sanasto · 3000 words">${SX.decks().map(d=>`<option value="${d.value}">${esc(d.label)}</option>`).join('')}</optgroup>`:'');
 let Q=[],cur=null,shown=false;
-function deckWords(){const v=$('#deck').value;if(v==='mine')return S.custom.map(w=>[w.fi,w.en]);if(v==='all')return V.flatMap(d=>d[1]).concat(S.custom.map(w=>[w.fi,w.en]));return V[v][1]}
-function renderDeck(){const t=today();const ws=deckWords();Q=ws.filter(w=>{const s=S.vocab[w[0]];return !s||s.due<=t});
+function deckWords(){const v=$('#deck').value;if(SX&&SX.isDeck(v))return SX.cards(v);if(v==='mine')return S.custom.map(w=>[w.fi,w.en]);if(v==='all')return V.flatMap(d=>d[1]).concat(S.custom.map(w=>[w.fi,w.en]));return V[v][1]}
+function renderDeck(){const t=today();const ws=deckWords();Q=SX&&SX.isDeck($('#deck').value)?SX.pick(ws,S.vocab,t):ws.filter(w=>{const s=S.vocab[w[0]];return !s||s.due<=t});
  const known=Object.values(S.vocab).filter(s=>s.box>=3).length;
  $('#due').textContent=`${Q.length} to practise now in this list · ${known} words you know well`;shown=false;cur=Q[0]||null;drawCard()}
 function drawCard(){const c=$('#card');if(!cur){c.innerHTML='Valmis! Nothing due here.<small>Come back tomorrow, or pick another list.</small>';return}
- const rev=$('#rev').checked,a=rev?cur[1]:cur[0],b=rev?cur[0]:cur[1];c.innerHTML=`<div>${esc(a)}${shown?`<small>${esc(b)}</small>`:'<small>Tap to see the answer</small>'}</div>`}
+ const rev=$('#rev').checked,a=rev?cur[1]:cur[0],b=SX&&cur[2]?SX.back(cur,esc,rev):esc(rev?cur[0]:cur[1]);c.innerHTML=`<div>${esc(a)}${shown?`<small>${b}</small>`:'<small>Tap to see the answer</small>'}</div>`}
 $('#card').onclick=()=>{shown=true;drawCard()};
 $('#card').onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();shown=true;drawCard()}};
 function grade(ok){if(!cur)return;const s=S.vocab[cur[0]]||{box:0};s.box=ok?Math.min(6,s.box+1):0;s.due=addD(today(),ok?BOX[s.box]:0);S.vocab[cur[0]]=s;
  Q.shift();if(!ok)Q.push(cur);if(ok)addXP(3);cur=Q[0]||null;shown=false;markDay();save();drawCard();$('#due').textContent=`${Q.length} to practise now in this list`}
 $('#yes').onclick=()=>grade(true);$('#no').onclick=()=>grade(false);$('#hear').onclick=()=>cur&&say(cur[0]);
 $('#deck').onchange=renderDeck;$('#rev').onchange=drawCard;
+if(SX)SX.mountSearch($('#sanasto'),{esc,say});else $('#sanasto').hidden=true;
 function renderMine(){$('#mine').innerHTML=S.custom.length?S.custom.map((w,i)=>`<button class="chip" data-del="${i}" title="Remove">${esc(w.fi)} <span class="mut">${esc(w.en)}</span> ×</button>`).join(''):'<span class="mut">Words you save from chat appear here.</span>'}
 $('#mine').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.custom.splice(Number(b.dataset.del),1);save();renderMine();renderDeck()};
 $('#addw').onclick=()=>{const fi=$('#nfi').value.trim(),en=$('#nen').value.trim();if(!fi||!en||inMine(fi))return;S.custom.push({fi,en});$('#nfi').value='';$('#nen').value='';save();renderMine();renderDeck()};

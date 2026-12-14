@@ -1,0 +1,82 @@
+vapaa-aika|n|vapaa-ajan, vapaa-aikaa|free time|A1|Mitä teet vapaa-ajalla?|What do you do in your free time?
+harrastus|n|harrastuksen, harrastusta|hobby|A1|Mikä on sinun harrastuksesi?|What is your hobby?
+harrastaa|v|1: harrastan|do as a hobby|A2|Harrastan krikettiä.|I play cricket as a hobby.
+urheilu|n|urheilun, urheilua|sport|A1|Pidän urheilusta.|I like sport.
+urheilla|v|3: urheilen|do sports|A2|Urheilen kolme kertaa viikossa.|I do sports three times a week.
+jalkapallo|n|jalkapallon, jalkapalloa|football|A1|Pelaan jalkapalloa sunnuntaisin.|I play football on Sundays.
+kriketti|n|kriketin, krikettiä|cricket|A2|Katsomme krikettiä yhdessä.|We watch cricket together.
+jääkiekko|n|jääkiekon, jääkiekkoa|ice hockey|A2|Jääkiekko on Suomen suosituin urheilulaji.|Ice hockey is Finland's most popular sport.
+sulkapallo|n|sulkapallon, sulkapalloa|badminton|A2|Pelaan sulkapalloa ystävän kanssa.|I play badminton with a friend.
+uida|v|2: uin|swim|A1|Uin kesällä järvessä.|In summer I swim in the lake.
+uinti|n|uinnin, uintia|swimming|A2|Uinti on hyvää liikuntaa.|Swimming is good exercise.
+juosta|v|3: juoksen|run|A1|Juoksen puistossa.|I run in the park.
+lenkki|n|lenkin, lenkkiä|jog, walk (exercise)|A2|Käyn lenkillä joka aamu.|I go for a jog every morning.
+hiihtää|v|1: hiihdän|ski (cross-country)|A2|Haluan oppia hiihtämään.|I want to learn to ski.
+luistella|v|3: luistelen|skate|A2|Lapset luistelevat jäällä.|The children are skating on the ice.
+pyöräillä|v|3: pyöräilen|cycle|A2|Pyöräilen kesällä töihin.|In summer I cycle to work.
+pelata|v|4: pelaan|play (a game)|A1|Pelaan korttia ystävien kanssa.|I play cards with friends.
+leikkiä|v|1: leikin|play (children)|A1|Lapset leikkivät hiekkalaatikolla.|The children play in the sandpit.
+peli|n|pelin, peliä|game; match|A1|Peli alkaa seitsemältä.|The match starts at seven.
+ottelu|n|ottelun, ottelua|match|B1|Ottelu päättyi tasapeliin.|The match ended in a draw.
+joukkue|n|joukkueen, joukkuetta|team|A2|Meidän joukkueemme voitti!|Our team won!
+voittaa|v|1: voitan|win|A2|Kuka voitti pelin?|Who won the game?
+hävitä|v|4: häviän|lose; disappear|A2|Hävisimme ottelun.|We lost the match.
+musiikki|n|musiikin, musiikkia|music|A1|Kuuntelen musiikkia.|I listen to music.
+laulaa|v|1: laulan|sing|A1|Lapset laulavat kuorossa.|The children sing in a choir.
+laulu|n|laulun, laulua|song; singing|A1|Tämä on kaunis laulu.|This is a beautiful song.
+soittaa|v|1: soitan|play (instrument); call|A1|Soitan kitaraa.|I play the guitar.
+tanssia|v|1: tanssin|dance|A1|Tanssimme häissä koko illan.|We danced all evening at the wedding.
+konsertti|n|konsertin, konserttia|concert|A2|Menemme konserttiin.|We're going to a concert.
+elokuva|n|elokuvan, elokuvaa|film, movie|A1|Katsotaan elokuva illalla.|Let's watch a film this evening.
+elokuviin|adv||to the movies|A1|Mennään elokuviin!|Let's go to the movies!
+katsoa|v|1: katson|watch, look|A1|Katson televisiota.|I watch TV.
+televisio|n|television, televisiota|television|A1|Televisiossa on uutiset.|The news is on TV.
+sarja|n|sarjan, sarjaa|series|A2|Katson suomalaista sarjaa tekstitettynä.|I watch a Finnish series with subtitles.
+tekstitys|n|tekstityksen, tekstitystä|subtitles|B1|Laitan suomenkielisen tekstityksen päälle.|I turn on Finnish subtitles.
+radio|n|radion, radiota|radio|A1|Radiossa soi hyvä kappale.|A good song is playing on the radio.
+podcast|n|podcastin, podcastia|podcast|A2|Kuuntelen suomenkielisiä podcasteja.|I listen to Finnish podcasts.
+lehti|n|lehden, lehteä|newspaper, magazine; leaf|A1|Luen lehteä aamulla.|I read the paper in the morning.
+kirjailija|n|kirjailijan, kirjailijaa|author, writer|B1|Hän on kuuluisa kirjailija.|She's a famous author.
+taide|n|taiteen, taidetta|art|A2|Ateneumissa on suomalaista taidetta.|Ateneum has Finnish art.
+piirtää|v|1: piirrän|draw|A2|Lapsi piirtää kuvan.|The child draws a picture.
+maalata|v|4: maalaan|paint|A2|Maalasin seinän valkoiseksi.|I painted the wall white.
+valokuva|n|valokuvan, valokuvaa|photograph|A2|Otin paljon valokuvia.|I took a lot of photos.
+kuva|n|kuvan, kuvaa|picture, photo|A1|Näytä kuva!|Show the picture!
+valokuvata|v|4: valokuvaan|photograph|B1|Valokuvaan luontoa.|I photograph nature.
+matkustaa|v|1: matkustan|travel|A1|Matkustan kesällä Bangladeshiin.|In summer I travel to Bangladesh.
+matkailija|n|matkailijan, matkailijaa|tourist, traveller|B1|Matkailijoita tulee Lappiin talvella.|Tourists come to Lapland in winter.
+turisti|n|turistin, turistia|tourist|A2|Kesällä Helsingissä on paljon turisteja.|In summer there are many tourists in Helsinki.
+nähtävyys|n|nähtävyyden, nähtävyyttä|sight, attraction|B1|Suomenlinna on suosittu nähtävyys.|Suomenlinna is a popular attraction.
+mökki|n|mökin, mökkiä|cottage, cabin|A1|Menemme mökille viikonlopuksi.|We're going to the cottage for the weekend.
+mökkeillä|v|3: mökkeilen|spend time at a cottage|B1|Suomalaiset mökkeilevät kesällä.|Finns spend time at cottages in summer.
+leirintäalue|n|leirintäalueen, leirintäaluetta|campsite|B1|Yövyimme leirintäalueella.|We stayed overnight at a campsite.
+teltta|n|teltan, telttaa|tent|A2|Nukuimme teltassa.|We slept in a tent.
+retki|n|retken, retkeä|trip, outing, hike|A2|Teimme retken kansallispuistoon.|We made a trip to a national park.
+retkeillä|v|3: retkeilen|hike|B1|Retkeilemme Nuuksiossa.|We hike in Nuuksio.
+kalastaa|v|1: kalastan|fish|A2|Isoisä kalastaa järvellä.|Grandfather fishes on the lake.
+sienestää|v|1: sienestän|pick mushrooms|B1|Syksyllä sienestämme.|In autumn we pick mushrooms.
+marjastaa|v|1: marjastan|pick berries|B1|Marjastimme koko päivän.|We picked berries all day.
+jokamiehenoikeus|n|jokamiehenoikeuden, jokamiehenoikeutta|everyman's right|B1|Jokamiehenoikeuden ansiosta saa poimia marjoja.|Thanks to everyman's right you may pick berries.
+kävelylenkki|n|kävelylenkin, kävelylenkkiä|walk (for exercise)|A2|Teemme kävelylenkin illalla.|We take a walk in the evening.
+rentoutua|v|1: rentoudun|relax|B1|Rentoudun saunassa.|I relax in the sauna.
+levätä|v|4: lepään|rest|A2|Sunnuntaina lepään.|On Sunday I rest.
+pitää|v|1: pidän|like (+elative); keep; hold|A1|Pidän kahvista.|I like coffee.
+tykätä|v|4: tykkään|like (casual, +elative)|A1|Tykkään musiikista.|I like music.
+rakastaa|v|1: rakastan|love|A1|Rakastan kesää.|I love summer.
+inhota|v|4: inhoan|hate, loathe|B1|Inhoan pimeitä talvi-iltoja.|I hate dark winter evenings.
+kiinnostaa|v|1: kiinnostaa|interest|A2|Minua kiinnostaa historia.|History interests me.
+kiinnostunut|adj|kiinnostuneen, kiinnostunutta|interested (+elative)|B1|Olen kiinnostunut tekniikasta.|I'm interested in technology.
+lempi-|pref||favourite|A1|Lempiruokani on biryani.|My favourite food is biryani.
+hauska|adj|hauskan, hauskaa|fun, funny|A1|Juhlat olivat hauskat.|The party was fun.
+tylsä|adj|tylsän, tylsää|boring|A1|Elokuva oli tylsä.|The film was boring.
+kiinnostava|adj|kiinnostavan, kiinnostavaa|interesting|A2|Tämä kirja on kiinnostava.|This book is interesting.
+mielenkiintoinen|adj|mielenkiintoisen, mielenkiintoista|interesting|A2|Se oli mielenkiintoinen keskustelu.|It was an interesting conversation.
+jännittävä|adj|jännittävän, jännittävää|exciting|B1|Ottelu oli jännittävä.|The match was exciting.
+kutsu|n|kutsun, kutsua|invitation|A2|Sain kutsun häihin.|I got an invitation to a wedding.
+kutsua|v|1: kutsun|invite; call|A2|Kutsuin ystävät syömään.|I invited friends to eat.
+viettää|v|1: vietän|spend (time)|A2|Vietin viikonlopun perheen kanssa.|I spent the weekend with family.
+ulkoilla|v|3: ulkoilen|spend time outdoors|B1|Ulkoilemme joka päivä.|We go outdoors every day.
+lomailla|v|3: lomailen|holiday|B1|Lomailimme Lapissa.|We holidayed in Lapland.
+seura|n|seuran, seuraa|company; club|B1|Liityin krikettiseuraan.|I joined a cricket club.
+kerho|n|kerhon, kerhoa|club (group)|A2|Lapset käyvät kerhossa.|The children go to a club.
+vapaaehtoinen|adj|vapaaehtoisen, vapaaehtoista|voluntary; volunteer|B1|Teen vapaaehtoistyötä.|I do volunteer work.

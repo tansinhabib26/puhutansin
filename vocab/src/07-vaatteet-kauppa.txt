@@ -1,0 +1,116 @@
+vaate|n|vaatteen, vaatetta|garment; vaatteet = clothes|A1|Ostin uusia vaatteita.|I bought new clothes.
+takki|n|takin, takkia|coat, jacket|A1|Ota lämmin takki mukaan.|Take a warm coat with you.
+talvitakki|n|talvitakin, talvitakkia|winter coat|A2|Tarvitsen uuden talvitakin.|I need a new winter coat.
+paita|n|paidan, paitaa|shirt|A1|Hänellä on sininen paita.|He's wearing a blue shirt.
+t-paita|n|t-paidan, t-paitaa|T-shirt|A1|Kesällä pidän t-paitaa.|In summer I wear a T-shirt.
+housut|n|housujen, housuja|trousers|A1|Nämä housut ovat liian pitkät.|These trousers are too long.
+farkut|n|farkkujen, farkkuja|jeans|A1|Ostin uudet farkut.|I bought new jeans.
+hame|n|hameen, hametta|skirt|A1|Hän käyttää pitkää hametta.|She wears a long skirt.
+mekko|n|mekon, mekkoa|dress|A1|Mekko on kaunis.|The dress is beautiful.
+puku|n|puvun, pukua|suit; costume|A2|Mies pukeutui tummaan pukuun.|The man wore a dark suit.
+villapaita|n|villapaidan, villapaitaa|sweater, jumper|A1|Villapaita on lämmin.|The sweater is warm.
+neule|n|neuleen, neuletta|knitted sweater|B1|Mummo neuloi minulle neuleen.|Grandma knitted me a sweater.
+huppari|n|hupparin, hupparia|hoodie|A2|Nuoret käyttävät huppareita.|Young people wear hoodies.
+kengät|n|kenkien, kenkiä|shoes|A1|Kengät ovat märät.|The shoes are wet.
+kenkä|n|kengän, kenkää|shoe|A1|Kadotin toisen kengän.|I lost one shoe.
+saappaat|n|saappaiden, saappaita|boots|A2|Sateella käytän kumisaappaita.|When it rains I wear rubber boots.
+lenkkarit|n|lenkkareiden, lenkkareita|trainers, sneakers|A2|Lenkkarit ovat mukavat.|The trainers are comfortable.
+sukat|n|sukkien, sukkia|socks|A1|Villasukat ovat lämpimät.|Wool socks are warm.
+alusvaatteet|n|alusvaatteiden, alusvaatteita|underwear|A2|Pakkaa alusvaatteet laukkuun.|Pack the underwear in the bag.
+pipo|n|pipon, pipoa|beanie|A1|Pane pipo päähän, ulkona on kylmä.|Put your beanie on, it's cold outside.
+hattu|n|hatun, hattua|hat|A1|Hänellä on musta hattu.|He has a black hat.
+lakki|n|lakin, lakkia|cap|A2|Ylioppilaat saavat valkoisen lakin.|Upper secondary graduates get a white cap.
+huivi|n|huivin, huivia|scarf; headscarf|A1|Hänellä on punainen huivi.|She has a red scarf.
+kaulaliina|n|kaulaliinan, kaulaliinaa|scarf|A2|Kaulaliina on villaa.|The scarf is made of wool.
+hanskat|n|hanskojen, hanskoja|gloves|A1|Unohdin hanskat taksiin.|I forgot my gloves in the taxi.
+lapaset|n|lapasten, lapasia|mittens|A2|Lapsi tarvitsee lapaset.|The child needs mittens.
+vyö|n|vyön, vyötä|belt|A2|Housut tarvitsevat vyön.|The trousers need a belt.
+laukku|n|laukun, laukkua|bag|A1|Laukku on painava.|The bag is heavy.
+reppu|n|repun, reppua|backpack|A1|Kirjat ovat repussa.|The books are in the backpack.
+lompakko|n|lompakon, lompakkoa|wallet|A1|Lompakko löytyi taksin takapenkiltä.|The wallet was found on the taxi's back seat.
+sateenvarjo|n|sateenvarjon, sateenvarjoa|umbrella|A2|Ota sateenvarjo mukaan.|Take an umbrella with you.
+koru|n|korun, korua|piece of jewellery|B1|Hän käyttää kultakoruja.|She wears gold jewellery.
+sormus|n|sormuksen, sormusta|ring|A2|Vihkisormus on kultaa.|The wedding ring is gold.
+koko|n|koon, kokoa|size|A1|Mikä koko sinulla on?|What size are you?
+sopia|v|1: sovin|fit, suit; agree|A2|Tämä takki sopii sinulle hyvin.|This coat suits you well.
+sovittaa|v|1: sovitan|try on (clothes)|A2|Voinko sovittaa näitä housuja?|Can I try on these trousers?
+sovituskoppi|n|sovituskopin, sovituskoppia|fitting room|B1|Sovituskopit ovat tuolla.|The fitting rooms are over there.
+pieni|adj|pienen, pientä|small|A1|Paita on liian pieni.|The shirt is too small.
+iso|adj|ison, isoa|big|A1|Tämä on liian iso.|This is too big.
+suuri|adj|suuren, suurta|large, great|A2|Suuri kiitos!|Many thanks!
+pitkä|adj|pitkän, pitkää|long; tall|A1|Hän on pitkä mies.|He is a tall man.
+lyhyt|adj|lyhyen, lyhyttä|short|A1|Hame on lyhyt.|The skirt is short.
+kauppa|n|kaupan, kauppaa|shop; trade|A1|Menen kauppaan.|I'm going to the shop.
+ruokakauppa|n|ruokakaupan, ruokakauppaa|grocery store|A1|Ruokakauppa on auki iltaan asti.|The grocery store is open until the evening.
+kauppakeskus|n|kauppakeskuksen, kauppakeskusta|shopping centre|A1|Jumbo on iso kauppakeskus.|Jumbo is a big shopping centre.
+tori|n|torin, toria|market square|A1|Ostan torilta marjoja.|I buy berries at the market square.
+kioski|n|kioskin, kioskia|kiosk|A2|Kioskista saa lehtiä ja karkkia.|You can get papers and sweets at the kiosk.
+myymälä|n|myymälän, myymälää|store, shop|B1|Myymälä avataan kahdeksalta.|The store opens at eight.
+verkkokauppa|n|verkkokaupan, verkkokauppaa|online shop|A2|Tilasin kengät verkkokaupasta.|I ordered the shoes from an online shop.
+kirpputori|n|kirpputorin, kirpputoria|flea market|A2|Ostin sohvan kirpputorilta.|I bought the sofa at a flea market.
+ostaa|v|1: ostan|buy|A1|Ostan leipää ja maitoa.|I buy bread and milk.
+myydä|v|2: myyn|sell|A1|Myyn vanhan autoni.|I'm selling my old car.
+maksaa|v|1: maksan|pay; cost|A1|Paljonko tämä maksaa?|How much does this cost?
+ostokset|n|ostosten, ostoksia|shopping, purchases|A2|Teen ostokset lauantaina.|I do the shopping on Saturday.
+ostoslista|n|ostoslistan, ostoslistaa|shopping list|A2|Kirjoitin ostoslistan.|I wrote a shopping list.
+ostoskori|n|ostoskorin, ostoskoria|shopping basket|A2|Ota ostoskori.|Take a shopping basket.
+kassa|n|kassan, kassaa|checkout, till|A1|Maksa kassalla.|Pay at the checkout.
+itsepalvelukassa|n|itsepalvelukassan, itsepalvelukassaa|self-checkout|B1|Käytän aina itsepalvelukassaa.|I always use the self-checkout.
+myyjä|n|myyjän, myyjää|salesperson|A1|Myyjä auttoi minua.|The salesperson helped me.
+asiakas|n|asiakkaan, asiakasta|customer, client|A1|Kaupassa on paljon asiakkaita.|There are many customers in the shop.
+hinta|n|hinnan, hintaa|price|A1|Hinta on hyvä.|The price is good.
+halpa|adj|halvan, halpaa|cheap|A1|Tämä on halpa.|This is cheap.
+kallis|adj|kalliin, kallista|expensive|A1|Suomessa ruoka on kallista.|Food is expensive in Finland.
+edullinen|adj|edullisen, edullista|affordable|A2|Etsin edullista asuntoa.|I'm looking for an affordable flat.
+tarjous|n|tarjouksen, tarjousta|special offer; quote|A2|Kahvi on tänään tarjouksessa.|Coffee is on offer today.
+ale|n|alen, alea|sale|A2|Ostin takin alesta.|I bought the coat in the sale.
+alennus|n|alennuksen, alennusta|discount|A2|Opiskelijat saavat alennusta.|Students get a discount.
+kuitti|n|kuitin, kuittia|receipt|A1|Haluatko kuitin?|Do you want a receipt?
+palauttaa|v|1: palautan|return (an item)|B1|Haluaisin palauttaa nämä kengät.|I'd like to return these shoes.
+vaihtaa|v|1: vaihdan|change, exchange|A2|Voinko vaihtaa tämän isompaan kokoon?|Can I exchange this for a bigger size?
+takuu|n|takuun, takuuta|guarantee, warranty|B1|Puhelimella on kahden vuoden takuu.|The phone has a two-year warranty.
+pussi|n|pussin, pussia|bag (plastic, paper)|A1|Tarvitsetko pussin?|Do you need a bag?
+kassi|n|kassin, kassia|shopping bag|A2|Toin oman kassin.|I brought my own bag.
+pullo|n|pullon, pulloa|bottle|A1|Ostan pullon vettä.|I'll buy a bottle of water.
+pullonpalautus|n|pullonpalautuksen, pullonpalautusta|bottle return|B1|Pullonpalautus on kaupan sisäänkäynnin vieressä.|The bottle return is next to the shop entrance.
+paketti|n|paketin, pakettia|package, parcel; packet|A2|Haen paketin postista.|I'll pick up the parcel from the post office.
+purkki|n|purkin, purkkia|jar, can|A2|Ostin purkin tomaattimurskaa.|I bought a can of crushed tomatoes.
+kilo|n|kilon, kiloa|kilo|A1|Kilo omenoita maksaa kaksi euroa.|A kilo of apples costs two euros.
+gramma|n|gramman, grammaa|gram|A2|Tarvitsen 200 grammaa juustoa.|I need 200 grams of cheese.
+litra|n|litran, litraa|litre|A1|Ostan litran maitoa.|I'll buy a litre of milk.
+pala|n|palan, palaa|piece|A2|Saisinko palan kakkua?|Could I have a piece of cake?
+raha|n|rahan, rahaa|money|A1|Minulla ei ole rahaa.|I don't have any money.
+euro|n|euron, euroa|euro|A1|Se maksaa viisi euroa.|It costs five euros.
+sentti|n|sentin, senttiä|cent; centimetre|A1|Hinta on euro ja viisikymmentä senttiä.|The price is one euro fifty cents.
+kolikko|n|kolikon, kolikkoa|coin|A2|Ostoskärryyn tarvitaan kolikko.|You need a coin for the shopping trolley.
+seteli|n|setelin, seteliä|banknote|A2|Onko sinulla pienempää seteliä?|Do you have a smaller note?
+käteinen|n|käteisen, käteistä|cash|A1|Maksatko käteisellä vai kortilla?|Are you paying in cash or by card?
+kortti|n|kortin, korttia|card|A1|Voinko maksaa kortilla?|Can I pay by card?
+pankkikortti|n|pankkikortin, pankkikorttia|bank card|A2|Pankkikortti ei toimi.|The bank card doesn't work.
+luottokortti|n|luottokortin, luottokorttia|credit card|A2|Maksoin lennon luottokortilla.|I paid for the flight with a credit card.
+lähimaksu|n|lähimaksun, lähimaksua|contactless payment|B1|Lähimaksu toimii alle 50 euron ostoksissa.|Contactless payment works for purchases under 50 euros.
+tunnusluku|n|tunnusluvun, tunnuslukua|PIN code|B1|Näppäile tunnusluku.|Enter your PIN.
+vaihtoraha|n|vaihtorahan, vaihtorahaa|change (money back)|A2|Tässä on vaihtorahasi.|Here's your change.
+pankki|n|pankin, pankkia|bank|A1|Menen pankkiin.|I'm going to the bank.
+pankkitili|n|pankkitilin, pankkitiliä|bank account|A2|Palkka maksetaan pankkitilille.|The salary is paid into a bank account.
+tilinumero|n|tilinumeron, tilinumeroa|account number|B1|Kirjoita tilinumerosi tähän.|Write your account number here.
+verkkopankki|n|verkkopankin, verkkopankkia|online bank|A2|Maksan laskut verkkopankissa.|I pay my bills in the online bank.
+pankkitunnukset|n|pankkitunnusten, pankkitunnuksia|online banking credentials|B1|Kirjaudu palveluun pankkitunnuksilla.|Log in to the service with your online banking credentials.
+siirtää|v|1: siirrän|transfer, move|A2|Siirsin rahaa äidille.|I transferred money to my mother.
+säästää|v|1: säästän|save (money)|A2|Säästän rahaa matkaa varten.|I'm saving money for a trip.
+säästöt|n|säästöjen, säästöjä|savings|B1|Käytimme säästöt autoon.|We used our savings on a car.
+laina|n|lainan, lainaa|loan|A2|Otimme lainaa pankista.|We took a loan from the bank.
+lainata|v|4: lainaan|lend; borrow|A2|Voitko lainata minulle kymmenen euroa?|Can you lend me ten euros?
+velka|n|velan, velkaa|debt|B1|Maksan velkani pois.|I'm paying off my debt.
+korko|n|koron, korkoa|interest (rate)|B1|Lainan korko nousi.|The loan's interest rate went up.
+kulut|n|kulujen, kuluja|expenses|B1|Kuukauden kulut ovat suuret.|Monthly expenses are high.
+budjetti|n|budjetin, budjettia|budget|B1|Teemme perheen budjetin.|We're making a family budget.
+eräpäivä|n|eräpäivän, eräpäivää|due date|B1|Laskun eräpäivä on huomenna.|The bill's due date is tomorrow.
+viitenumero|n|viitenumeron, viitenumeroa|reference number (payment)|B1|Muista laittaa viitenumero maksuun.|Remember to put the reference number in the payment.
+muistutus|n|muistutuksen, muistutusta|reminder|B1|Sain laskusta muistutuksen.|I got a reminder about the bill.
+maksaa takaisin|phr|1: maksan|pay back|B1|Maksan rahat takaisin ensi kuussa.|I'll pay the money back next month.
+kuluttaa|v|1: kulutan|consume, spend|B1|Kulutamme liikaa sähköä.|We consume too much electricity.
+tuhlata|v|4: tuhlaan|waste (money)|B1|Älä tuhlaa rahaa turhaan.|Don't waste money on nothing.
+riittää|v|1: riittää|be enough|A2|Raha ei riitä kaikkeen.|The money isn't enough for everything.
+köyhä|adj|köyhän, köyhää|poor|A2|Hän kasvoi köyhässä perheessä.|He grew up in a poor family.
+rikas|adj|rikkaan, rikasta|rich|A2|Hän on rikas mies.|He is a rich man.

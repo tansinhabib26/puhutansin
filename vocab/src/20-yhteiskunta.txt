@@ -1,0 +1,94 @@
+yhteiskunta|n|yhteiskunnan, yhteiskuntaa|society|B1|Suomalainen yhteiskunta on tasa-arvoinen.|Finnish society is equal.
+valtio|n|valtion, valtiota|state|B1|Valtio maksaa osan kustannuksista.|The state pays part of the costs.
+hallitus|n|hallituksen, hallitusta|government; board|B1|Hallitus päätti uudesta laista.|The government decided on a new law.
+eduskunta|n|eduskunnan, eduskuntaa|Finnish parliament|B1|Eduskunnassa on 200 kansanedustajaa.|There are 200 MPs in parliament.
+kansanedustaja|n|kansanedustajan, kansanedustajaa|member of parliament|B1|Kansanedustaja vastasi kysymyksiin.|The MP answered questions.
+presidentti|n|presidentin, presidenttiä|president|A2|Suomen presidentti valitaan kuudeksi vuodeksi.|Finland's president is elected for six years.
+pääministeri|n|pääministerin, pääministeriä|prime minister|B1|Pääministeri piti puheen.|The prime minister gave a speech.
+ministeri|n|ministerin, ministeriä|minister|B1|Ministeri vieraili Vantaalla.|The minister visited Vantaa.
+puolue|n|puolueen, puoluetta|political party|B1|Mitä puoluetta äänestät?|Which party do you vote for?
+politiikka|n|politiikan, politiikkaa|politics, policy|B1|En ole kiinnostunut politiikasta.|I'm not interested in politics.
+poliitikko|n|poliitikon, poliitikkoa|politician|B1|Poliitikot keskustelivat televisiossa.|Politicians debated on TV.
+vaalit|n|vaalien, vaaleja|elections|B1|Kuntavaalit ovat keväällä.|The municipal elections are in spring.
+äänioikeus|n|äänioikeuden, äänioikeutta|right to vote|B1|Kuntavaaleissa myös ulkomaalaisilla voi olla äänioikeus.|Foreigners can also have the right to vote in municipal elections.
+ehdokas|n|ehdokkaan, ehdokasta|candidate|B1|Ehdokas kertoi tavoitteistaan.|The candidate talked about their goals.
+demokratia|n|demokratian, demokratiaa|democracy|B1|Suomi on demokratia.|Finland is a democracy.
+kansalainen|n|kansalaisen, kansalaista|citizen|B1|Hänestä tuli Suomen kansalainen.|He became a Finnish citizen.
+tasa-arvo|n|tasa-arvon, tasa-arvoa|equality|B1|Tasa-arvo on tärkeä arvo Suomessa.|Equality is an important value in Finland.
+yhdenvertaisuus|n|yhdenvertaisuuden, yhdenvertaisuutta|equal treatment|B1|Laki turvaa kaikkien yhdenvertaisuuden.|The law guarantees equal treatment for all.
+syrjintä|n|syrjinnän, syrjintää|discrimination|B1|Syrjintä työpaikalla on kiellettyä.|Discrimination at work is prohibited.
+rasismi|n|rasismin, rasismia|racism|B1|Rasismiin pitää puuttua.|Racism must be tackled.
+ihmisoikeudet|n|ihmisoikeuksien, ihmisoikeuksia|human rights|B1|Ihmisoikeudet kuuluvat kaikille.|Human rights belong to everyone.
+vapaus|n|vapauden, vapautta|freedom|B1|Sananvapaus on tärkeää.|Freedom of speech is important.
+turvallisuus|n|turvallisuuden, turvallisuutta|safety, security|B1|Matkustajien turvallisuus on tärkeintä.|Passengers' safety is most important.
+rikos|n|rikoksen, rikosta|crime|B1|Hän teki rikoksen.|He committed a crime.
+rikollinen|n|rikollisen, rikollista|criminal|B1|Poliisi sai rikollisen kiinni.|The police caught the criminal.
+varas|n|varkaan, varasta|thief|B1|Varas vei lompakon.|The thief took the wallet.
+varkaus|n|varkauden, varkautta|theft|B1|Ilmoitin varkaudesta poliisille.|I reported the theft to the police.
+rikosilmoitus|n|rikosilmoituksen, rikosilmoitusta|police report|B1|Tein rikosilmoituksen verkossa.|I filed a police report online.
+oikeudenkäynti|n|oikeudenkäynnin, oikeudenkäyntiä|trial|B1|Oikeudenkäynti alkaa ensi kuussa.|The trial begins next month.
+tuomari|n|tuomarin, tuomaria|judge; referee|B1|Tuomari antoi päätöksen.|The judge gave the ruling.
+asianajaja|n|asianajajan, asianajajaa|lawyer|B1|Tarvitsen asianajajan.|I need a lawyer.
+sopimus|n|sopimuksen, sopimusta|contract, agreement|B1|Lue sopimus ennen allekirjoittamista.|Read the contract before signing.
+talous|n|talouden, taloutta|economy; household|B1|Suomen talous kasvaa hitaasti.|Finland's economy is growing slowly.
+inflaatio|n|inflaation, inflaatiota|inflation|B1|Inflaatio nosti hintoja.|Inflation raised prices.
+hinnannousu|n|hinnannousun, hinnannousua|price increase|B1|Hinnannousu näkyy ruokakaupassa.|The price rise can be seen in the grocery store.
+kriisi|n|kriisin, kriisiä|crisis|B1|Energiakriisi nosti sähkön hintaa.|The energy crisis raised the price of electricity.
+sota|n|sodan, sotaa|war|B1|Sota on aina kauhea asia.|War is always a terrible thing.
+rauha|n|rauhan, rauhaa|peace|B1|Kaikki toivovat rauhaa.|Everyone hopes for peace.
+armeija|n|armeijan, armeijaa|army|B1|Suomalaiset miehet käyvät armeijan.|Finnish men do military service.
+asevelvollisuus|n|asevelvollisuuden, asevelvollisuutta|conscription|B1|Suomessa on asevelvollisuus.|Finland has conscription.
+pakolainen|n|pakolaisen, pakolaista|refugee|B1|Suomi otti vastaan pakolaisia.|Finland received refugees.
+turvapaikka|n|turvapaikan, turvapaikkaa|asylum|B1|Hän haki turvapaikkaa.|He applied for asylum.
+maahanmuutto|n|maahanmuuton, maahanmuuttoa|immigration|B1|Maahanmuutto on lisääntynyt.|Immigration has increased.
+monikulttuurinen|adj|monikulttuurisen, monikulttuurista|multicultural|B1|Vantaa on monikulttuurinen kaupunki.|Vantaa is a multicultural city.
+kulttuuri|n|kulttuurin, kulttuuria|culture|A2|Suomalainen kulttuuri on minulle uutta.|Finnish culture is new to me.
+perinne|n|perinteen, perinnettä|tradition|B1|Sauna on vanha suomalainen perinne.|Sauna is an old Finnish tradition.
+tapa|n|tavan, tapaa|custom, habit; way|A2|Suomalaisilla on tapana ottaa kengät pois sisällä.|Finns have a habit of taking their shoes off indoors.
+uskonto|n|uskonnon, uskontoa|religion|B1|Suomessa on uskonnonvapaus.|There is freedom of religion in Finland.
+islam|n|islamin, islamia|Islam|B1|Islam on maailman toiseksi suurin uskonto.|Islam is the world's second-largest religion.
+kristinusko|n|kristinuskon, kristinuskoa|Christianity|B1|Kristinusko on Suomen suurin uskonto.|Christianity is the largest religion in Finland.
+ramadan|n|ramadanin, ramadania|Ramadan|B1|Ramadanin aikana paastotaan.|People fast during Ramadan.
+Jumala|n|Jumalan, Jumalaa|God|B1|Luotan Jumalaan.|I trust in God.
+historia|n|historian, historiaa|history|A2|Suomen historia on mielenkiintoinen.|Finland's history is interesting.
+itsenäisyys|n|itsenäisyyden, itsenäisyyttä|independence|B1|Suomi sai itsenäisyyden vuonna 1917.|Finland gained independence in 1917.
+lippu|n|lipun, lippua|flag|A2|Suomen lippu on sinivalkoinen.|Finland's flag is blue and white.
+kansallinen|adj|kansallisen, kansallista|national|B1|Sauna on kansallinen aarre.|Sauna is a national treasure.
+kansainvälinen|adj|kansainvälisen, kansainvälistä|international|B1|Työpaikkani on kansainvälinen.|My workplace is international.
+maailma|n|maailman, maailmaa|world|A2|Haluan nähdä maailmaa.|I want to see the world.
+Eurooppa|n|Euroopan, Eurooppaa|Europe|A2|Suomi on Pohjois-Euroopassa.|Finland is in Northern Europe.
+EU|n|EU:n, EU:ta|European Union|B1|Suomi liittyi EU:hun vuonna 1995.|Finland joined the EU in 1995.
+Aasia|n|Aasian, Aasiaa|Asia|A2|Bangladesh on Etelä-Aasiassa.|Bangladesh is in South Asia.
+väestö|n|väestön, väestöä|population|B1|Suomen väestö ikääntyy.|Finland's population is ageing.
+väkiluku|n|väkiluvun, väkilukua|population (number)|B1|Vantaan väkiluku kasvaa.|Vantaa's population is growing.
+ikääntyä|v|1: ikäännyn|age, get older|B1|Väestö ikääntyy nopeasti.|The population is ageing quickly.
+hyvinvointi|n|hyvinvoinnin, hyvinvointia|well-being, welfare|B1|Hyvinvointiyhteiskunta tukee kansalaisia.|The welfare society supports citizens.
+hyvinvointialue|n|hyvinvointialueen, hyvinvointialuetta|wellbeing services county|B1|Vantaa ja Kerava muodostavat oman hyvinvointialueen.|Vantaa and Kerava form their own wellbeing services county.
+sosiaalityöntekijä|n|sosiaalityöntekijän, sosiaalityöntekijää|social worker|B1|Sosiaalityöntekijä auttoi perhettä.|The social worker helped the family.
+palvelu|n|palvelun, palvelua|service|A2|Palvelu oli hyvää.|The service was good.
+julkinen|adj|julkisen, julkista|public|B1|Julkinen liikenne toimii hyvin.|Public transport works well.
+yksityinen|adj|yksityisen, yksityistä|private|B1|Menin yksityiselle lääkäriasemalle.|I went to a private medical centre.
+kustannus|n|kustannuksen, kustannusta|cost|B1|Kustannukset jaetaan tasan.|The costs are split equally.
+maksu|n|maksun, maksua|payment, fee|A2|Maksu pitää suorittaa ennen eräpäivää.|The payment must be made before the due date.
+tulot|n|tulojen, tuloja|income|B1|Perheen tulot ovat pienet.|The family's income is low.
+menot|n|menojen, menoja|expenditure|B1|Menot ovat suuremmat kuin tulot.|Expenses are bigger than income.
+yrittäjyys|n|yrittäjyyden, yrittäjyyttä|entrepreneurship|B1|Yrittäjyys vaatii rohkeutta.|Entrepreneurship takes courage.
+y-tunnus|n|y-tunnuksen, y-tunnusta|business ID|B1|Yrityksellä pitää olla y-tunnus.|A company must have a business ID.
+kirjanpito|n|kirjanpidon, kirjanpitoa|bookkeeping|B1|Tilitoimisto hoitaa kirjanpitoni.|An accounting firm does my bookkeeping.
+tilitoimisto|n|tilitoimiston, tilitoimistoa|accounting firm|B1|Tilitoimisto tekee veroilmoituksen.|The accounting firm does the tax return.
+ongelma|n|ongelman, ongelmaa|problem|A2|Ei ongelmaa!|No problem!
+ratkaisu|n|ratkaisun, ratkaisua|solution|B1|Löysimme hyvän ratkaisun.|We found a good solution.
+kehitys|n|kehityksen, kehitystä|development|B1|Kaupungin kehitys on ollut nopeaa.|The city's development has been rapid.
+muutos|n|muutoksen, muutosta|change|A2|Lakiin tulee muutoksia.|There are changes coming to the law.
+uudistus|n|uudistuksen, uudistusta|reform|B1|Uudistus astuu voimaan ensi vuonna.|The reform comes into force next year.
+astua voimaan|phr|1: astuu|come into force|B1|Laki astuu voimaan tammikuussa.|The law comes into force in January.
+tilasto|n|tilaston, tilastoa|statistics|B1|Tilastojen mukaan työttömyys laski.|According to statistics, unemployment fell.
+tutkimus|n|tutkimuksen, tutkimusta|study, research|B1|Uuden tutkimuksen mukaan uni on tärkeää.|According to a new study, sleep is important.
+tulos|n|tuloksen, tulosta|result|A2|Sain testin tulokset.|I got the test results.
+syy|n|syyn, syytä|reason, cause; fault|A2|Mikä on syy?|What's the reason?
+seuraus|n|seurauksen, seurausta|consequence|B1|Teoilla on seurauksia.|Actions have consequences.
+vaikutus|n|vaikutuksen, vaikutusta|effect, impact|B1|Lääkkeellä on sivuvaikutuksia.|The medicine has side effects.
+mahdollisuus|n|mahdollisuuden, mahdollisuutta|possibility, opportunity|B1|Suomessa on hyviä mahdollisuuksia.|There are good opportunities in Finland.
+tilanne|n|tilanteen, tilannetta|situation|A2|Tilanne on parempi nyt.|The situation is better now.
+tapahtuma|n|tapahtuman, tapahtumaa|event|A2|Kaupungissa on paljon tapahtumia.|There are many events in the city.
+kokemus|n|kokemuksen, kokemusta|experience|A2|Se oli hieno kokemus.|It was a great experience.

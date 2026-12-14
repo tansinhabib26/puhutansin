@@ -1,0 +1,85 @@
+tunne|n|tunteen, tunnetta|feeling, emotion|A2|Se oli ihana tunne.|It was a wonderful feeling.
+tuntea|v|1: tunnen|feel|A2|Tunnen itseni väsyneeksi.|I feel tired.
+iloinen|adj|iloisen, iloista|happy, cheerful|A1|Olen iloinen, että tulit.|I'm glad you came.
+onnellinen|adj|onnellisen, onnellista|happy|A1|Olemme onnellisia yhdessä.|We're happy together.
+surullinen|adj|surullisen, surullista|sad|A1|Miksi olet surullinen?|Why are you sad?
+vihainen|adj|vihaisen, vihaista|angry|A1|Asiakas oli vihainen.|The customer was angry.
+pelätä|v|4: pelkään|be afraid, fear|A2|Pelkään koiria.|I'm afraid of dogs.
+pelko|n|pelon, pelkoa|fear|B1|Hänellä on lentopelko.|He has a fear of flying.
+peloissaan|adv||afraid, scared|B1|Lapsi oli peloissaan.|The child was scared.
+hermostunut|adj|hermostuneen, hermostunutta|nervous|A2|Olen hermostunut ennen testiä.|I'm nervous before the test.
+jännittää|v|1: jännittää|make nervous (minua jännittää)|A2|Minua jännittää huominen haastattelu.|I'm nervous about tomorrow's interview.
+huolestunut|adj|huolestuneen, huolestunutta|worried|B1|Äiti on huolestunut minusta.|Mum is worried about me.
+huoli|n|huolen, huolta|worry|A2|Älä ole huolissasi.|Don't worry.
+huolissaan|adv||worried|A2|Olen huolissani isästäni.|I'm worried about my father.
+murehtia|v|1: murehdin|worry, fret|B1|Älä murehdi turhaan.|Don't worry needlessly.
+rauhallinen|adj|rauhallisen, rauhallista|calm, peaceful|A2|Hän on aina rauhallinen.|He's always calm.
+tyytyväinen|adj|tyytyväisen, tyytyväistä|satisfied|A2|Olen tyytyväinen uuteen asuntoon.|I'm satisfied with the new flat.
+tyytymätön|adj|tyytymättömän, tyytymätöntä|dissatisfied|B1|Asiakas oli tyytymätön palveluun.|The customer was dissatisfied with the service.
+pettynyt|adj|pettyneen, pettynyttä|disappointed|B1|Olin pettynyt tulokseen.|I was disappointed with the result.
+yllättynyt|adj|yllättyneen, yllättynyttä|surprised|B1|Olin yllättynyt lahjasta.|I was surprised by the gift.
+ylpeä|adj|ylpeän, ylpeää|proud|B1|Olen ylpeä sinusta.|I'm proud of you.
+kateellinen|adj|kateellisen, kateellista|jealous, envious|B1|Älä ole kateellinen.|Don't be jealous.
+ujo|adj|ujon, ujoa|shy|A2|Poikani on vähän ujo.|My son is a bit shy.
+yksinäinen|adj|yksinäisen, yksinäistä|lonely|B1|Talvella tunnen oloni yksinäiseksi.|In winter I feel lonely.
+ikävystynyt|adj|ikävystyneen, ikävystynyttä|bored|B1|Lapset olivat ikävystyneitä.|The children were bored.
+kyllästynyt|adj|kyllästyneen, kyllästynyttä|fed up|B1|Olen kyllästynyt pimeyteen.|I'm fed up with the darkness.
+innostunut|adj|innostuneen, innostunutta|enthusiastic, excited|B1|Olen innostunut uudesta työstä.|I'm excited about the new job.
+rakkaus|n|rakkauden, rakkautta|love|A2|Rakkaus on tärkeintä.|Love is the most important thing.
+ilo|n|ilon, iloa|joy|A2|Lapset tuovat iloa elämään.|Children bring joy to life.
+suru|n|surun, surua|sorrow, grief|B1|Suru helpottaa ajan myötä.|Grief eases with time.
+viha|n|vihan, vihaa|anger, hatred|B1|Viha ei auta mitään.|Anger doesn't help anything.
+onni|n|onnen, onnea|happiness; luck|A2|Onneksi ehdin vielä bussiin.|Luckily I still made the bus.
+onneksi|adv||luckily, fortunately|A2|Onneksi kukaan ei loukkaantunut.|Luckily no one was hurt.
+valitettavasti|adv||unfortunately|A2|Valitettavasti en pääse tulemaan.|Unfortunately I can't come.
+toivoa|v|1: toivon|hope, wish|A2|Toivon, että sää on hyvä.|I hope the weather is good.
+toivo|n|toivon, toivoa|hope|B1|Älä menetä toivoa.|Don't lose hope.
+haaveilla|v|3: haaveilen|dream (daydream)|B1|Haaveilen omasta talosta.|I dream of my own house.
+unelma|n|unelman, unelmaa|dream (wish)|B1|Unelmani on oma yritys.|My dream is my own business.
+itkeä|v|1: itken|cry|A2|Vauva itkee.|The baby is crying.
+nauraa|v|1: nauran|laugh|A2|Nauroimme koko illan.|We laughed all evening.
+hymyillä|v|3: hymyilen|smile|A2|Hän hymyili minulle.|She smiled at me.
+hymy|n|hymyn, hymyä|smile|A2|Sinulla on kaunis hymy.|You have a beautiful smile.
+suuttua|v|1: suutun|get angry|B1|Älä suutu minulle.|Don't get angry with me.
+loukkaantua|v|1: loukkaannun|be offended|B1|Hän loukkaantui sanoistani.|He was offended by my words.
+anteeksi pyytää|phr|1: pyydän|apologise|A2|Pyydän anteeksi myöhästymistä.|I apologise for being late.
+antaa anteeksi|phr|1: annan|forgive|B1|Annan sinulle anteeksi.|I forgive you.
+luonne|n|luonteen, luonnetta|character, personality|B1|Hänellä on hyvä luonne.|He has a good character.
+ystävällinen|adj|ystävällisen, ystävällistä|kind, friendly|A1|Kiitos, olet tosi ystävällinen.|Thanks, you're very kind.
+mukava|adj|mukavan, mukavaa|nice, pleasant; comfortable|A1|Hän on mukava ihminen.|He is a nice person.
+kiltti|adj|kiltin, kilttiä|kind, good (well-behaved)|A1|Ole kiltti ja auta minua.|Please be kind and help me.
+kohtelias|adj|kohteliaan, kohteliasta|polite|A2|Suomalaiset ovat kohteliaita.|Finns are polite.
+epäkohtelias|adj|epäkohteliaan, epäkohteliasta|rude, impolite|B1|Se oli epäkohteliasta.|That was rude.
+rehellinen|adj|rehellisen, rehellistä|honest|A2|Ole rehellinen.|Be honest.
+avulias|adj|avuliaan, avuliasta|helpful|B1|Naapuri on hyvin avulias.|The neighbour is very helpful.
+kärsivällinen|adj|kärsivällisen, kärsivällistä|patient|B1|Opettaja on kärsivällinen.|The teacher is patient.
+reipas|adj|reippaan, reipasta|brisk, energetic|B1|Hän on reipas tyttö.|She is an energetic girl.
+laiska|adj|laiskan, laiskaa|lazy|A2|Olen laiska aamuisin.|I'm lazy in the mornings.
+tunnollinen|adj|tunnollisen, tunnollista|conscientious|B1|Hän on tunnollinen työntekijä.|She is a conscientious employee.
+fiksu|adj|fiksun, fiksua|smart, sensible|A2|Se on fiksu ratkaisu.|That's a smart solution.
+viisas|adj|viisaan, viisasta|wise|A2|Isoäiti on viisas nainen.|Grandmother is a wise woman.
+tyhmä|adj|tyhmän, tyhmää|stupid|A2|Se oli tyhmä virhe.|It was a stupid mistake.
+hassu|adj|hassun, hassua|funny, silly|A2|Hänellä on hassu hattu.|He has a funny hat.
+vakava|adj|vakavan, vakavaa|serious|B1|Tilanne on vakava.|The situation is serious.
+sosiaalinen|adj|sosiaalisen, sosiaalista|sociable; social|B1|Olen sosiaalinen ihminen.|I'm a sociable person.
+puhelias|adj|puheliaan, puheliasta|talkative|B1|Taksiasiakkaat ovat joskus puheliaita.|Taxi customers are sometimes talkative.
+hiljainen|adj|hiljaisen, hiljaista|quiet|A2|Hän on hiljainen mies.|He is a quiet man.
+rohkea|adj|rohkean, rohkeaa|brave|B1|Ole rohkea ja puhu suomea!|Be brave and speak Finnish!
+itsevarma|adj|itsevarman, itsevarmaa|self-confident|B1|Olen nyt itsevarmempi kuin ennen.|I'm more self-confident now than before.
+kova|adj|kovan, kovaa|hard; tough; loud|A2|Hän tekee kovasti töitä.|He works hard.
+herkkä|adj|herkän, herkkää|sensitive|B1|Hän on herkkä ihminen.|She is a sensitive person.
+kaunis|adj|kauniin, kaunista|beautiful|A1|Sinulla on kaunis koti.|You have a beautiful home.
+komea|adj|komean, komeaa|handsome|A2|Hän on komea mies.|He is a handsome man.
+ruma|adj|ruman, rumaa|ugly|A2|Tämä takki on ruma.|This coat is ugly.
+nätti|adj|nätin, nättiä|pretty|A2|Mikä nätti mekko!|What a pretty dress!
+söpö|adj|söpön, söpöä|cute|A2|Vauva on niin söpö.|The baby is so cute.
+lihava|adj|lihavan, lihavaa|fat|A2|Kissa on lihava.|The cat is fat.
+laiha|adj|laihan, laihaa|thin, skinny|A2|Hän on hyvin laiha.|He is very thin.
+vahva|adj|vahvan, vahvaa|strong|A2|Olet vahva.|You are strong.
+heikko|adj|heikon, heikkoa|weak|A2|Olen vielä heikko flunssan jälkeen.|I'm still weak after the flu.
+vaalea|adj|vaalean, vaaleaa|light, blond|A2|Hänellä on vaaleat hiukset.|She has blond hair.
+tumma|adj|tumman, tummaa|dark|A2|Hänellä on tummat silmät.|He has dark eyes.
+olo|n|olon, oloa|feeling, state (miten olo?)|A2|Millainen olo sinulla on tänään?|How are you feeling today?
+mieliala|n|mielialan, mielialaa|mood|B1|Aurinko parantaa mielialaa.|Sunshine improves the mood.
+mieli|n|mielen, mieltä|mind; opinion|A2|Olen samaa mieltä.|I agree.
+mielipide|n|mielipiteen, mielipidettä|opinion|B1|Mikä on sinun mielipiteesi?|What is your opinion?

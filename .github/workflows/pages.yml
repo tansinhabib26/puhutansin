@@ -48,6 +48,7 @@ jobs:
         run: |
           mkdir _site
           cp -r index.html standalone.js agent a1 intensive _site/
+          mkdir _site/vocab && cp vocab/sanasto-data.js vocab/sanasto.js vocab/sanasto-3000.csv _site/vocab/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -1,0 +1,93 @@
+koulu|n|koulun, koulua|school|A1|Lapset ovat koulussa.|The children are at school.
+päiväkoti|n|päiväkodin, päiväkotia|daycare, kindergarten|A1|Vien lapsen päiväkotiin.|I take the child to daycare.
+esikoulu|n|esikoulun, esikoulua|pre-school|A2|Kuusivuotiaat menevät esikouluun.|Six-year-olds go to pre-school.
+peruskoulu|n|peruskoulun, peruskoulua|comprehensive school|A2|Peruskoulu kestää yhdeksän vuotta.|Comprehensive school lasts nine years.
+lukio|n|lukion, lukiota|upper secondary school|A2|Tyttäreni käy lukiota.|My daughter attends upper secondary school.
+ammattikoulu|n|ammattikoulun, ammattikoulua|vocational school|B1|Hän opiskelee ammattikoulussa sähköasentajaksi.|He is studying to be an electrician at vocational school.
+ammattikorkeakoulu|n|ammattikorkeakoulun, ammattikorkeakoulua|university of applied sciences|B1|Haen ammattikorkeakouluun.|I'm applying to a university of applied sciences.
+yliopisto|n|yliopiston, yliopistoa|university|A2|Opiskelin yliopistossa tietotekniikkaa.|I studied computer science at university.
+kurssi|n|kurssin, kurssia|course|A1|Suomen kurssi alkaa syyskuussa.|The Finnish course starts in September.
+kansalaisopisto|n|kansalaisopiston, kansalaisopistoa|adult education centre|B1|Kansalaisopistossa on edullisia kielikursseja.|The adult education centre has affordable language courses.
+opiskella|v|3: opiskelen|study|A1|Opiskelen suomea.|I'm studying Finnish.
+opiskelija|n|opiskelijan, opiskelijaa|student|A1|Olen opiskelija.|I'm a student.
+oppilas|n|oppilaan, oppilasta|pupil|A2|Luokassa on 20 oppilasta.|There are 20 pupils in the class.
+oppia|v|1: opin|learn|A1|Opin joka päivä uusia sanoja.|I learn new words every day.
+opettaa|v|1: opetan|teach|A1|Hän opettaa matematiikkaa.|She teaches maths.
+opetus|n|opetuksen, opetusta|teaching, instruction|B1|Opetus on suomeksi.|The teaching is in Finnish.
+luokka|n|luokan, luokkaa|class; classroom; grade|A1|Poikani on toisella luokalla.|My son is in second grade.
+tunti|n|tunnin, tuntia|lesson|A1|Suomen tunti alkaa yhdeksältä.|The Finnish lesson starts at nine.
+läksy|n|läksyn, läksyä|homework|A1|Teen läksyt illalla.|I do my homework in the evening.
+kotitehtävä|n|kotitehtävän, kotitehtävää|homework assignment|A2|Kotitehtävä on sivulla 30.|The homework is on page 30.
+harjoitus|n|harjoituksen, harjoitusta|exercise, practice|A2|Tee harjoitus kaksi.|Do exercise two.
+harjoitella|v|3: harjoittelen|practise|A2|Harjoittelen puhumista joka päivä.|I practise speaking every day.
+kertata|v|4: kertaan|revise, review|B1|Kertaan sanoja ennen koetta.|I revise words before the test.
+koe|n|kokeen, koetta|test, exam|A2|Huomenna on koe.|There's a test tomorrow.
+tentti|n|tentin, tenttiä|exam (university)|B1|Läpäisin tentin.|I passed the exam.
+testi|n|testin, testiä|test|A2|Testi kestää kolme tuntia.|The test lasts three hours.
+läpäistä|v|3: läpäisen|pass (a test)|B1|Toivon, että läpäisen YKI-testin.|I hope I pass the YKI test.
+reputtaa|v|1: reputan|fail (a test)|B1|Reputin ajokokeen ensimmäisellä kerralla.|I failed the driving test the first time.
+arvosana|n|arvosanan, arvosanaa|grade, mark|B1|Sain hyvän arvosanan.|I got a good grade.
+taso|n|tason, tasoa|level|A2|Minun tasoni on A2.|My level is A2.
+taitotaso|n|taitotason, taitotasoa|proficiency level|B1|Kansalaisuuteen vaaditaan taitotaso 3.|Proficiency level 3 is required for citizenship.
+kielioppi|n|kieliopin, kielioppia|grammar|A2|Suomen kielioppi on vaikea.|Finnish grammar is difficult.
+sana|n|sanan, sanaa|word|A1|Mitä tämä sana tarkoittaa?|What does this word mean?
+sanasto|n|sanaston, sanastoa|vocabulary|B1|Sanastoni kasvaa koko ajan.|My vocabulary grows all the time.
+sanakirja|n|sanakirjan, sanakirjaa|dictionary|A1|Katso sana sanakirjasta.|Look up the word in the dictionary.
+lause|n|lauseen, lausetta|sentence|A1|Kirjoita lause vihkoon.|Write the sentence in your notebook.
+kysymys|n|kysymyksen, kysymystä|question|A1|Minulla on kysymys.|I have a question.
+vastaus|n|vastauksen, vastausta|answer|A1|Vastaus on oikein.|The answer is correct.
+virhe|n|virheen, virhettä|mistake, error|A2|Tein monta virhettä.|I made many mistakes.
+oikein|adv||correctly, right|A1|Vastasit oikein.|You answered correctly.
+väärin|adv||wrongly|A1|Kirjoitin sanan väärin.|I wrote the word wrong.
+ääntäminen|n|ääntämisen, ääntämistä|pronunciation|B1|Ääntämiseni on parantunut.|My pronunciation has improved.
+lausua|v|1: lausun|pronounce; recite|B1|Miten tämä sana lausutaan?|How is this word pronounced?
+kirja|n|kirjan, kirjaa|book|A1|Luen kirjaa.|I'm reading a book.
+oppikirja|n|oppikirjan, oppikirjaa|textbook|A2|Oppikirja maksaa 40 euroa.|The textbook costs 40 euros.
+vihko|n|vihon, vihkoa|notebook, exercise book|A1|Kirjoitan sanat vihkoon.|I write the words in my notebook.
+kynä|n|kynän, kynää|pen, pencil|A1|Saanko lainata kynää?|May I borrow a pen?
+lyijykynä|n|lyijykynän, lyijykynää|pencil|A1|Kirjoita lyijykynällä.|Write with a pencil.
+kumi|n|kumin, kumia|eraser; rubber|A2|Tarvitsen kumin.|I need an eraser.
+paperi|n|paperin, paperia|paper|A1|Anna minulle paperia.|Give me some paper.
+sivu|n|sivun, sivua|page; side|A1|Avatkaa kirja sivulta 12.|Open the book at page 12.
+taulu|n|taulun, taulua|board; painting|A1|Opettaja kirjoittaa taululle.|The teacher writes on the board.
+lukea|v|1: luen|read; study|A1|Luen uutisia selkosuomeksi.|I read the news in plain Finnish.
+kirjoittaa|v|1: kirjoitan|write|A1|Kirjoitan sähköpostia.|I'm writing an email.
+kuunnella|v|3: kuuntelen|listen|A1|Kuuntelen radiota autossa.|I listen to the radio in the car.
+puhua|v|1: puhun|speak|A1|Puhun suomea töissä.|I speak Finnish at work.
+ymmärtää|v|1: ymmärrän|understand|A1|En ymmärrä tätä.|I don't understand this.
+tietää|v|1: tiedän|know (a fact)|A1|Tiedätkö, missä asema on?|Do you know where the station is?
+tuntea|v|1: tunnen|know (a person); feel|A1|Tunnetko tuon miehen?|Do you know that man?
+muistaa|v|1: muistan|remember|A1|Muistatko minut?|Do you remember me?
+unohtaa|v|1: unohdan|forget|A1|Unohdin kirjan kotiin.|I forgot the book at home.
+kysyä|v|1: kysyn|ask|A1|Saanko kysyä jotain?|May I ask something?
+vastata|v|4: vastaan|answer|A1|Vastaa kysymykseen.|Answer the question.
+selittää|v|1: selitän|explain|A2|Voitko selittää tämän uudestaan?|Can you explain this again?
+tarkoittaa|v|1: tarkoitan|mean|A1|Mitä tarkoittaa "kuitti"?|What does "kuitti" mean?
+kääntää|v|1: käännän|translate; turn|A2|Käännä tämä lause englanniksi.|Translate this sentence into English.
+toistaa|v|1: toistan|repeat|A2|Toista perässäni.|Repeat after me.
+korjata|v|4: korjaan|correct|A2|Opettaja korjasi virheeni.|The teacher corrected my mistakes.
+tarkistaa|v|1: tarkistan|check|A2|Tarkista vastauksesi.|Check your answers.
+valmistautua|v|1: valmistaudun|prepare (oneself)|B1|Valmistaudun YKI-testiin.|I'm preparing for the YKI test.
+keskittyä|v|1: keskityn|concentrate|B1|En pysty keskittymään, kun on meteliä.|I can't concentrate when there's noise.
+yrittää|v|1: yritän|try|A2|Yritän puhua vain suomea.|I try to speak only Finnish.
+onnistua|v|1: onnistun|succeed|A2|Onnistuin kokeessa.|I succeeded in the test.
+epäonnistua|v|1: epäonnistun|fail|B1|Älä pelkää epäonnistua.|Don't be afraid to fail.
+edistyä|v|1: edistyn|make progress|B1|Edistyt nopeasti!|You're making quick progress!
+kehittyä|v|1: kehityn|develop, improve|B1|Suomen kielen taitoni kehittyy.|My Finnish skills are developing.
+taitava|adj|taitavan, taitavaa|skilful|B1|Hän on taitava kuljettaja.|He is a skilful driver.
+vaikea|adj|vaikean, vaikeaa|difficult|A1|Suomi on vaikea kieli.|Finnish is a difficult language.
+helppo|adj|helpon, helppoa|easy|A1|Tämä tehtävä on helppo.|This exercise is easy.
+selvä|adj|selvän, selvää|clear; okay|A1|Selvä, ymmärrän.|Okay, I understand.
+aine|n|aineen, ainetta|school subject; substance|B1|Mikä oli lempiaineesi koulussa?|What was your favourite subject at school?
+matematiikka|n|matematiikan, matematiikkaa|mathematics|A2|Matematiikka on helppoa minulle.|Maths is easy for me.
+historia|n|historian, historiaa|history|A2|Luen Suomen historiaa.|I'm reading Finnish history.
+tiede|n|tieteen, tiedettä|science|B1|Tiede kehittyy nopeasti.|Science is developing fast.
+tieto|n|tiedon, tietoa|information, knowledge|A2|Tarvitsen lisää tietoa.|I need more information.
+opas|n|oppaan, opasta|guide|B1|Luin oppaan maahanmuuttajille.|I read a guide for immigrants.
+lukujärjestys|n|lukujärjestyksen, lukujärjestystä|class timetable|B1|Katso lukujärjestyksestä, milloin on liikuntaa.|Check the timetable for when PE is.
+lukukausi|n|lukukauden, lukukautta|term, semester|B1|Syyslukukausi alkaa elokuussa.|The autumn term starts in August.
+välitunti|n|välitunnin, välituntia|break (at school)|A2|Välitunnilla lapset leikkivät pihalla.|At break the children play in the yard.
+kouluruoka|n|kouluruoan, kouluruokaa|school lunch|B1|Kouluruoka on Suomessa ilmaista.|School lunch is free in Finland.
+vanhempainilta|n|vanhempainillan, vanhempainiltaa|parents' evening|B1|Vanhempainilta on torstaina.|The parents' evening is on Thursday.
+Wilma|n|Wilman, Wilmaa|Wilma (school communication system)|B1|Opettaja lähetti viestin Wilmassa.|The teacher sent a message in Wilma.
+todistus|n|todistuksen, todistusta|school report; certificate|A2|Lapset saavat todistuksen kesäkuussa.|The children get their school reports in June.

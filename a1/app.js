@@ -470,12 +470,19 @@ Return ONLY JSON: {"exercises":[{"q":"...","answer":"the gap word","why":"very s
 
   /* ---------- flashcards (Leitner boxes) ---------- */
   const INTERVAL = [0, 1, 2, 4, 8, 16, 32];
-  $('#deck').innerHTML = '<option value="all">All chapters</option>' + C.map(c => `<option value="${c.id}">Kappale ${c.id}: ${esc(c.title)}</option>`).join('');
+  const SX = window.SANASTO;
+  $('#deck').innerHTML = '<option value="all">All chapters</option>' + C.map(c => `<option value="${c.id}">Kappale ${c.id}: ${esc(c.title)}</option>`).join('')
+    + (SX ? `<optgroup label="Sanasto · 3000 words">${SX.decks().map(d => `<option value="${d.value}">${esc(d.label)}</option>`).join('')}</optgroup>` : '');
   let queue = [], card = null, flipped = false;
-  function deckWords() { const v = $('#deck').value; return v === 'all' ? C.flatMap(c => c.words) : C.find(c => String(c.id) === v).words; }
+  function deckWords() {
+    const v = $('#deck').value;
+    if (SX && SX.isDeck(v)) return SX.cards(v);
+    return v === 'all' ? C.flatMap(c => c.words) : C.find(c => String(c.id) === v).words;
+  }
   function renderDeck() {
     const t = today(), list = deckWords();
-    queue = list.filter(w => { const s = S.vocab[w[0]]; return !s || s.due <= t; });
+    queue = SX && SX.isDeck($('#deck').value) ? SX.pick(list, S.vocab, t)
+      : list.filter(w => { const s = S.vocab[w[0]]; return !s || s.due <= t; });
     const known = list.filter(w => (S.vocab[w[0]] || {}).box >= 3).length;
     $('#due').textContent = `${queue.length} cards to practise now · ${known} of ${list.length} words learned`;
     card = queue[0] || null; flipped = false; drawCard();
@@ -483,8 +490,9 @@ Return ONLY JSON: {"exercises":[{"q":"...","answer":"the gap word","why":"very s
   function drawCard() {
     const el = $('#card');
     if (!card) { el.innerHTML = 'Valmis!<small>Nothing left for today in this list.</small>'; return; }
-    const rev = $('#rev').checked, front = rev ? card[1] : card[0], back = rev ? card[0] : card[1];
-    el.innerHTML = `<div>${esc(front)}<small>${flipped ? esc(back) : 'Tap to see the answer'}</small></div>`;
+    const rev = $('#rev').checked, front = rev ? card[1] : card[0];
+    const back = SX && card[2] ? SX.back(card, esc, rev) : esc(rev ? card[0] : card[1]);
+    el.innerHTML = `<div>${esc(front)}<small>${flipped ? back : 'Tap to see the answer'}</small></div>`;
   }
   function grade(knew) {
     if (!card) return;
@@ -504,6 +512,8 @@ Return ONLY JSON: {"exercises":[{"q":"...","answer":"the gap word","why":"very s
   $('#hear').onclick = () => { if (card) say(card[0]); };
   $('#deck').onchange = renderDeck;
   $('#rev').onchange = drawCard;
+  if (SX) SX.mountSearch($('#sanasto'), { esc, say });
+  else $('#sanasto').hidden = true;
 
   /* ---------- tutor agent (a1/tutor.js, built on agent/harness.js) ---------- */
   const tutor = window.PT_TUTOR.mount({

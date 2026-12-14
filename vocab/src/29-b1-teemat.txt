@@ -1,0 +1,62 @@
+ympäristöystävällinen|adj|ympäristöystävällisen, ympäristöystävällistä|environmentally friendly|B1|Sähköauto on ympäristöystävällinen.|An electric car is environmentally friendly.
+päästö|n|päästön, päästöä|emission|B1|Liikenteen päästöt ovat suuria.|Traffic emissions are large.
+hiilijalanjälki|n|hiilijalanjäljen, hiilijalanjälkeä|carbon footprint|B1|Haluan pienentää hiilijalanjälkeäni.|I want to reduce my carbon footprint.
+energiansäästö|n|energiansäästön, energiansäästöä|energy saving|B1|Energiansäästö on tärkeää talvella.|Saving energy is important in winter.
+uusiutuva|adj|uusiutuvan, uusiutuvaa|renewable|B1|Tuulivoima on uusiutuvaa energiaa.|Wind power is renewable energy.
+kestävä|adj|kestävän, kestävää|sustainable; durable|B1|Kestävä kehitys on tärkeä tavoite.|Sustainable development is an important goal.
+kuluttaja|n|kuluttajan, kuluttajaa|consumer|B1|Kuluttajat ostavat yhä enemmän verkosta.|Consumers buy more and more online.
+tuote|n|tuotteen, tuotetta|product|B1|Tämä tuote on tarjouksessa.|This product is on offer.
+palvelu|n|palvelun, palvelua|service|A2|Kiitos hyvästä palvelusta!|Thanks for the good service!
+laatu|n|laadun, laatua|quality|B1|Tuotteen laatu on hyvä.|The quality of the product is good.
+reklamaatio|n|reklamaation, reklamaatiota|complaint (about a product)|B1|Tein reklamaation viallisesta tuotteesta.|I made a complaint about a faulty product.
+viallinen|adj|viallisen, viallista|faulty, defective|B1|Puhelin oli viallinen.|The phone was faulty.
+kuluttajaneuvonta|n|kuluttajaneuvonnan, kuluttajaneuvontaa|consumer advice service|B1|Kuluttajaneuvonta auttaa riitatilanteissa.|Consumer advice helps in disputes.
+työelämä|n|työelämän, työelämää|working life|B1|Suomalainen työelämä on joustavaa.|Finnish working life is flexible.
+etätyö|n|etätyön, etätyötä|remote work|B1|Teen etätöitä kaksi päivää viikossa.|I work remotely two days a week.
+työympäristö|n|työympäristön, työympäristöä|work environment|B1|Työympäristö on hyvä.|The work environment is good.
+työilmapiiri|n|työilmapiirin, työilmapiiriä|workplace atmosphere|B1|Työilmapiiri on meillä hyvä.|The workplace atmosphere is good at our place.
+työhyvinvointi|n|työhyvinvoinnin, työhyvinvointia|well-being at work|B1|Työnantaja panostaa työhyvinvointiin.|The employer invests in well-being at work.
+jaksaminen|n|jaksamisen, jaksamista|coping, stamina|B1|Yövuorot vaikuttavat jaksamiseen.|Night shifts affect coping.
+uupumus|n|uupumuksen, uupumusta|exhaustion|B1|Liika työ johtaa uupumukseen.|Too much work leads to exhaustion.
+palkankorotus|n|palkankorotuksen, palkankorotusta|pay rise|B1|Pyysin palkankorotusta.|I asked for a pay rise.
+lakko|n|lakon, lakkoa|strike|B1|Bussikuskit ovat lakossa.|The bus drivers are on strike.
+ura|n|uran, uraa|career|B1|Haluan tehdä uran IT-alalla.|I want to make a career in IT.
+ammattitaito|n|ammattitaidon, ammattitaitoa|professional skill|B1|Hänellä on vahva ammattitaito.|She has strong professional skills.
+pätevyys|n|pätevyyden, pätevyyttä|qualification, competence|B1|Tarvitsen suomalaisen pätevyyden.|I need a Finnish qualification.
+tunnustaa tutkinto|phr|1: tunnustan|recognise a degree|B1|Opetushallitus voi tunnustaa ulkomaisen tutkinnon.|The National Agency for Education can recognise a foreign degree.
+opinnot|n|opintojen, opintoja|studies|B1|Opintoni kestävät kolme vuotta.|My studies last three years.
+opintotuki|n|opintotuen, opintotukea|student financial aid|B1|Opiskelija voi saada opintotukea.|A student can get financial aid.
+aikuiskoulutus|n|aikuiskoulutuksen, aikuiskoulutusta|adult education|B1|Aikuiskoulutus on suosittua Suomessa.|Adult education is popular in Finland.
+elinikäinen oppiminen|phr||lifelong learning|B1|Elinikäinen oppiminen on tärkeää.|Lifelong learning is important.
+terveydenhuolto|n|terveydenhuollon, terveydenhuoltoa|health care|B1|Suomen terveydenhuolto on hyvää.|Finland's health care is good.
+julkinen terveydenhuolto|phr||public health care|B1|Julkinen terveydenhuolto on halpaa.|Public health care is cheap.
+jonotusaika|n|jonotusajan, jonotusaikaa|waiting time|B1|Jonotusaika hammaslääkärille on pitkä.|The waiting time for the dentist is long.
+asiakasmaksu|n|asiakasmaksun, asiakasmaksua|patient fee|B1|Terveyskeskuksen asiakasmaksu on pieni.|The health centre fee is small.
+ennaltaehkäisy|n|ennaltaehkäisyn, ennaltaehkäisyä|prevention|B1|Ennaltaehkäisy on halvempaa kuin hoito.|Prevention is cheaper than treatment.
+ruokavalio|n|ruokavalion, ruokavaliota|diet|B1|Terveellinen ruokavalio on tärkeä.|A healthy diet is important.
+asuntopula|n|asuntopulan, asuntopulaa|housing shortage|B1|Helsingissä on asuntopula.|There's a housing shortage in Helsinki.
+asuntomarkkinat|n|asuntomarkkinoiden, asuntomarkkinoita|housing market|B1|Asuntomarkkinat ovat hiljaiset.|The housing market is quiet.
+omistusasunto|n|omistusasunnon, omistusasuntoa|owner-occupied home|B1|Haaveilemme omistusasunnosta.|We dream of owning our home.
+vuokra-asunto|n|vuokra-asunnon, vuokra-asuntoa|rental flat|B1|Asumme vuokra-asunnossa.|We live in a rental flat.
+asuntolaina|n|asuntolainan, asuntolainaa|mortgage|B1|Otimme asuntolainan.|We took out a mortgage.
+kaupungistuminen|n|kaupungistumisen, kaupungistumista|urbanisation|B1|Kaupungistuminen jatkuu.|Urbanisation continues.
+joukkoliikenne|n|joukkoliikenteen, joukkoliikennettä|public transport|B1|Joukkoliikenne toimii hyvin pääkaupunkiseudulla.|Public transport works well in the capital region.
+yksityisautoilu|n|yksityisautoilun, yksityisautoilua|private motoring|B1|Yksityisautoilu on kallista.|Private motoring is expensive.
+digitalisaatio|n|digitalisaation, digitalisaatiota|digitalisation|B1|Digitalisaatio muuttaa työtä.|Digitalisation is changing work.
+tietoturva|n|tietoturvan, tietoturvaa|information security|B1|Huolehdi tietoturvasta.|Take care of information security.
+huijaus|n|huijauksen, huijausta|scam|B1|Tekstiviesti oli huijaus.|The text message was a scam.
+huijata|v|4: huijaan|cheat, scam|B1|Joku yritti huijata minua.|Someone tried to scam me.
+yksityisyys|n|yksityisyyden, yksityisyyttä|privacy|B1|Yksityisyys on tärkeää.|Privacy is important.
+kiusaaminen|n|kiusaamisen, kiusaamista|bullying|B1|Koulu puuttuu kiusaamiseen.|The school intervenes in bullying.
+yksinäisyys|n|yksinäisyyden, yksinäisyyttä|loneliness|B1|Yksinäisyys on yleistä vanhuksilla.|Loneliness is common among the elderly.
+vapaaehtoistyö|n|vapaaehtoistyön, vapaaehtoistyötä|volunteer work|B1|Vapaaehtoistyö tuo iloa.|Volunteer work brings joy.
+harrastusmahdollisuus|n|harrastusmahdollisuuden, harrastusmahdollisuutta|opportunity for hobbies|B1|Vantaalla on hyviä harrastusmahdollisuuksia.|Vantaa has good opportunities for hobbies.
+etu|n|edun, etua|benefit|B1|Mitä etuja kaupungissa asumisessa on?|What are the benefits of living in a city?
+toisaalta … toisaalta|phr||on one hand … on the other|B1|Toisaalta kaupunki on kallis, toisaalta palvelut ovat lähellä.|On one hand the city is expensive, on the other services are near.
+mielestäni|adv||in my opinion|B1|Mielestäni kaikkien pitäisi oppia uimaan.|In my opinion everyone should learn to swim.
+ehdottomasti|adv||absolutely|B1|Olen ehdottomasti samaa mieltä.|I absolutely agree.
+tuskin|adv||hardly, scarcely|B1|Hän tuskin tulee ajoissa.|He'll hardly come on time.
+kenties|adv||perhaps|B1|Kenties ensi vuonna.|Perhaps next year.
+juuri niin|phr||exactly|A2|Juuri niin, olet oikeassa.|Exactly, you're right.
+olla oikeassa|phr|3: olen|be right|A2|Olit oikeassa.|You were right.
+olla väärässä|phr|3: olen|be wrong|B1|Olin väärässä.|I was wrong.

@@ -1,0 +1,94 @@
+puhelin|n|puhelimen, puhelinta|telephone|A1|Puhelimeni soi.|My phone is ringing.
+kännykkä|n|kännykän, kännykkää|mobile phone|A1|Unohdin kännykän kotiin.|I forgot my mobile at home.
+älypuhelin|n|älypuhelimen, älypuhelinta|smartphone|A2|Kaikilla on nykyään älypuhelin.|Everyone has a smartphone nowadays.
+puhelinnumero|n|puhelinnumeron, puhelinnumeroa|phone number|A1|Anna minulle puhelinnumerosi.|Give me your phone number.
+soittaa|v|1: soitan|call (phone)|A1|Soitan sinulle illalla.|I'll call you in the evening.
+puhelu|n|puhelun, puhelua|phone call|A2|Minulla on tärkeä puhelu.|I have an important call.
+videopuhelu|n|videopuhelun, videopuhelua|video call|A2|Soitan vaimolle videopuhelun joka ilta.|I video-call my wife every evening.
+vastaaja|n|vastaajan, vastaajaa|voicemail; respondent|B1|Jätä viesti vastaajaan.|Leave a message on the voicemail.
+viesti|n|viestin, viestiä|message|A1|Lähetin sinulle viestin.|I sent you a message.
+tekstiviesti|n|tekstiviestin, tekstiviestiä|text message|A2|Sain tekstiviestin lääkäriltä.|I got a text message from the doctor.
+lähettää|v|1: lähetän|send|A1|Lähetä minulle kuva.|Send me a picture.
+saada|v|2: saan|get, receive; be allowed|A1|Sain kirjeen.|I received a letter.
+sähköposti|n|sähköpostin, sähköpostia|email|A1|Tarkistan sähköpostin aamulla.|I check my email in the morning.
+kirje|n|kirjeen, kirjettä|letter|A1|Kirjoitin kirjeen isoäidille.|I wrote a letter to my grandmother.
+kortti|n|kortin, korttia|card; postcard|A1|Lähetin joulukortin.|I sent a Christmas card.
+postimerkki|n|postimerkin, postimerkkiä|stamp|A2|Tarvitsen postimerkin.|I need a stamp.
+internet|n|internetin, internetiä|internet|A1|Etsin tietoa internetistä.|I look for information on the internet.
+netti|n|netin, nettiä|internet (casual)|A1|Netti ei toimi.|The internet isn't working.
+nettisivu|n|nettisivun, nettisivua|web page|A2|Katso tiedot nettisivulta.|See the details on the web page.
+verkkosivusto|n|verkkosivuston, verkkosivustoa|website|B1|Yrityksen verkkosivusto on uusi.|The company's website is new.
+tietokone|n|tietokoneen, tietokonetta|computer|A1|Teen töitä tietokoneella.|I work on a computer.
+läppäri|n|läppärin, läppäriä|laptop|A2|Läppärin akku on loppu.|The laptop battery is dead.
+tabletti|n|tabletin, tablettia|tablet (device)|A2|Lapsi katsoo piirrettyjä tabletilla.|The child watches cartoons on a tablet.
+näyttö|n|näytön, näyttöä|screen, display|A2|Puhelimen näyttö on rikki.|The phone's screen is broken.
+näppäimistö|n|näppäimistön, näppäimistöä|keyboard|B1|Näppäimistössä on ä ja ö.|The keyboard has ä and ö.
+hiiri|n|hiiren, hiirtä|mouse (computer)|A2|Klikkaa hiirellä.|Click with the mouse.
+tulostin|n|tulostimen, tulostinta|printer|A2|Tulostin ei toimi.|The printer doesn't work.
+tulostaa|v|1: tulostan|print|A2|Tulostin lomakkeen.|I printed the form.
+akku|n|akun, akkua|battery|A2|Puhelimen akku loppuu.|The phone battery is running out.
+laturi|n|laturin, laturia|charger|A2|Onko sinulla laturia?|Do you have a charger?
+ladata|v|4: lataan|charge; download|A2|Lataan puhelimen yöllä.|I charge my phone at night.
+salasana|n|salasanan, salasanaa|password|A2|Unohdin salasanani.|I forgot my password.
+käyttäjätunnus|n|käyttäjätunnuksen, käyttäjätunnusta|username|B1|Kirjoita käyttäjätunnus ja salasana.|Enter your username and password.
+kirjautua|v|1: kirjaudun|log in|B1|Kirjaudu sisään pankkitunnuksilla.|Log in with your bank credentials.
+tili|n|tilin, tiliä|account|A2|Tein uuden tilin.|I made a new account.
+sovellus|n|sovelluksen, sovellusta|app|A2|Lataa sovellus puhelimeen.|Download the app to your phone.
+päivittää|v|1: päivitän|update|B1|Päivitä sovellus uusimpaan versioon.|Update the app to the latest version.
+asentaa|v|1: asennan|install|B1|Asensin uuden ohjelman.|I installed a new program.
+ohjelma|n|ohjelman, ohjelmaa|programme; program|A2|Mikä ohjelma televisiossa on?|What programme is on TV?
+tiedosto|n|tiedoston, tiedostoa|file|B1|Liitä tiedosto sähköpostiin.|Attach the file to the email.
+tallentaa|v|1: tallennan|save, record|B1|Muista tallentaa tiedosto.|Remember to save the file.
+poistaa|v|1: poistan|delete, remove|B1|Poistin vanhat kuvat.|I deleted the old photos.
+painaa|v|1: painan|press; weigh|A2|Paina tätä nappia.|Press this button.
+nappi|n|napin, nappia|button|A2|Paina vihreää nappia.|Press the green button.
+klikata|v|4: klikkaan|click|A2|Klikkaa linkkiä.|Click the link.
+linkki|n|linkin, linkkiä|link|A2|Lähetän sinulle linkin.|I'll send you a link.
+hakukone|n|hakukoneen, hakukonetta|search engine|B1|Etsin sanan hakukoneella.|I searched for the word with a search engine.
+googlata|v|4: googlaan|google|A2|Googlaa osoite.|Google the address.
+some|n|somen, somea|social media (casual)|B1|Nuoret viettävät paljon aikaa somessa.|Young people spend a lot of time on social media.
+sosiaalinen media|phr||social media|B1|Yritys mainostaa sosiaalisessa mediassa.|The company advertises on social media.
+tekoäly|n|tekoälyn, tekoälyä|artificial intelligence|B1|Käytän tekoälyä suomen opiskeluun.|I use AI to study Finnish.
+tekniikka|n|tekniikan, tekniikkaa|technology; technique|B1|Tekniikka kehittyy nopeasti.|Technology develops quickly.
+laite|n|laitteen, laitetta|device|B1|Laite pitää ladata ennen käyttöä.|The device must be charged before use.
+kone|n|koneen, konetta|machine|A2|Kone on rikki.|The machine is broken.
+toimia|v|1: toimin|work, function; act|A2|Hissi ei toimi.|The lift isn't working.
+käyttää|v|1: käytän|use; wear|A1|Käytän puhelinta navigointiin.|I use my phone for navigation.
+kamera|n|kameran, kameraa|camera|A2|Autossa on kamera.|There's a camera in the car.
+kuulokkeet|n|kuulokkeiden, kuulokkeita|headphones|A2|Kuuntelen podcastia kuulokkeilla.|I listen to the podcast with headphones.
+keskustella|v|3: keskustelen|discuss, have a conversation|A2|Keskustelimme pitkään.|We talked for a long time.
+keskustelu|n|keskustelun, keskustelua|conversation, discussion|A2|Keskustelu oli mukava.|The conversation was nice.
+jutella|v|3: juttelen|chat|A2|Juttelen asiakkaiden kanssa.|I chat with customers.
+juttu|n|jutun, juttua|thing; story|A2|Kerro hauska juttu!|Tell a funny story!
+kertoa|v|1: kerron|tell|A1|Kerro itsestäsi.|Tell me about yourself.
+sanoa|v|1: sanon|say|A1|Mitä sanoit?|What did you say?
+kuulla|v|3: kuulen|hear|A1|En kuule sinua hyvin.|I can't hear you well.
+nähdä|v|2: näen|see|A1|Näen sinut huomenna.|I'll see you tomorrow.
+ääni|n|äänen, ääntä|voice; sound; vote|A2|Hänellä on kaunis ääni.|She has a beautiful voice.
+äänekäs|adj|äänekkään, äänekästä|loud|B1|Musiikki on liian äänekäs.|The music is too loud.
+kovaa|adv||loudly; hard|A2|Puhu vähän kovempaa.|Speak a bit louder.
+hiljaa|adv||quietly, silently|A1|Ole hiljaa!|Be quiet!
+huutaa|v|1: huudan|shout|A2|Älä huuda.|Don't shout.
+kuiskata|v|4: kuiskaan|whisper|B1|Hän kuiskasi jotain korvaani.|She whispered something in my ear.
+tervehtiä|v|1: tervehdin|greet|B1|Tervehdin naapuria.|I greet the neighbour.
+kiittää|v|1: kiitän|thank|A2|Kiitän sinua avusta.|I thank you for the help.
+pyytää|v|1: pyydän|ask for, request|A2|Pyysin apua.|I asked for help.
+ehdottaa|v|1: ehdotan|suggest|B1|Ehdotan, että lähdemme aikaisin.|I suggest we leave early.
+ehdotus|n|ehdotuksen, ehdotusta|suggestion|B1|Se on hyvä ehdotus.|That's a good suggestion.
+sopia|v|1: sovin|agree, arrange|A2|Sovitaan tapaaminen ensi viikolle.|Let's arrange a meeting for next week.
+lupata|v|4: lupaan|promise|B1|Lupaan tulla ajoissa.|I promise to come on time.
+lupaus|n|lupauksen, lupausta|promise|B1|Pidän lupaukseni.|I keep my promise.
+väittää|v|1: väitän|claim|B1|Hän väittää, että se on totta.|He claims that it's true.
+mainita|v|5: mainitsen|mention|B1|Hän mainitsi sinut.|He mentioned you.
+ilmaista|v|3: ilmaisen|express|B1|On vaikea ilmaista itseään vieraalla kielellä.|It's hard to express yourself in a foreign language.
+kuvailla|v|3: kuvailen|describe|B1|Kuvaile kotiasi.|Describe your home.
+perustella|v|3: perustelen|justify, give reasons|B1|Perustele mielipiteesi.|Give reasons for your opinion.
+väitellä|v|3: väittelen|argue, debate|B1|He väittelivät politiikasta.|They argued about politics.
+riidellä|v|3: riitelen|quarrel|B1|Lapset riitelevät usein.|The children often quarrel.
+riita|n|riidan, riitaa|quarrel, dispute|B1|Naapurien välillä oli riita.|There was a dispute between the neighbours.
+uutinen|n|uutisen, uutista|piece of news; uutiset = the news|A2|Katson uutiset illalla.|I watch the news in the evening.
+selkouutiset|n|selkouutisten, selkouutisia|news in plain Finnish|A2|Selkouutiset on helppo ymmärtää.|News in plain Finnish is easy to understand.
+mainos|n|mainoksen, mainosta|advertisement|A2|Televisiossa on paljon mainoksia.|There are a lot of ads on TV.
+tiedote|n|tiedotteen, tiedotetta|bulletin, press release|B1|Kunta julkaisi tiedotteen.|The municipality published a bulletin.
+media|n|median, mediaa|media|B1|Media kertoi onnettomuudesta.|The media reported the accident.
+toimittaja|n|toimittajan, toimittajaa|journalist; supplier|B1|Toimittaja haastatteli ministeriä.|The journalist interviewed the minister.

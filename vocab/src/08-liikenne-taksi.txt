@@ -1,0 +1,138 @@
+liikenne|n|liikenteen, liikennettä|traffic|A2|Aamulla on paljon liikennettä.|There is a lot of traffic in the morning.
+auto|n|auton, autoa|car|A1|Ajan autoa töihin.|I drive to work.
+taksi|n|taksin, taksia|taxi|A1|Tilaan taksin lentokentälle.|I'll order a taxi to the airport.
+taksikuski|n|taksikuskin, taksikuskia|taxi driver (casual)|A2|Olen taksikuski.|I'm a taxi driver.
+taksinkuljettaja|n|taksinkuljettajan, taksinkuljettajaa|taxi driver|A2|Taksinkuljettaja auttoi laukkujen kanssa.|The taxi driver helped with the bags.
+kuljettaja|n|kuljettajan, kuljettajaa|driver|A2|Bussinkuljettaja tarkisti lipun.|The bus driver checked the ticket.
+kuski|n|kuskin, kuskia|driver (casual)|A2|Kuski ajoi liian lujaa.|The driver drove too fast.
+matkustaja|n|matkustajan, matkustajaa|passenger, traveller|A2|Taksissa oli kolme matkustajaa.|There were three passengers in the taxi.
+kyyti|n|kyydin, kyytiä|ride, lift|A2|Annoin naapurille kyydin.|I gave the neighbour a lift.
+kyydittää|v|1: kyyditän|drive someone, give a ride|B1|Kyyditin asiakkaan sairaalaan.|I drove the customer to the hospital.
+ajaa|v|1: ajan|drive; ride|A1|Ajan taksia Vantaalla.|I drive a taxi in Vantaa.
+ajokortti|n|ajokortin, ajokorttia|driving licence|A2|Sain suomalaisen ajokortin.|I got a Finnish driving licence.
+taksilupa|n|taksiluvan, taksilupaa|taxi licence|B1|Taksilupaa haetaan Traficomilta.|A taxi licence is applied for from Traficom.
+ajolupa|n|ajoluvan, ajolupaa|driver's permit (taxi)|B1|Taksinkuljettajalla pitää olla ajolupa.|A taxi driver must have a driver's permit.
+taksamittari|n|taksamittarin, taksamittaria|taximeter|B1|Taksamittari käynnistyy, kun matka alkaa.|The meter starts when the trip begins.
+taksa|n|taksan, taksaa|fare, rate|B1|Yötaksa on kalliimpi.|The night fare is more expensive.
+kiinteä hinta|phr||fixed price|B1|Lentokentälle on kiinteä hinta.|There's a fixed price to the airport.
+matka|n|matkan, matkaa|trip, journey; distance|A1|Matka kesti puoli tuntia.|The trip took half an hour.
+kohde|n|kohteen, kohdetta|destination; target|B1|Mikä on matkan kohde?|What is the destination of the trip?
+osoite|n|osoitteen, osoitetta|address|A1|Mihin osoitteeseen mennään?|Which address are we going to?
+navigaattori|n|navigaattorin, navigaattoria|satnav, GPS|B1|Navigaattori näyttää lyhimmän reitin.|The satnav shows the shortest route.
+reitti|n|reitin, reittiä|route|A2|Valitsen nopeimman reitin.|I choose the fastest route.
+tie|n|tien, tietä|road, way|A1|Tie on liukas.|The road is slippery.
+katu|n|kadun, katua|street|A1|Asun Kauppakadulla.|I live on Kauppakatu.
+moottoritie|n|moottoritien, moottoritietä|motorway|A2|Moottoritiellä nopeusrajoitus on 120.|The speed limit on the motorway is 120.
+kehätie|n|kehätien, kehätietä|ring road|B1|Kehä III:lla on ruuhkaa.|There's a jam on Ring Road III.
+risteys|n|risteyksen, risteystä|intersection, junction|A2|Käänny seuraavassa risteyksessä vasemmalle.|Turn left at the next junction.
+liikenneympyrä|n|liikenneympyrän, liikenneympyrää|roundabout|B1|Aja liikenneympyrästä toinen ulosmeno.|Take the second exit from the roundabout.
+liikennevalot|n|liikennevalojen, liikennevaloja|traffic lights|A2|Pysähdy liikennevaloissa.|Stop at the traffic lights.
+suojatie|n|suojatien, suojatietä|pedestrian crossing|A2|Jalankulkija ylittää suojatien.|A pedestrian is crossing at the crosswalk.
+kaista|n|kaistan, kaistaa|lane|B1|Vaihda vasemmalle kaistalle.|Change to the left lane.
+bussikaista|n|bussikaistan, bussikaistaa|bus lane|B1|Taksi saa ajaa bussikaistalla.|A taxi is allowed to drive in the bus lane.
+ruuhka|n|ruuhkan, ruuhkaa|traffic jam; rush|A2|Jäin ruuhkaan.|I got stuck in a traffic jam.
+ruuhka-aika|n|ruuhka-ajan, ruuhka-aikaa|rush hour|B1|Ruuhka-aikana matka kestää kauemmin.|At rush hour the trip takes longer.
+nopeusrajoitus|n|nopeusrajoituksen, nopeusrajoitusta|speed limit|B1|Nopeusrajoitus on täällä 40.|The speed limit here is 40.
+ylinopeus|n|ylinopeuden, ylinopeutta|speeding|B1|Sain sakot ylinopeudesta.|I got a fine for speeding.
+sakko|n|sakon, sakkoa|fine|A2|Pysäköintisakko on 80 euroa.|The parking fine is 80 euros.
+pysäköidä|v|2: pysäköin|park|A2|Saako tähän pysäköidä?|Can I park here?
+parkkipaikka|n|parkkipaikan, parkkipaikkaa|parking space, car park|A2|En löydä parkkipaikkaa.|I can't find a parking space.
+taksitolppa|n|taksitolpan, taksitolppaa|taxi rank|B1|Odotan asiakasta taksitolpalla.|I wait for a customer at the taxi rank.
+pysähtyä|v|1: pysähdyn|stop (oneself)|A2|Pysähdy tähän, kiitos.|Stop here, please.
+pysäyttää|v|1: pysäytän|stop (something)|B1|Poliisi pysäytti auton.|The police stopped the car.
+kääntyä|v|1: käännyn|turn|A2|Käänny oikealle.|Turn right.
+oikea|adj|oikean, oikeaa|right; correct|A1|Käänny oikealle.|Turn right.
+vasen|adj|vasemman, vasenta|left|A1|Pankki on vasemmalla.|The bank is on the left.
+suoraan|adv||straight (ahead)|A1|Aja suoraan eteenpäin.|Drive straight ahead.
+eteenpäin|adv||forward|A2|Jatka eteenpäin kaksisataa metriä.|Continue forward two hundred metres.
+takaisin|adv||back|A2|Tulen takaisin tunnin päästä.|I'll be back in an hour.
+ohittaa|v|1: ohitan|overtake, pass|B1|Älä ohita mäessä.|Don't overtake on a hill.
+peruuttaa|v|1: peruutan|reverse; cancel|B1|Peruutin auton parkkiin.|I reversed the car into the parking space.
+jarruttaa|v|1: jarrutan|brake|B1|Jarrutin äkkiä.|I braked suddenly.
+jarru|n|jarrun, jarrua|brake|B1|Jarrut pitää tarkistaa.|The brakes need checking.
+ratti|n|ratin, rattia|steering wheel|B1|Pidä molemmat kädet ratissa.|Keep both hands on the wheel.
+moottori|n|moottorin, moottoria|engine|A2|Moottori ei käynnisty.|The engine won't start.
+rengas|n|renkaan, rengasta|tyre; ring|A2|Autossa on puhjennut rengas.|The car has a flat tyre.
+talvirenkaat|n|talvirenkaiden, talvirenkaita|winter tyres|B1|Vaihdan talvirenkaat autoon lokakuussa.|I put the winter tyres on the car in October.
+nastarenkaat|n|nastarenkaiden, nastarenkaita|studded tyres|B1|Nastarenkailla on turvallista ajaa jäällä.|It's safe to drive on ice with studded tyres.
+bensiini|n|bensiinin, bensiiniä|petrol|A2|Bensiini on taas kallistunut.|Petrol has gone up again.
+diesel|n|dieselin, dieseliä|diesel|B1|Taksini kulkee dieselillä.|My taxi runs on diesel.
+sähköauto|n|sähköauton, sähköautoa|electric car|A2|Ajan sähköautoa.|I drive an electric car.
+ladata|v|4: lataan|charge; load; download|A2|Lataan auton yöllä.|I charge the car at night.
+huoltoasema|n|huoltoaseman, huoltoasemaa|petrol station|A2|Pysähdyn huoltoasemalla tankkaamaan.|I'll stop at a petrol station to fill up.
+tankata|v|4: tankkaan|fill up (fuel)|A2|Tankkaan auton aamulla.|I fill up the car in the morning.
+katsastus|n|katsastuksen, katsastusta|vehicle inspection (MOT)|B1|Auto meni katsastuksesta läpi.|The car passed the inspection.
+huolto|n|huollon, huoltoa|service, maintenance|B1|Vien auton huoltoon.|I'm taking the car in for a service.
+korjaamo|n|korjaamon, korjaamoa|garage (repair shop)|B1|Auto on korjaamolla.|The car is at the garage.
+vakuutus|n|vakuutuksen, vakuutusta|insurance|B1|Liikennevakuutus on pakollinen.|Motor insurance is compulsory.
+onnettomuus|n|onnettomuuden, onnettomuutta|accident|A2|Kehällä tapahtui onnettomuus.|There was an accident on the ring road.
+kolari|n|kolarin, kolaria|car crash|B1|Kolarissa ei loukkaantunut ketään.|No one was injured in the crash.
+törmätä|v|4: törmään|crash, collide; bump into|B1|Auto törmäsi peuraan.|The car hit a deer.
+liukas|adj|liukkaan, liukasta|slippery|A2|Tie on tänään tosi liukas.|The road is really slippery today.
+kelirikko|n|kelirikon, kelirikkoa|spring thaw (bad roads)|B1|Keväällä on kelirikko.|In spring the roads are bad from the thaw.
+jalankulkija|n|jalankulkijan, jalankulkijaa|pedestrian|B1|Väistä jalankulkijaa.|Give way to the pedestrian.
+pyöräilijä|n|pyöräilijän, pyöräilijää|cyclist|B1|Pyöräilijällä pitää olla valot.|A cyclist must have lights.
+väistää|v|1: väistän|give way, dodge|B1|Väistä oikealta tulevia.|Give way to traffic from the right.
+bussi|n|bussin, bussia|bus|A1|Menen töihin bussilla.|I go to work by bus.
+linja-auto|n|linja-auton, linja-autoa|coach, bus|A2|Linja-auto lähtee Kamppista.|The coach leaves from Kamppi.
+juna|n|junan, junaa|train|A1|Juna lähtee raiteelta kolme.|The train leaves from track three.
+lähijuna|n|lähijunan, lähijunaa|commuter train|A2|Otan lähijunan Tikkurilasta.|I take the commuter train from Tikkurila.
+metro|n|metron, metroa|metro, underground|A1|Metro kulkee Itä-Helsinkiin.|The metro runs to East Helsinki.
+raitiovaunu|n|raitiovaunun, raitiovaunua|tram|A2|Raitiovaunu numero 9 menee Pasilaan.|Tram number 9 goes to Pasila.
+ratikka|n|ratikan, ratikkaa|tram (casual)|A2|Hyppää ratikkaan.|Jump on the tram.
+lentokone|n|lentokoneen, lentokonetta|aeroplane|A1|Lentokone laskeutuu kohta.|The plane is landing soon.
+lentokenttä|n|lentokentän, lentokenttää|airport|A1|Vien sinut lentokentälle.|I'll take you to the airport.
+lento|n|lennon, lentoa|flight|A2|Lento on myöhässä.|The flight is delayed.
+laiva|n|laivan, laivaa|ship, ferry|A1|Menemme laivalla Tallinnaan.|We're going to Tallinn by ship.
+polkupyörä|n|polkupyörän, polkupyörää|bicycle|A1|Ostin käytetyn polkupyörän.|I bought a used bicycle.
+pyörä|n|pyörän, pyörää|bike; wheel|A1|Menen kouluun pyörällä.|I go to school by bike.
+kaupunkipyörä|n|kaupunkipyörän, kaupunkipyörää|city bike|B1|Kaupunkipyörät ovat käytössä huhtikuusta lokakuuhun.|City bikes are in use from April to October.
+sähköpotkulauta|n|sähköpotkulaudan, sähköpotkulautaa|e-scooter|B1|Sähköpotkulaudat ovat suosittuja kesällä.|E-scooters are popular in summer.
+kävellä|v|3: kävelen|walk|A1|Kävelen kotiin.|I walk home.
+jalan|adv||on foot|A1|Asema on lähellä, menen jalan.|The station is close, I'll go on foot.
+pysäkki|n|pysäkin, pysäkkiä|stop (bus, tram)|A1|Odotan pysäkillä.|I'm waiting at the stop.
+asema|n|aseman, asemaa|station|A1|Tavataan asemalla.|Let's meet at the station.
+rautatieasema|n|rautatieaseman, rautatieasemaa|railway station|A1|Helsingin rautatieasema on keskustassa.|Helsinki railway station is in the centre.
+laituri|n|laiturin, laituria|platform; pier|A2|Juna saapuu laiturille neljä.|The train arrives at platform four.
+raide|n|raiteen, raidetta|track|B1|Juna lähtee raiteelta 7.|The train leaves from track 7.
+lippu|n|lipun, lippua|ticket; flag|A1|Ostan lipun sovelluksella.|I buy a ticket with the app.
+matkakortti|n|matkakortin, matkakorttia|travel card|A2|Lataa matkakorttiin arvoa.|Top up your travel card.
+kausilippu|n|kausilipun, kausilippua|season ticket|B1|Ostin kuukauden kausilipun.|I bought a one-month season ticket.
+vyöhyke|n|vyöhykkeen, vyöhykettä|zone|B1|Lentokenttä on vyöhykkeellä C.|The airport is in zone C.
+lipuntarkastaja|n|lipuntarkastajan, lipuntarkastajaa|ticket inspector|B1|Lipuntarkastaja pyysi näyttämään lipun.|The ticket inspector asked to see the ticket.
+aikataulu|n|aikataulun, aikataulua|timetable, schedule|A2|Katso aikataulu netistä.|Check the timetable online.
+lähteä|v|1: lähden|leave, depart|A1|Bussi lähtee viiden minuutin päästä.|The bus leaves in five minutes.
+lähtö|n|lähdön, lähtöä|departure|A2|Lähtö on kello kuusi.|Departure is at six o'clock.
+saapua|v|1: saavun|arrive|A2|Juna saapuu Tampereelle kello kymmenen.|The train arrives in Tampere at ten.
+saapuminen|n|saapumisen, saapumista|arrival|B1|Saapumisaula on alakerrassa.|The arrivals hall is downstairs.
+tulla|v|3: tulen|come|A1|Tule tänne!|Come here!
+mennä|v|3: menen|go|A1|Menen töihin.|I'm going to work.
+nousta kyytiin|phr|3: nousen|get on (vehicle)|A2|Nousin bussiin Tikkurilassa.|I got on the bus in Tikkurila.
+jäädä pois|phr|2: jään|get off (vehicle)|A2|Jään pois seuraavalla pysäkillä.|I'm getting off at the next stop.
+vaihtaa|v|1: vaihdan|change (trains, buses)|A2|Vaihdan junaa Pasilassa.|I change trains in Pasila.
+ehtiä|v|1: ehdin|make it in time, have time|A2|Ehdinkö vielä junaan?|Can I still make the train?
+myöhästyä|v|1: myöhästyn|be late; miss (transport)|A2|Myöhästyin bussista.|I missed the bus.
+odottaa|v|1: odotan|wait|A1|Odotan sinua autossa.|I'll wait for you in the car.
+hakea|v|1: haen|fetch, pick up; apply|A1|Haen sinut asemalta.|I'll pick you up from the station.
+viedä|v|2: vien|take (somewhere)|A1|Vien lapset kouluun.|I take the children to school.
+tuoda|v|2: tuon|bring|A1|Tuon sinulle kahvia.|I'll bring you coffee.
+kuljettaa|v|1: kuljetan|transport, carry|B1|Kuljetan päivittäin kymmeniä asiakkaita.|I transport dozens of customers every day.
+matkalaukku|n|matkalaukun, matkalaukkua|suitcase|A2|Laitan matkalaukun takakonttiin.|I'll put the suitcase in the boot.
+tavaratila|n|tavaratilan, tavaratilaa|boot, trunk|B1|Tavaratila on täynnä.|The boot is full.
+turvavyö|n|turvavyön, turvavyötä|seat belt|A2|Laita turvavyö kiinni.|Fasten your seat belt.
+lastenistuin|n|lastenistuimen, lastenistuinta|child car seat|B1|Lapselle tarvitaan lastenistuin.|A child seat is needed for the child.
+takapenkki|n|takapenkin, takapenkkiä|back seat|A2|Istu takapenkille.|Sit in the back seat.
+etupenkki|n|etupenkin, etupenkkiä|front seat|B1|Saanko istua etupenkillä?|May I sit in the front seat?
+tilata taksi|phr|4: tilaan|order a taxi|A2|Tilasin taksin sovelluksella.|I ordered a taxi with the app.
+ennakkotilaus|n|ennakkotilauksen, ennakkotilausta|advance booking|B1|Minulla on ennakkotilaus aamuksi kello viideksi.|I have an advance booking for five in the morning.
+sovellus|n|sovelluksen, sovellusta|app, application|A2|Käytän taksisovellusta joka päivä.|I use the taxi app every day.
+ajovuoro|n|ajovuoron, ajovuoroa|driving shift|B1|Ajovuoroni alkaa iltakuudelta.|My driving shift starts at six in the evening.
+yrittäjä|n|yrittäjän, yrittäjää|entrepreneur, self-employed person|B1|Monet taksikuskit ovat yrittäjiä.|Many taxi drivers are self-employed.
+kilometri|n|kilometrin, kilometriä|kilometre|A1|Matka on kymmenen kilometriä.|The trip is ten kilometres.
+metri|n|metrin, metriä|metre|A1|Pysäkki on sadan metrin päässä.|The stop is a hundred metres away.
+nopeus|n|nopeuden, nopeutta|speed|B1|Hidasta nopeutta koulun kohdalla.|Reduce speed near the school.
+hidas|adj|hitaan, hidasta|slow|A1|Bussi on hidas.|The bus is slow.
+nopea|adj|nopean, nopeaa|fast|A1|Juna on nopea.|The train is fast.
+lujaa|adv||fast (casual)|B1|Älä aja niin lujaa!|Don't drive so fast!
+hitaasti|adv||slowly|A1|Puhu hitaasti, kiitos.|Speak slowly, please.
+nopeasti|adv||quickly|A1|Tule nopeasti!|Come quickly!
