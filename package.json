@@ -1,0 +1,12 @@
+{
+  "name": "puhutansin",
+  "private": true,
+  "description": "AI Finnish teacher web app. The site itself needs no build step; this file is only for the tests.",
+  "scripts": {
+    "test": "playwright test",
+    "serve": "python3 -m http.server 4173"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  }
+}
