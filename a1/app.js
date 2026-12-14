@@ -4,6 +4,7 @@
  *   speech through the browser's SpeechSynthesis.
  * - Inside a Claude artifact it also uses: db (progress synced to the viewer's
  *   account), tts (Claude voice), sample (AI tutor and extra exercises).
+ * - The tutor is an agent with tools (a1/tutor.js on top of agent/harness.js).
  */
 (() => {
   'use strict';
@@ -252,7 +253,7 @@
 
   /* ---------- AI tutor (optional) ---------- */
   const aiP = use('sample');
-  aiP.then(ai => { if (!ai) { $('#more').hidden = true; $('#send').disabled = true; $('#chatSt').textContent = 'The AI tutor is available when this page is opened on claude.ai.'; } });
+  aiP.then(ai => { if (!ai) $('#more').hidden = true; });
   const errText = e => e && e.code === 'rate_limited' ? 'The tutor is busy. Try again in a minute.' : (e && e.message) || 'Something went wrong. Try again.';
   async function ask(prompt, json) {
     const ai = await aiP;
@@ -504,41 +505,20 @@ Return ONLY JSON: {"exercises":[{"q":"...","answer":"the gap word","why":"very s
   $('#deck').onchange = renderDeck;
   $('#rev').onchange = drawCard;
 
-  /* ---------- tutor chat ---------- */
-  const GREETING = { r: 't', text: 'Hei! I am your Finnish tutor. Ask me anything about Finnish in English, or write "harjoitellaan" (let\'s practise) and we will have a very simple chat in Finnish.' };
-  function renderChat() {
-    const msgs = [GREETING].concat(S.chat);
-    $('#log').innerHTML = msgs.map(m => `<div class="msg ${m.r === 'm' ? 'me' : ''}"><div class="bub">${esc(m.text)}</div></div>`).join('');
-  }
-  let busy = false;
-  async function send() {
-    const text = $('#msg').value.trim(); if (!text || busy) return;
-    busy = true; $('#send').disabled = true; $('#msg').value = '';
-    S.chat.push({ r: 'm', text }); renderChat();
-    $('#chatSt').className = 'st'; $('#chatSt').textContent = 'Opettaja kirjoittaa…';
-    const done = C.filter(c => pct(c.id) > 0).map(c => c.id);
-    const reach = done.length ? Math.max(...done) : 1;
-    const history = S.chat.slice(-12).map(m => (m.r === 'm' ? 'Learner: ' : 'Tutor: ') + m.text).join('\n');
-    try {
-      const reply = await ask(`You are a patient, warm Finnish tutor for a complete beginner (CEFR A1). Her first language is Bengali and she reads English well.
-She is working through a 9-chapter course and has reached chapter ${reach}: ${C[reach - 1].title} (${C[reach - 1].topics}).
-Answer in simple English, short (under 120 words), with Finnish examples and their English meaning. If she wants to practise, write very short, simple Finnish sentences using only grammar from chapters 1 to ${reach}, add the English in brackets, and gently correct her mistakes.
-Plain text only, no markdown symbols.
-Conversation:
-${history}
-Tutor:`, false);
-      S.chat.push({ r: 't', text: reply.replace(/^Tutor:\s*/i, '') });
-      if (S.chat.length > 40) S.chat = S.chat.slice(-40);
-      $('#chatSt').textContent = ''; markDay(); save();
-    } catch (e) {
-      S.chat.pop(); $('#msg').value = text;
-      $('#chatSt').className = 'st err'; $('#chatSt').textContent = errText(e);
-    }
-    renderChat(); busy = false; $('#send').disabled = false;
-  }
-  $('#send').onclick = send;
-  $('#msg').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); } };
-  $('#clear').onclick = () => { S.chat = []; save(); renderChat(); };
+  /* ---------- tutor agent (a1/tutor.js, built on agent/harness.js) ---------- */
+  const tutor = window.PT_TUTOR.mount({
+    getState: () => S, save, markDay, addXP, esc, use, today,
+    course: C, pct, isDone, streak, wordsKnown,
+    levelInfo: () => { const lv = levelOf(S.xp); return { level: lv, name: LEVELS[Math.min(lv, LEVELS.length) - 1][0] }; },
+    review: (fi, result) => {
+      const v = S.vocab[fi] || { box: 0 };
+      v.box = result === 'again' ? 0 : Math.min(6, v.box + (result === 'easy' ? 2 : 1));
+      v.due = addDays(today(), INTERVAL[v.box]); S.vocab[fi] = v;
+      return { box: v.box, due: v.due };
+    },
+    play: (kind, chapterId) => play(kind, chapterId ? C.find(c => c.id === chapterId) : null),
+  });
+  const renderChat = () => tutor.render();
 
   /* ---------- routing ---------- */
   function route() {

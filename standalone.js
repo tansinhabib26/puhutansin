@@ -6,7 +6,8 @@
  * parts it can when the page runs anywhere else (GitHub Pages, a local server):
  *
  *   sample     -> Claude Messages API, called from the browser with the
- *                 visitor's own Anthropic API key (kept in localStorage only)
+ *                 visitor's own Anthropic API key (kept in localStorage only).
+ *                 With `tools` it runs the agent loop (see agent/harness.js).
  *   dictation  -> the browser's Web Speech API (Chrome, Edge, Safari)
  *   tts        -> not provided: the app falls back to speechSynthesis itself
  *   db, user   -> not provided: the app falls back to localStorage itself
@@ -25,26 +26,79 @@
   const client = () => clientP ??= import('https://esm.sh/@anthropic-ai/sdk')
     .then(({ default: Anthropic }) => new Anthropic({ apiKey: getKey(), dangerouslyAllowBrowser: true }));
 
-  async function sample(prompt, opts = {}) {
+  const toError = e => {
+    if (e && e.status === 429) return { code: 'rate_limited', message: 'Rate limited' };
+    if (e && e.status === 401) return { message: 'The API key was not accepted. Use the key button to change it.' };
+    if (e && e.name === 'AbortError') return { code: 'aborted', message: 'Stopped.' };
+    return { message: (e && e.message) || 'Could not reach Claude.' };
+  };
+
+  // Same shape as the claude.ai `sample` capability:
+  //   sample(input, { tools, onText, signal, modelTier })  ->  { text, truncated }
+  // `input` is a prompt string or [{ role, content }] ending on the user.
+  // With `tools` ([{ name, description, inputSchema, execute }]) this runs the
+  // agent loop: Claude asks for a tool, the page runs it, the result goes back,
+  // until Claude answers in text.
+  const MAX_STEPS = 16;
+  async function sample(input, opts = {}) {
     const c = await client();
-    let r;
-    try {
-      r = await c.beta.messages.create({
-        model: MODEL,
-        max_tokens: 16000,
-        output_config: { effort: opts.modelTier === 'fast' ? 'low' : 'medium' },
-        betas: ['server-side-fallback-2026-07-01'],
-        fallbacks: 'default',
-        messages: [{ role: 'user', content: String(prompt) }],
-      });
-    } catch (e) {
-      if (e && e.status === 429) throw { code: 'rate_limited', message: 'Rate limited' };
-      if (e && e.status === 401) throw { message: 'The API key was not accepted. Use the key button to change it.' };
-      throw { message: (e && e.message) || 'Could not reach Claude.' };
+    const tools = opts.tools || [];
+    const messages = typeof input === 'string' ? [{ role: 'user', content: input }] : input.map(m => ({ role: m.role, content: m.content }));
+    const params = {
+      model: MODEL,
+      max_tokens: 64000,
+      output_config: { effort: opts.modelTier === 'fast' || opts.modelTier === 'quick' ? 'low' : 'medium' },
+      betas: ['server-side-fallback-2026-07-01'],
+      fallbacks: 'default',
+      cache_control: { type: 'ephemeral' },
+    };
+    if (tools.length) {
+      params.tools = tools.map(t => ({
+        name: t.name,
+        description: t.description,
+        input_schema: t.inputSchema || { type: 'object', properties: {} },
+        eager_input_streaming: true,
+      }));
     }
-    if (r.stop_reason === 'refusal') throw { message: 'The teacher could not answer that one. Try again.' };
-    const text = r.content.filter(b => b.type === 'text').map(b => b.text).join('');
-    return { text };
+    let text = '', retries = 0;
+    for (let step = 0; step < MAX_STEPS; step++) {
+      let msg, turnText = '';
+      try {
+        const stream = c.beta.messages.stream({ ...params, messages }, { signal: opts.signal });
+        stream.on('text', delta => {
+          turnText += delta;
+          if (opts.onText) opts.onText({ text: text + turnText, delta });
+        });
+        msg = await stream.finalMessage();
+        retries = 0;
+      } catch (e) {
+        // A tool input that could not be parsed, or a dropped connection, is
+        // retried; errors from the API itself are not.
+        if ((e && e.status) || (e && e.name === 'AbortError') || retries++ >= 2) throw toError(e);
+        continue;
+      }
+      if (msg.stop_reason === 'refusal') throw { message: 'The teacher could not answer that one. Try again.', text };
+      text += msg.content.filter(b => b.type === 'text').map(b => b.text).join('');
+      const uses = msg.content.filter(b => b.type === 'tool_use');
+      if (msg.stop_reason === 'pause_turn') { messages.push({ role: 'assistant', content: msg.content }); continue; }
+      if (!uses.length) return { text, truncated: msg.stop_reason === 'max_tokens' };
+      if (msg.stop_reason === 'max_tokens') throw { message: 'The answer was too long. Try again.', text };
+      messages.push({ role: 'assistant', content: msg.content });
+      const results = [];
+      for (const u of uses) {
+        const tool = tools.find(t => t.name === u.name);
+        try {
+          if (!tool) throw new Error(`Unknown tool ${u.name}`);
+          const out = await tool.execute(u.input);
+          results.push({ type: 'tool_result', tool_use_id: u.id, content: typeof out === 'string' ? out : JSON.stringify(out) });
+        } catch (e) {
+          results.push({ type: 'tool_result', tool_use_id: u.id, content: String((e && e.message) || e), is_error: true });
+        }
+      }
+      messages.push({ role: 'user', content: results });
+      if (text && !/\s$/.test(text)) text += '\n\n';
+    }
+    throw { message: 'The teacher took too many steps. Try a simpler question.', text };
   }
 
   function dictation() {
@@ -78,6 +132,7 @@
     };
   }
 
+  window.PT_STANDALONE = true;
   window.claude = {
     use(name) {
       if (name === 'sample') return Promise.resolve(getKey() ? sample : null);
