@@ -108,7 +108,7 @@
     ['taso5', 'Ilves', 'Reach level 5', () => levelOf(S.xp) >= 5],
     ['valmis', 'A1 valmis!', 'Finish all 9 chapters', () => C.every(c => isDone(c.id))]
   ];
-  const BADGE_SVG = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 4h20l-4 14H18z" fill="#0a3d91"/><circle cx="24" cy="30" r="14" fill="#f4c430"/><circle cx="24" cy="30" r="9" fill="none" stroke="#13213d" stroke-width="2"/><path d="M24 24l2 4 4 .5-3 3 .8 4-3.8-2-3.8 2 .8-4-3-3 4-.5z" fill="#13213d"/></svg>';
+  const BADGE_SVG = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 4h20l-4 14H18z" fill="#2f5d8a"/><circle cx="24" cy="30" r="14" fill="#e8b84a"/><circle cx="24" cy="30" r="9" fill="none" stroke="#1f2933" stroke-width="2"/><path d="M24 24l2 4 4 .5-3 3 .8 4-3.8-2-3.8 2 .8-4-3-3 4-.5z" fill="#1f2933"/></svg>';
   function renderBadges() {
     $('#badges').innerHTML = BADGES.map(b => `<div class="badge ${S.badges.includes(b[0]) ? 'on' : ''}">${BADGE_SVG}<b>${esc(b[1])}</b>${esc(b[2])}</div>`).join('');
   }
@@ -279,7 +279,7 @@
     mission: '<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="14" rx="10" ry="4" fill="currentColor"/><path d="M7 13a5 5 0 0 1 10 0z" fill="currentColor" opacity=".6"/><circle cx="7" cy="15" r="1" fill="#fff"/><circle cx="12" cy="16" r="1" fill="#fff"/><circle cx="17" cy="15" r="1" fill="#fff"/></svg>',
     lock: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.4" fill="none"/></svg>'
   };
-  const ALIEN = '<svg viewBox="0 0 80 90" aria-hidden="true"><path d="M28 20 22 4M52 20l6-16" stroke="#7be07b" stroke-width="4" stroke-linecap="round"/><circle cx="22" cy="5" r="5" fill="#f4c430"/><circle cx="58" cy="5" r="5" fill="#f4c430"/><ellipse cx="40" cy="80" rx="22" ry="5" fill="rgba(0,0,0,.35)"/><path d="M12 50c0-20 12-32 28-32s28 12 28 32-12 28-28 28-28-8-28-28z" fill="#5ccf6a"/><path d="M18 46c2-14 11-22 22-22" stroke="#9af0a0" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="40" cy="44" r="13" fill="#fff"/><circle cx="42" cy="46" r="6.5" fill="#13213d"/><circle cx="44" cy="43" r="2" fill="#fff"/><path d="M32 64q8 6 16 0" stroke="#13213d" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M24 76v6M56 76v6" stroke="#3f9a3a" stroke-width="6" stroke-linecap="round"/></svg>';
+  const ALIEN = '<svg viewBox="0 0 80 90" aria-hidden="true"><path d="M28 20 22 4M52 20l6-16" stroke="#7be07b" stroke-width="4" stroke-linecap="round"/><circle cx="22" cy="5" r="5" fill="#e8b84a"/><circle cx="58" cy="5" r="5" fill="#e8b84a"/><ellipse cx="40" cy="80" rx="22" ry="5" fill="rgba(0,0,0,.35)"/><path d="M12 50c0-20 12-32 28-32s28 12 28 32-12 28-28 28-28-8-28-28z" fill="#5ccf6a"/><path d="M18 46c2-14 11-22 22-22" stroke="#9af0a0" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="40" cy="44" r="13" fill="#fff"/><circle cx="42" cy="46" r="6.5" fill="#1f2933"/><circle cx="44" cy="43" r="2" fill="#fff"/><path d="M32 64q8 6 16 0" stroke="#1f2933" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M24 76v6M56 76v6" stroke="#3f9a3a" stroke-width="6" stroke-linecap="round"/></svg>';
   const CHEERS = ['Moi! Mennään!', 'Sinä osaat!', 'Hyvä! Jatketaan!', 'Vielä yksi!', 'Hienoa!'];
 
   function nodeStars(c, kind) {
@@ -326,9 +326,9 @@
     let full = `M ${list[0].x} ${list[0].y}`, done = full;
     for (let i = 1; i < list.length; i++) { const s = ' ' + seg(list[i - 1], list[i]); full += s; if (i <= cur) done += s; }
     const svg = `<svg viewBox="0 0 100 ${H}" preserveAspectRatio="none" aria-hidden="true">
-      <path d="${full}" fill="none" stroke="#2b3366" stroke-width="14" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-      <path d="${full}" fill="none" stroke="#4a5596" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-      ${cur > 0 ? `<path d="${done}" fill="none" stroke="#f4c430" stroke-width="8" stroke-linecap="round" vector-effect="non-scaling-stroke"/>` : ''}</svg>`;
+      <path d="${full}" fill="none" stroke="#3d466b" stroke-width="14" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+      <path d="${full}" fill="none" stroke="#7d87b5" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+      ${cur > 0 ? `<path d="${done}" fill="none" stroke="#e8b84a" stroke-width="8" stroke-linecap="round" vector-effect="non-scaling-stroke"/>` : ''}</svg>`;
     const planetHtml = planets.map(p => {
       const [a, b] = PLANET_COLORS[(p.c.id - 1) % PLANET_COLORS.length];
       const gid = 'pg' + p.c.id;
@@ -337,7 +337,7 @@
         <ellipse cx="50" cy="52" rx="48" ry="12" fill="none" stroke="${a}" stroke-width="4" opacity=".55" transform="rotate(-18 50 52)"/>
         <circle cx="50" cy="50" r="30" fill="url(#${gid})"/><circle cx="40" cy="42" r="5" fill="${b}" opacity=".5"/><circle cx="60" cy="60" r="7" fill="${b}" opacity=".45"/>
         <path d="M2 52 A48 12 0 0 0 98 52" fill="none" stroke="${a}" stroke-width="4" transform="rotate(-18 50 52)"/>
-        ${isDone(p.c.id) ? '<path d="M50 6l4 8 9 1-6 6 2 9-9-5-9 5 2-9-6-6 9-1z" fill="#f4c430"/>' : ''}</svg>
+        ${isDone(p.c.id) ? '<path d="M50 6l4 8 9 1-6 6 2 9-9-5-9 5 2-9-6-6 9-1z" fill="#e8b84a"/>' : ''}</svg>
         <div><span>Planeetta ${p.c.id}</span><b>${esc(p.c.title)}</b><span>${esc(p.c.en)}</span></div></div>`;
     }).join('');
     const nodeHtml = list.map((n, i) => {
@@ -374,7 +374,7 @@
     const st = chState(ch.id);
     $('#chNum').textContent = `Kappale ${ch.id} / ${C.length}`;
     $('#chTitle').textContent = ch.title;
-    $('#chTopics').textContent = `${ch.en}. ${ch.topics}.`;
+    $('#chTopics').textContent = `${ch.en}${/[.!?]$/.test(ch.en) ? '' : '.'} ${ch.topics}.`;
     document.querySelectorAll('.jump a').forEach(a => { a.href = '#k' + ch.id; });
     $('#lines').innerHTML = ch.dialogue.map((l, i) => `<div class="line"><div class="who">${esc(l[0])}</div><div><div>${esc(l[1])}</div><div class="en" ${showEn ? '' : 'hidden'}>${esc(l[2])}</div></div><button class="sm" data-line="${i}" aria-label="Listen">▶</button></div>`).join('');
     $('#toggleEn').textContent = showEn ? 'Hide English' : 'Show English';
