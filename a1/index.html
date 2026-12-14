@@ -6,7 +6,7 @@
 <title>PuhuTansin A1</title>
 <meta name="claude:search" content="A complete beginner's Finnish course in nine chapters, from greetings to the first day at work, following the order of a typical A1 coursebook. Each chapter has a dialogue to listen to, flashcards, grammar in simple English, exercises and four mini-games (match pairs, listening, sentence building and a role-play mission), with XP, levels, streaks, badges and a daily challenge. Looks like a squared school notebook with a space level map: a friendly alien flies through nine planets of unlockable levels and boss missions, like a mobile game level path, and keeps progress between visits.">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#0a3d91">
+<meta name="theme-color" content="#2f5d8a">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +18,7 @@
    COLOUR flag blue band, white squared paper, birch yellow for done, red pen for corrections
    TYPE Archivo 800 + Inter, Caveat for teacher marks
    LAYOUT blue band with title and progress; map; one 860px column for each chapter; phone stacks */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1430);--grid:light-dark(#e3ecfa,#16224a);--ink:light-dark(#13213d,#e8eefc);--mut:light-dark(#55627f,#9fb0d4);--blue:light-dark(#0a3d91,#0a2a6b);--blue2:light-dark(#0a3d91,#8fb3ff);--red:light-dark(#d01f2a,#ff7a7a);--yel:#f4c430;--card:light-dark(#ffffff,#121c40);--line:light-dark(#c8d5ec,#2a3a6b);--soft:light-dark(#f1f5fd,#17224a)}
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ec,#1d2027);--grid:light-dark(#ebe5d6,#242830);--ink:light-dark(#1f2933,#ece8df);--mut:light-dark(#4b5563,#bdb8ac);--blue:light-dark(#2f5d8a,#2c4a6b);--blue2:light-dark(#2f5d8a,#9bbbe0);--red:light-dark(#b3413c,#f0a39e);--yel:#e8b84a;--card:light-dark(#fffdf8,#262a33);--line:light-dark(#d9d0bd,#3a3f4b);--soft:light-dark(#efe9dc,#2d323c)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -31,11 +31,11 @@ h3{font-size:20px;font-weight:800;margin:0 0 6px}
 p{margin:.4em 0}
 .top{background:var(--blue);color:#fff;padding:20px max(4vw,16px) 18px}
 .tin{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between}
-.top .sub{color:#cfdcff;margin:4px 0 0}
+.top .sub{color:#eef2f6;margin:4px 0 0}
 .prog{min-width:220px;flex:0 1 320px}
 .prog .bar{height:12px;background:rgba(255,255,255,.2);border-radius:6px;margin-top:6px;overflow:hidden}
 .prog .bar i{display:block;height:100%;background:var(--yel);border-radius:6px;transition:width .5s}
-.prog span{font-size:14px;color:#dbe6ff}
+.prog span{font-size:14px;color:#eef2f6}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--blue2);display:flex;overflow-x:auto;padding:0 max(4vw,10px)}
 nav a{flex:none;padding:12px 14px 10px;color:var(--mut);text-decoration:none;font-weight:600;border-bottom:3px solid transparent;line-height:1.15}
 nav a small{display:block;font-weight:400;font-size:12px}
@@ -54,11 +54,11 @@ button.sm{min-height:36px;padding:4px 10px;font-size:14px}
 button:disabled{opacity:.5;cursor:default}
 input,select,textarea{font-size:16px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:9px 10px;min-height:44px}
 textarea{width:100%;resize:vertical}
-.space{margin:14px calc(-1*max(3vw,14px));padding:22px max(3vw,14px) 30px;background-color:#0b0f2e;color:#e8eefc;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#cfe0ff,transparent),radial-gradient(1.5px 1.5px at 160px 60px,#ffe9a8,transparent),radial-gradient(1px 1px at 230px 170px,#fff,transparent),radial-gradient(2px 2px at 300px 90px,#fff,transparent),radial-gradient(1px 1px at 50px 210px,#9fc1ff,transparent);background-size:340px 240px;border-radius:0}
+.space{margin:14px calc(-1*max(3vw,14px));padding:22px max(3vw,14px) 30px;background-color:#252c47;color:#f3f1ea;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#cfe0ff,transparent),radial-gradient(1.5px 1.5px at 160px 60px,#ffe9a8,transparent),radial-gradient(1px 1px at 230px 170px,#fff,transparent),radial-gradient(2px 2px at 300px 90px,#fff,transparent),radial-gradient(1px 1px at 50px 210px,#9fc1ff,transparent);background-size:340px 240px;border-radius:0}
 @media(min-width:900px){.space{margin-inline:0;border-radius:16px}}
 .story{max-width:620px}
 .story h2{color:#fff}
-.story p{color:#c9d6f5}
+.story p{color:#e6e9f2}
 .world{position:relative;margin:10px auto 0;max-width:520px}
 .world>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .planet{position:absolute;left:0;width:46%;display:flex;align-items:center;gap:10px}
@@ -70,25 +70,25 @@ textarea{width:100%;resize:vertical}
 .space .card .mut{color:var(--mut)}
 .planet svg{width:84px;height:84px;flex:none}
 .planet b{display:block;font:800 19px Archivo,sans-serif;color:#fff;line-height:1.1}
-.planet span{font-size:13px;color:#aebde3}
-.node{position:absolute;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:50%;padding:0;display:grid;place-items:center;font:800 24px Archivo,sans-serif;border:0;box-shadow:0 6px 0 rgba(0,0,0,.35);color:#13213d;background:#8fb3ff}
-.node.boss{width:86px;height:86px;font-size:30px;background:#ff8f5a}
-.node.locked{background:#2b3366;color:#6c78b0;box-shadow:0 6px 0 #161b40;cursor:not-allowed}
+.planet span{font-size:13px;color:#d9ddea}
+.node{position:absolute;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:50%;padding:0;display:grid;place-items:center;font:800 24px Archivo,sans-serif;border:0;box-shadow:0 6px 0 rgba(0,0,0,.35);color:#1f2933;background:#a9c4e6}
+.node.boss{width:86px;height:86px;font-size:30px;background:#f2a36b}
+.node.locked{background:#3d466b;color:#cfd4e6;box-shadow:0 6px 0 #1b2036;cursor:not-allowed}
 .node.done{background:var(--yel)}
 .node.now{outline:4px solid #fff;outline-offset:5px;animation:pulse 1.6s infinite}
-.node .nl{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);white-space:nowrap;font:600 13px Inter,sans-serif;color:#dbe6ff}
+.node .nl{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);white-space:nowrap;font:600 13px Inter,sans-serif;color:#eef2f6}
 .node .ns{position:absolute;top:calc(100% + 26px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13px;color:var(--yel);letter-spacing:1px}
 .node svg{width:26px;height:26px}
 @keyframes pulse{50%{outline-offset:9px;outline-color:rgba(255,255,255,.4)}}
 .alien{position:absolute;width:70px;transform:translate(-50%,-50%);pointer-events:none;z-index:2;animation:float 2.4s ease-in-out infinite}
-.alien .bub{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:#fff;color:#13213d;font:700 14px Inter,sans-serif;padding:5px 10px;border-radius:12px;white-space:nowrap}
+.alien .bub{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:#fff;color:#1f2933;font:700 14px Inter,sans-serif;padding:5px 10px;border-radius:12px;white-space:nowrap}
 @keyframes float{50%{margin-top:-8px}}
 .map{position:relative;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;padding:26px 0 8px}
 .map::before{content:"";position:absolute;left:5.5%;right:5.5%;top:47px;height:8px;border-radius:4px;background:var(--line)}
 .map .fill{position:absolute;left:5.5%;top:47px;height:8px;border-radius:4px;background:var(--yel);transition:width .5s}
 .stop{position:relative;text-align:center;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:6px}
 .stop b{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:4px solid var(--blue2);font:800 20px Archivo,sans-serif;position:relative;z-index:1}
-.stop.done b{background:var(--yel);border-color:var(--yel);color:#13213d}
+.stop.done b{background:var(--yel);border-color:var(--yel);color:#1f2933}
 .stop.now b{border-color:var(--red);box-shadow:0 0 0 5px color-mix(in srgb,var(--red) 22%,transparent)}
 .stop span{font-size:13px;line-height:1.2}
 .next{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
@@ -115,9 +115,9 @@ td:first-child{font-weight:600;white-space:nowrap}
 .ex input[type=text]{width:min(100%,240px)}
 .ex input[type=radio]{min-height:0;width:18px;height:18px}
 .pen{font-family:Caveat,cursive;font-size:22px;color:var(--red)}
-.ok{font-family:Caveat,cursive;font-size:22px;color:#b8860b}
+.ok{font-family:Caveat,cursive;font-size:22px;color:#8a6a12}
 .score{font:800 44px Archivo,sans-serif;color:var(--red)}
-.score.good{color:#c99700}
+.score.good{color:#8a6a12}
 .fc{min-height:220px;display:grid;place-items:center;text-align:center;font:800 clamp(28px,6vw,44px)/1.1 Archivo,sans-serif;padding:20px;border:2px solid var(--blue2);border-radius:14px;background:var(--card);cursor:pointer}
 .fc small{display:block;font:500 20px Inter,sans-serif;color:var(--mut);margin-top:12px}
 #log{display:flex;flex-direction:column;gap:10px}
@@ -128,7 +128,7 @@ td:first-child{font-weight:600;white-space:nowrap}
 .st{font-size:14px;color:var(--mut);min-height:1.4em}
 .st.err{color:var(--red)}
 .hud{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
-.lvl{min-width:180px;color:#dbe6ff;font-size:14px}
+.lvl{min-width:180px;color:#eef2f6;font-size:14px}
 .lvl b{font:800 22px Archivo,sans-serif;color:#fff}
 .lvl .bar{height:10px;background:rgba(255,255,255,.2);border-radius:5px;margin:5px 0 2px;overflow:hidden}
 .lvl .bar i{display:block;height:100%;background:var(--yel);transition:width .5s}
@@ -147,7 +147,7 @@ button.big{min-height:52px;font-size:18px;padding:10px 26px}
 .games{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .games button{min-height:110px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;text-align:left;background:var(--blue);color:#fff;border:0;padding:12px}
 .games button b{font:800 22px Archivo,sans-serif}
-.games button span{font-weight:400;font-size:13px;color:#dbe6ff}
+.games button span{font-weight:400;font-size:13px;color:#eef2f6}
 .games .stars{font-size:18px;letter-spacing:2px;color:var(--yel)}
 #stage{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column}
 #stage[hidden]{display:none}
@@ -167,17 +167,17 @@ button.big{min-height:52px;font-size:18px;padding:10px 26px}
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .tile{min-height:70px;font-size:16px;line-height:1.2;padding:8px}
 .tile.fi{font-weight:800;border-color:var(--blue2)}
-.tile.sel{background:var(--yel);color:#13213d;border-color:var(--yel)}
+.tile.sel{background:var(--yel);color:#1f2933;border-color:var(--yel)}
 .tile.gone{visibility:hidden}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .opts.col{grid-template-columns:minmax(0,1fr)}
 .opt{min-height:60px;font-size:17px;font-weight:500;text-align:left}
-.opt.right{background:#2a9d4b;border-color:#2a9d4b;color:#fff}
+.opt.right{background:#2e7d4f;border-color:#2e7d4f;color:#fff}
 .opt.miss{background:var(--red);border-color:var(--red);color:#fff}
 .gfb{min-height:40px;text-align:center;margin-top:12px;font-size:17px}
 .fiw{font-weight:800}
 .answer{min-height:64px;border-bottom:3px solid var(--line);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 0;margin-bottom:14px}
-.answer.good{border-color:#2a9d4b}
+.answer.good{border-color:#2e7d4f}
 .answer.bad{border-color:var(--red)}
 .bank{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .chipw{min-height:46px;font-size:18px;font-weight:600;padding:6px 14px;border-radius:10px;border-bottom-width:3px}
@@ -189,7 +189,7 @@ button.big{min-height:52px;font-size:18px;padding:10px 26px}
 .mb small{display:block;opacity:.75;font-size:13px}
 .shake{animation:shake .4s}
 @keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
-.pop{position:fixed;left:50%;top:70px;transform:translateX(-50%);z-index:30;background:var(--yel);color:#13213d;font-weight:800;padding:6px 14px;border-radius:20px;animation:pop 1s forwards;pointer-events:none}
+.pop{position:fixed;left:50%;top:70px;transform:translateX(-50%);z-index:30;background:var(--yel);color:#1f2933;font-weight:800;padding:6px 14px;border-radius:20px;animation:pop 1s forwards;pointer-events:none}
 @keyframes pop{from{opacity:0;transform:translate(-50%,10px)}20%{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-30px)}}
 .result{text-align:center;padding-top:20px}
 .result .big3{font-size:52px;letter-spacing:8px;color:var(--yel)}
@@ -208,7 +208,7 @@ button.big{min-height:52px;font-size:18px;padding:10px 26px}
   <div class="hud">
     <div class="lvl"><div><b id="lvlName">Hiiri</b> <span id="lvlText">Taso 1</span></div><div class="bar"><i id="lvlBar" style="width:0"></i></div><span id="lvlNext"></span></div>
     <div class="pill" id="streak" title="Days in a row">Putki 0</div>
-    <div class="goal" id="goal" title="Daily goal"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="5"/><circle id="goalArc" cx="18" cy="18" r="15" fill="none" stroke="#f4c430" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 100" pathLength="100" transform="rotate(-90 18 18)"/></svg><span id="goalText">0/50</span></div>
+    <div class="goal" id="goal" title="Daily goal"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="5"/><circle id="goalArc" cx="18" cy="18" r="15" fill="none" stroke="#e8b84a" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 100" pathLength="100" transform="rotate(-90 18 18)"/></svg><span id="goalText">0/50</span></div>
     <button class="sm ghost" id="sound" aria-pressed="true">Ääni päällä</button>
   </div>
 </div></header>
