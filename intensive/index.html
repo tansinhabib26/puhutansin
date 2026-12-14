@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PuhuTansin</title>
-<meta name="claude:search" content="An AI Finnish teacher with a 12-week intensive programme from beginner-intermediate towards C1, built around the YKI language test. Chat in Finnish with red-pen corrections and English explanations, do YKI-style speaking, writing, reading and listening tasks with scored feedback, grammar mini-lessons, vocabulary flashcards and a level check. Looks like a squared school notebook under a deep blue band, with progress saved between visits.">
+<meta name="claude:search" content="An AI Finnish teacher with a 12-week intensive programme from beginner-intermediate towards C1, built around the YKI language test. Chat in Finnish with red-pen corrections and English explanations, do YKI-style speaking, writing, reading and listening tasks with scored feedback, grammar mini-lessons, vocabulary flashcards, a one-minute word game, XP levels, streaks and a level check. Looks like a squared school notebook under a deep blue band, with progress saved between visits.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -31,6 +31,15 @@ p{margin:.4em 0}
 .tk{background:#fff;color:#0a3d91;border-radius:8px;padding:8px 12px;min-width:150px;border-left:6px solid var(--yel)}
 .tk b{font:800 24px Archivo,sans-serif;display:block;white-space:nowrap}
 .tk span{font-size:13px;color:#3d4d72;display:block}
+.hud{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.lv{min-width:200px;font-size:14px;color:#dbe6ff}.lv b{font:800 20px Archivo,sans-serif;color:#fff}
+.lb{height:8px;background:rgba(255,255,255,.2);border-radius:4px;margin-top:4px;overflow:hidden}.lb i{display:block;height:100%;background:var(--yel);transition:width .5s}
+.pill{background:rgba(255,255,255,.14);border-radius:18px;padding:6px 12px;font-weight:700;font-size:14px;white-space:nowrap}
+.pop{position:fixed;left:50%;top:64px;transform:translateX(-50%);z-index:30;background:var(--yel);color:#13213d;font-weight:800;padding:6px 14px;border-radius:20px;animation:pop 1.1s forwards;pointer-events:none}
+@keyframes pop{from{opacity:0;transform:translate(-50%,10px)}20%{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-30px)}}
+.sg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.sg button{min-height:56px;font-weight:500;text-align:left}
+.sg .r{background:#2a9d4b;color:#fff;border-color:#2a9d4b}.sg .w{background:var(--red);color:#fff;border-color:var(--red)}
 .meters{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 18px}
 .mt{font-size:13px;color:#dbe6ff}
 .mt .bar{height:10px;background:rgba(255,255,255,.18);border-radius:5px;position:relative;margin-top:4px}
@@ -109,7 +118,7 @@ td.n{text-align:right;white-space:nowrap}
 details summary{cursor:pointer;font-weight:600;min-height:32px}
 .ex input{width:min(100%,260px)}
 @media(max-width:700px){.tin{grid-template-columns:minmax(0,1fr)}.meters{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.week{grid-template-columns:repeat(6,minmax(0,1fr))}}
-@media(prefers-reduced-motion:reduce){.mt .bar i{transition:none}}
+@media(prefers-reduced-motion:reduce){.mt .bar i,.lb i{transition:none}.pop{animation:none}}
 </style>
 <script src="../standalone.js"></script>
 </head>
@@ -120,6 +129,7 @@ details summary{cursor:pointer;font-weight:600;min-height:32px}
   <div class="tk"><span>Kirjoittaminen + kuullun ymm.</span><b id="d1">12.5.2027</b><span id="c1"></span></div>
   <div class="tk"><span>Puhuminen + luetun ymm.</span><b id="d2">2.6.2027</b><span id="c2"></span></div>
  </div>
+ <div class="hud"><div class="lv"><b id="lvN">Hiiri</b> <span id="lvT">Taso 1</span><div class="lb"><i id="lvB"></i></div></div><span class="pill" id="stk">Putki 0</span><span class="pill" id="gl">Tänään 0/100 XP</span></div>
  <div class="meters" id="meters"></div>
 </div></header>
 <nav id="nav">
@@ -182,6 +192,10 @@ details summary{cursor:pointer;font-weight:600;min-height:32px}
  <p class="mut" id="due"></p>
  <div class="fc" id="card" tabindex="0" role="button"></div>
  <div class="row" style="margin-top:10px;justify-content:center"><button id="hear">Kuuntele</button><button id="no">Vielä harjoittelen</button><button class="pri" id="yes">Osasin</button></div>
+ <div class="card" id="sp">
+  <div class="row" style="justify-content:space-between"><div><h3>Sanapeli: 60 sekuntia</h3><p class="mut">How many words can you get in one minute? Combos give double and triple XP.</p></div><button class="pri" id="spGo">Pelaa</button></div>
+  <div id="spBox"></div>
+ </div>
  <details class="card"><summary>Lisää oma sana (add your own word)</summary>
   <div class="row" style="margin-top:8px"><input id="nfi" placeholder="suomeksi"><input id="nen" placeholder="in English"><button id="addw">Lisää</button></div>
   <div id="mine" class="tools"></div>
@@ -221,7 +235,7 @@ const SK={speak:'Puhuminen',write:'Kirjoittaminen',read:'Luetun ymmärtäminen',
 const SKEN={speak:'Speaking',write:'Writing',read:'Reading',listen:'Listening'};
 
 /* ---------- state & storage ---------- */
-const DEF=()=>({v:1,level:'',profile:'Adult learner living in Finland, practising in short breaks during the work day. Preparing for the YKI test.',start:today(),history:[],vocab:{},custom:[],days:[],chat:[],scn:'vapaa',done:{},auto:false});
+const DEF=()=>({v:1,xp:0,today:{d:'',xp:0},best:0,level:'',profile:'Adult learner living in Finland, practising in short breaks during the work day. Preparing for the YKI test.',start:today(),history:[],vocab:{},custom:[],days:[],chat:[],scn:'vapaa',done:{},auto:false});
 const LS='puhutansin-v1';
 let S=DEF();
 try{const t=localStorage.getItem(LS);if(t)S=Object.assign(DEF(),JSON.parse(t))}catch(e){}
@@ -243,7 +257,7 @@ async function initStore(){
  }catch(e){setStore('Could not reach your saved progress. Using this device for now.')}
 }
 const markDay=()=>{const t=today();if(!S.days.includes(t)){S.days.push(t);if(S.days.length>400)S.days.shift()}};
-const record=(k,s,t)=>{S.history.push({d:today(),k,s,t});if(S.history.length>300)S.history.shift();markDay();save();renderMeters();renderProgress();renderPlan()};
+const record=(k,s,t)=>{S.history.push({d:today(),k,s,t});if(S.history.length>300)S.history.shift();markDay();addXP(Math.round(s*10),k==='level'?'level check':'task');renderMeters();renderProgress();renderPlan()};
 
 /* ---------- AI ---------- */
 const aiP=use('sample');aiP.then(a=>{if(!a)$('#noai').hidden=false});
@@ -299,7 +313,7 @@ function renderPlan(){
  $('#tasks').innerHTML=tasksFor(viewDay).map((t,i)=>`<li class="${isDone(viewDay,i)?'done':''}"><input type="checkbox" id="tk${i}" data-i="${i}" ${isDone(viewDay,i)?'checked':''}><label class="tl" for="tk${i}">${esc(t[1])} <span class="mut">· ${t[2]} min</span></label><button class="sm" data-go="${i}">Aloita</button></li>`).join('');
  $('#prevDay').disabled=viewDay<=1;$('#nextDay').disabled=viewDay>=84;
 }
-$('#tasks').onchange=e=>{const i=e.target.dataset.i;if(i==null)return;const k=viewDay+':'+i;if(e.target.checked)S.done[k]=1;else delete S.done[k];markDay();save();renderPlan()};
+$('#tasks').onchange=e=>{const i=e.target.dataset.i;if(i==null)return;const k=viewDay+':'+i;if(e.target.checked){if(!S.done[k])addXP(15,'block done');S.done[k]=1}else delete S.done[k];markDay();save();renderPlan()};
 $('#tasks').onclick=e=>{const i=e.target.dataset.go;if(i==null)return;const t=tasksFor(viewDay)[i][0];
  if(t==='lesson'){$('#lessonBtn').click();$('#lessonBox').scrollIntoView({behavior:'smooth'});return}
  if(t==='words'){location.hash='sanat';return}
@@ -366,7 +380,7 @@ ${tr}
 Return ONLY JSON: {"reply":"...","reply_en":"English translation of reply","correction":null,"words":[{"fi":"...","en":"..."}]} where correction, if needed, is {"better":"...","notes":[{"wrong":"...","right":"...","why":"..."}]}`);
   m.checked=true;m.cor=j.correction&&j.correction.better?j.correction:null;
   S.chat.push({r:'t',fi:String(j.reply||''),en:String(j.reply_en||''),words:(Array.isArray(j.words)?j.words:[]).slice(0,3).map(w=>({fi:String(w.fi),en:String(w.en)}))});
-  if(S.chat.length>60)S.chat=S.chat.slice(-60);markDay();save();$('#chatSt').textContent='';renderChat();
+  if(S.chat.length>60)S.chat=S.chat.slice(-60);addXP(m.cor?5:10,m.cor?'':'no mistakes');$('#chatSt').textContent='';renderChat();
   if(S.auto)say(S.chat[S.chat.length-1].fi);
  }catch(e){$('#chatSt').className='st err';$('#chatSt').textContent=errText(e);$('#msg').value=txt;S.chat.pop();renderChat()}
  busy=false;$('#send').disabled=false;$('#log').lastElementChild?.scrollIntoView({block:'end',behavior:'smooth'})}
@@ -457,7 +471,7 @@ function drawCard(){const c=$('#card');if(!cur){c.innerHTML='Valmis! Nothing due
 $('#card').onclick=()=>{shown=true;drawCard()};
 $('#card').onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();shown=true;drawCard()}};
 function grade(ok){if(!cur)return;const s=S.vocab[cur[0]]||{box:0};s.box=ok?Math.min(6,s.box+1):0;s.due=addD(today(),ok?BOX[s.box]:0);S.vocab[cur[0]]=s;
- Q.shift();if(!ok)Q.push(cur);cur=Q[0]||null;shown=false;markDay();save();drawCard();$('#due').textContent=`${Q.length} to practise now in this list`}
+ Q.shift();if(!ok)Q.push(cur);if(ok)addXP(3);cur=Q[0]||null;shown=false;markDay();save();drawCard();$('#due').textContent=`${Q.length} to practise now in this list`}
 $('#yes').onclick=()=>grade(true);$('#no').onclick=()=>grade(false);$('#hear').onclick=()=>cur&&say(cur[0]);
 $('#deck').onchange=renderDeck;$('#rev').onchange=drawCard;
 function renderMine(){$('#mine').innerHTML=S.custom.length?S.custom.map((w,i)=>`<button class="chip" data-del="${i}" title="Remove">${esc(w.fi)} <span class="mut">${esc(w.en)}</span> ×</button>`).join(''):'<span class="mut">Words you save from chat appear here.</span>'}
@@ -508,11 +522,31 @@ $('#prof').onchange=e=>{S.profile=e.target.value.slice(0,800);save()};
 $('#start').onchange=e=>{if(e.target.value){S.start=e.target.value;viewDay=dayN();save();renderPlan()}};
 let wipeArm=false;$('#wipe').onclick=()=>{if(!wipeArm){wipeArm=true;$('#wipe').textContent='Press again to erase everything';setTimeout(()=>{wipeArm=false;$('#wipe').textContent='Nollaa kaikki tiedot'},5000);return}S=DEF();save();renderAll();wipeArm=false;$('#wipe').textContent='Nollaa kaikki tiedot'};
 
+/* ---------- game layer: XP, levels, streak, daily goal ---------- */
+const LV=['Hiiri','Orava','Jänis','Kettu','Ilves','Poro','Hirvi','Karhu','Joutsen','Mestari'];
+const need=n=>25*(n-1)*(n+2);const lvOf=x=>{let n=1;while(x>=need(n+1))n++;return n};const GOAL=100;
+function streak(){let n=0,d=today();if(!S.days.includes(d))d=addD(d,-1);while(S.days.includes(d)){n++;d=addD(d,-1)}return n}
+function hud(){const l=lvOf(S.xp||0);$('#lvN').textContent=LV[Math.min(l,LV.length)-1];$('#lvT').textContent=`Taso ${l} · ${S.xp||0} XP`;$('#lvB').style.width=((S.xp-need(l))/(need(l+1)-need(l))*100)+'%';
+ const st=streak();$('#stk').textContent=`Putki ${st} ${st===1?'päivä':'päivää'}`;const t=S.today&&S.today.d===today()?S.today.xp:0;$('#gl').textContent=t>=GOAL?`Tavoite täynnä! ${t} XP`:`Tänään ${t}/${GOAL} XP`}
+function pop(t){const p=document.createElement('div');p.className='pop';p.textContent=t;document.body.appendChild(p);setTimeout(()=>p.remove(),1100)}
+function addXP(n,label){if(!n)return;const b=lvOf(S.xp||0);S.xp=(S.xp||0)+n;if(!S.today||S.today.d!==today())S.today={d:today(),xp:0};S.today.xp+=n;markDay();
+ const a=lvOf(S.xp);pop(a>b?`Uusi taso: ${LV[Math.min(a,LV.length)-1]}!`:`+${n} XP${label?' · '+label:''}`);save();hud()}
+let spT=null,spOn=false;
+$('#spGo').onclick=()=>{const ws=V.flatMap(d=>d[1]).concat(S.custom.map(w=>[w.fi,w.en]));let left=60,score=0,combo=0,xp=0;spOn=true;clearInterval(spT);
+ const round=()=>{if(!spOn)return;const w=ws[Math.floor(Math.random()*ws.length)];const o=[w];while(o.length<4){const x=ws[Math.floor(Math.random()*ws.length)];if(!o.some(y=>y[1]===x[1]))o.push(x)}o.sort(()=>Math.random()-.5);
+  $('#spBox').innerHTML=`<div class="row" style="justify-content:space-between;margin-top:10px"><b id="spL">${left} s</b><span>${score} oikein · combo ${combo}</span></div><div class="fc" style="min-height:120px;cursor:default">${esc(w[0])}</div><div class="sg">${o.map((x,j)=>`<button data-j="${j}">${esc(x[1])}</button>`).join('')}</div>`;
+  $('#spBox').querySelector('.sg').onclick=e=>{const b=e.target.closest('button');if(!b||!spOn)return;const ok=o[b.dataset.j]===w;b.classList.add(ok?'r':'w');
+   if(ok){score++;combo++;xp+=combo>=5?6:combo>=3?4:2}else{combo=0;[...$('#spBox').querySelectorAll('.sg button')][o.indexOf(w)].classList.add('r')}
+   setTimeout(round,ok?250:900)}};
+ round();
+ spT=setInterval(()=>{left--;const el=$('#spL');if(el)el.textContent=left+' s';if(left<=0){clearInterval(spT);spOn=false;const rec=score>(S.best||0);if(rec)S.best=score;
+  $('#spBox').innerHTML=`<div class="score" style="margin-top:12px"><b class="good">${score}</b><div>words in 60 seconds${rec?'. Uusi ennätys! (new record)':` · best ${S.best}`}</div></div>`;addXP(xp+(rec?20:0),rec?'record':'Sanapeli')}},1000)};
+
 /* ---------- routing ---------- */
 const VIEWS=['ohjelma','puhu','yki','sanat','taso','edistys'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'ohjelma';VIEWS.forEach(x=>$('#v-'+x).hidden=x!==v);document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
 window.addEventListener('hashchange',route);
-function renderAll(){viewDay=dayN();renderMeters();renderPlan();renderChat();renderSkills();renderDeck();renderMine();renderProgress();route()}
+function renderAll(){viewDay=dayN();hud();renderMeters();renderPlan();renderChat();renderSkills();renderDeck();renderMine();renderProgress();route()}
 renderAll();initStore();
 }
 </script>

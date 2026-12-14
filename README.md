@@ -10,19 +10,21 @@
 
 | Course | Level | What it does |
 |---|---|---|
-| [`a1/`](a1/) ([live](https://tansinhabib26.github.io/puhutansin/a1/)) | Complete beginner (A1) | Nine chapters, from greetings to the first day at work. Each chapter has a dialogue you can listen to, a word list with spaced-repetition flashcards, grammar explained in simple English, self-checking exercises and speaking practice. An optional AI tutor writes extra exercises and answers questions. |
-| [`intensive/`](intensive/) ([live](https://tansinhabib26.github.io/puhutansin/intensive/)) | A2 → B1 → towards C1 | A 12-week intensive programme built around the YKI test: a daily study plan, AI grammar lessons, chat role-plays with red-pen corrections, YKI-style speaking, writing, reading and listening tasks scored on the YKI 1–6 scale, flashcards, a level check and progress tracking. |
+| [`a1/`](a1/) ([live](https://tansinhabib26.github.io/puhutansin/a1/)) | Complete beginner (A1) | Nine chapters, from greetings to the first day at work. Each chapter has a dialogue you can listen to, spaced-repetition flashcards, grammar explained in simple English, self-checking exercises, speaking practice and **four mini-games**: Pari (match pairs against the clock), Kuuntele (listening), Lause (build sentences from tiles) and Missio (role-play the dialogue). There is a **daily challenge** and an optional AI tutor. It installs as an app (PWA) and works offline. |
+| [`intensive/`](intensive/) ([live](https://tansinhabib26.github.io/puhutansin/intensive/)) | A2 → B1 → towards C1 | A 12-week intensive programme built around the YKI test: a daily study plan, AI grammar lessons, chat role-plays with red-pen corrections, YKI-style speaking, writing, reading and listening tasks scored on the YKI 1–6 scale, flashcards, a 60-second word game, a level check and progress tracking. |
 
 ## Features
+- **Game-based, built on how people learn.** You earn XP and level up through Finnish animals (Hiiri → Orava → … → Karhu → Joutsen → Mestari), with day streaks, a daily XP goal, badges, combo multipliers, lives and three-star ratings. Every game uses retrieval practice (recalling the answer, not re-reading), shows the right answer straight away, and comes in short rounds of 1–3 minutes. The daily challenge brings back words that are due for review.
 - **AI tutoring.** The tutor corrects mistakes with short explanations in English, and grades writing and speaking on YKI criteria (task completion, vocabulary range, accuracy, coherence).
 - **Real-life role-plays.** Chat scenarios such as a customer in a taxi, a visit to the health centre, a Kela office, a neighbour and a job interview.
 - **Spaced repetition.** Flashcards use a Leitner-box scheduler (intervals of 1, 2, 4, 8, 16 and 32 days).
 - **Voice.** Dialogues and words are read aloud, and speech-to-text is available for speaking tasks.
 - **Progress.** Progress syncs to the user's account when hosted as a Claude artifact. Otherwise it is kept in `localStorage`.
 - **Works without AI.** The A1 course, the flashcards, the exercises, the plan and the level quiz all work as a plain static site.
+- **Installable and offline.** The A1 course is a PWA with an offline app shell, ready to wrap as an Android or iOS app later (for example with Capacitor or a TWA). Sound effects are generated with the Web Audio API, so there are no audio files.
 - **Safe and light.** No build step and no dependencies: vanilla JS, CSS grid, dark and light themes, and a layout that works down to 360 px. Text from the AI is always inserted as text, never as HTML.
 
-| A1 course map | YKI exam tasks | Phone |
+| A1 course map with XP, streak and daily challenge | YKI exam tasks | Phone |
 |---|---|---|
 | ![A1 course map with nine chapters](docs/screenshots/a1-course.png) | ![YKI task picker with skill, topic and target level](docs/screenshots/intensive-yki.png) | ![Intensive course on a phone](docs/screenshots/mobile-intensive.png) |
 
@@ -58,7 +60,9 @@ python3 -m http.server 8000
 index.html            landing page that links both courses
 a1/index.html         A1 course: layout and styles
 a1/course.js          A1 course content as data (chapters, dialogues, words, exercises)
+a1/games.js           A1 mini-games, XP, levels, streaks and badges
 a1/app.js             A1 app logic: navigation, flashcards, exercises, tutor
+a1/manifest.webmanifest, a1/sw.js, a1/icon*  PWA manifest, offline service worker and icons
 intensive/index.html  12-week intensive course (single file)
 standalone.js         adapter for running outside claude.ai
 docs/screenshots/     images used in this README

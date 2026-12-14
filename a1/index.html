@@ -4,7 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PuhuTansin A1</title>
-<meta name="claude:search" content="A complete beginner's Finnish course in nine chapters, from greetings to the first day at work, following the order of a typical A1 coursebook. Each chapter has a dialogue you can listen to, a word list with flashcards, grammar explained in simple English and self-checking exercises, plus an optional AI tutor. Looks like a squared school notebook with a route map of chapters under a deep blue band, and keeps progress between visits.">
+<meta name="claude:search" content="A complete beginner's Finnish course in nine chapters, from greetings to the first day at work, following the order of a typical A1 coursebook. Each chapter has a dialogue to listen to, flashcards, grammar in simple English, exercises and four mini-games (match pairs, listening, sentence building and a role-play mission), with XP, levels, streaks, badges and a daily challenge. Looks like a squared school notebook with a route map of chapters under a deep blue band, like a language-learning game such as Duolingo, and keeps progress between visits.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a3d91">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&family=Caveat:wght@700&display=swap" rel="stylesheet">
 <style>
@@ -94,15 +98,88 @@ td:first-child{font-weight:600;white-space:nowrap}
 .me .bub{background:var(--blue);color:#fff}
 .st{font-size:14px;color:var(--mut);min-height:1.4em}
 .st.err{color:var(--red)}
-@media(max-width:640px){.map{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.map::before,.map .fill{display:none}.line{grid-template-columns:minmax(0,1fr) auto}.line .who{grid-column:1/-1;margin-bottom:-6px}.next{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){.prog .bar i,.map .fill{transition:none}}
+.hud{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.lvl{min-width:180px;color:#dbe6ff;font-size:14px}
+.lvl b{font:800 22px Archivo,sans-serif;color:#fff}
+.lvl .bar{height:10px;background:rgba(255,255,255,.2);border-radius:5px;margin:5px 0 2px;overflow:hidden}
+.lvl .bar i{display:block;height:100%;background:var(--yel);transition:width .5s}
+.pill{background:rgba(255,255,255,.14);border-radius:20px;padding:8px 14px;font-weight:700;white-space:nowrap}
+.goal{position:relative;width:56px;height:56px}
+.goal svg{width:56px;height:56px}
+.goal span{position:absolute;inset:0;display:grid;place-items:center;font-size:12px;font-weight:700}
+.ghost{background:transparent;color:inherit;border-color:rgba(255,255,255,.35)}
+.daily{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border:2px solid var(--yel)}
+button.big{min-height:52px;font-size:18px;padding:10px 26px}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.badge{text-align:center;padding:10px 6px;border-radius:10px;background:var(--soft);opacity:.45;font-size:13px}
+.badge.on{opacity:1;background:color-mix(in srgb,var(--yel) 30%,var(--card))}
+.badge svg{width:44px;height:44px;display:block;margin:0 auto 4px}
+.badge b{display:block;font-size:14px}
+.games{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.games button{min-height:110px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;text-align:left;background:var(--blue);color:#fff;border:0;padding:12px}
+.games button b{font:800 22px Archivo,sans-serif}
+.games button span{font-weight:400;font-size:13px;color:#dbe6ff}
+.games .stars{font-size:18px;letter-spacing:2px;color:var(--yel)}
+#stage{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column}
+#stage[hidden]{display:none}
+.sbar{display:flex;gap:12px;align-items:center;padding:10px max(3vw,12px);border-bottom:1px solid var(--line)}
+.sbar .ghost{color:var(--ink);border-color:var(--line)}
+.sprog{flex:1;height:14px;background:var(--soft);border-radius:7px;overflow:hidden}
+.sprog i{display:block;height:100%;width:0;background:var(--yel);transition:width .3s}
+.hearts{color:var(--red);font-size:20px;letter-spacing:2px;white-space:nowrap}
+.sxp{font-weight:800;white-space:nowrap}
+.sbody{flex:1;overflow-y:auto;padding:18px max(3vw,14px) 30px;max-width:720px;width:100%;margin:0 auto}
+.gq{font:800 24px Archivo,sans-serif;margin:4px 0 14px}
+.gq span{display:block;font:400 15px Inter,sans-serif;color:var(--mut);margin-top:2px}
+.gword{font:800 clamp(30px,8vw,46px) Archivo,sans-serif;text-align:center;margin:18px 0}
+.gen{color:var(--mut);font-size:17px}
+.gclock{text-align:center;font:800 22px Archivo,sans-serif;color:var(--mut)}
+.speak{display:grid;place-items:center;width:96px;height:96px;border-radius:50%;margin:6px auto 18px;background:var(--blue);color:#fff;border:0}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tile{min-height:70px;font-size:16px;line-height:1.2;padding:8px}
+.tile.fi{font-weight:800;border-color:var(--blue2)}
+.tile.sel{background:var(--yel);color:#13213d;border-color:var(--yel)}
+.tile.gone{visibility:hidden}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts.col{grid-template-columns:minmax(0,1fr)}
+.opt{min-height:60px;font-size:17px;font-weight:500;text-align:left}
+.opt.right{background:#2a9d4b;border-color:#2a9d4b;color:#fff}
+.opt.miss{background:var(--red);border-color:var(--red);color:#fff}
+.gfb{min-height:40px;text-align:center;margin-top:12px;font-size:17px}
+.fiw{font-weight:800}
+.answer{min-height:64px;border-bottom:3px solid var(--line);display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 0;margin-bottom:14px}
+.answer.good{border-color:#2a9d4b}
+.answer.bad{border-color:var(--red)}
+.bank{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chipw{min-height:46px;font-size:18px;font-weight:600;padding:6px 14px;border-radius:10px;border-bottom-width:3px}
+.chipw:disabled{opacity:.2}
+.mlog{display:flex;flex-direction:column;gap:8px;max-height:46vh;overflow-y:auto;margin-bottom:12px}
+.mb{max-width:85%;padding:8px 12px;border-radius:12px;background:var(--soft)}
+.mb.me{align-self:flex-end;background:var(--blue);color:#fff}
+.mb b{display:block;font-size:13px;opacity:.8}
+.mb small{display:block;opacity:.75;font-size:13px}
+.shake{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.pop{position:fixed;left:50%;top:70px;transform:translateX(-50%);z-index:30;background:var(--yel);color:#13213d;font-weight:800;padding:6px 14px;border-radius:20px;animation:pop 1s forwards;pointer-events:none}
+@keyframes pop{from{opacity:0;transform:translate(-50%,10px)}20%{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-30px)}}
+.result{text-align:center;padding-top:20px}
+.result .big3{font-size:52px;letter-spacing:8px;color:var(--yel)}
+.result .xp{font:800 40px Archivo,sans-serif}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:31;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:600;max-width:90vw;text-align:center}
+@media(max-width:640px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}.opts{grid-template-columns:minmax(0,1fr)}.map{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.map::before,.map .fill{display:none}.line{grid-template-columns:minmax(0,1fr) auto}.line .who{grid-column:1/-1;margin-bottom:-6px}.next{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.lvl .bar i,.map .fill,.sprog i{transition:none}.shake,.pop{animation:none}}
 </style>
 <script src="../standalone.js"></script>
 </head>
 <body>
 <header class="top"><div class="tin">
   <div><h1>PuhuTansin A1</h1><p class="sub">Suomea alusta: Finnish from the very first word, in nine chapters.</p></div>
-  <div class="prog"><span id="progText">0 of 9 chapters done</span><div class="bar"><i id="progBar" style="width:0"></i></div></div>
+  <div class="hud">
+    <div class="lvl"><div><b id="lvlName">Hiiri</b> <span id="lvlText">Taso 1</span></div><div class="bar"><i id="lvlBar" style="width:0"></i></div><span id="lvlNext"></span></div>
+    <div class="pill" id="streak" title="Days in a row">Putki 0</div>
+    <div class="goal" id="goal" title="Daily goal"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="5"/><circle id="goalArc" cx="18" cy="18" r="15" fill="none" stroke="#f4c430" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 100" pathLength="100" transform="rotate(-90 18 18)"/></svg><span id="goalText">0/50</span></div>
+    <button class="sm ghost" id="sound" aria-pressed="true">Ääni päällä</button>
+  </div>
 </div></header>
 <nav>
   <a href="#kartta">Kartta<small>Course map</small></a>
@@ -113,12 +190,18 @@ td:first-child{font-weight:600;white-space:nowrap}
 <main>
 
 <section id="v-kartta">
+  <div class="row" style="justify-content:space-between"><span id="progText" class="mut">0 of 9 chapters done</span></div>
   <div class="map" id="map" aria-label="Course map"></div>
+  <div class="card daily">
+    <div><h3>Päivän haaste</h3><p class="mut" id="dailyText">10 quick questions from words you have met. Daily review is what makes words stay.</p></div>
+    <button class="pri big" id="dailyBtn">Pelaa (play)</button>
+  </div>
   <div class="card next">
     <div><h3 id="nextTitle">Start here</h3><p id="nextText" class="mut"></p></div>
     <a id="nextBtn" href="#k1"><button class="pri" tabindex="-1">Jatka (continue)</button></a>
   </div>
   <div class="chaps" id="chaps"></div>
+  <div class="card"><h3>Merkit (badges)</h3><div class="badges" id="badges"></div></div>
   <div class="card">
     <h3>How to study</h3>
     <p>Plan one chapter every 7–10 days, about 30 minutes a day. In each chapter: listen to the dialogue and read it aloud, learn the words with the flashcards, read the grammar, then do the exercises until you get at least 7 right. Say the speaking sentences out loud every day.</p>
@@ -132,7 +215,12 @@ td:first-child{font-weight:600;white-space:nowrap}
   <h2 id="chTitle"></h2>
   <p id="chTopics" class="mut"></p>
   <div class="jump">
-    <a href="#k1" data-sec="dlg">Dialogi</a><a href="#k1" data-sec="wrd">Sanat</a><a href="#k1" data-sec="gr">Kielioppi</a><a href="#k1" data-sec="exs">Harjoitukset</a><a href="#k1" data-sec="spk">Puhu</a>
+    <a href="#k1" data-sec="pel">Pelit</a><a href="#k1" data-sec="dlg">Dialogi</a><a href="#k1" data-sec="wrd">Sanat</a><a href="#k1" data-sec="gr">Kielioppi</a><a href="#k1" data-sec="exs">Harjoitukset</a><a href="#k1" data-sec="spk">Puhu</a>
+  </div>
+  <div class="card" id="pel">
+    <h3>Pelit (games)</h3>
+    <p class="mut">Read the dialogue and words first, then play. Earn up to three stars in each game.</p>
+    <div class="games" id="games"></div>
   </div>
   <div class="card" id="dlg">
     <div class="row" style="justify-content:space-between"><h3>Dialogi</h3><div class="row"><button class="sm" id="playAll">Kuuntele kaikki</button><button class="sm" id="toggleEn">Hide English</button></div></div>
@@ -182,7 +270,13 @@ td:first-child{font-weight:600;white-space:nowrap}
   <div class="row" style="margin-top:8px"><button class="sm" id="clear">New conversation</button></div>
 </section>
 </main>
+<div id="stage" hidden role="dialog" aria-modal="true" aria-label="Game">
+  <div class="sbar"><button class="sm ghost" id="quit" aria-label="Quit game">✕</button><div class="sprog"><i id="sProg"></i></div><span id="sHearts" class="hearts"></span><span id="sXP" class="sxp">0 XP</span></div>
+  <div id="sBody" class="sbody"></div>
+  <div id="toast" class="toast" hidden></div>
+</div>
 <script src="course.js"></script>
+<script src="games.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

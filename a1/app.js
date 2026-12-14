@@ -18,7 +18,7 @@
 
   /* ---------- state ---------- */
   const LS_KEY = 'puhutansin-a1-v1';
-  const fresh = () => ({ v: 1, ch: {}, vocab: {}, days: [], chat: [] });
+  const fresh = () => ({ v: 1, ch: {}, vocab: {}, days: [], chat: [], xp: 0, today: { d: '', xp: 0 }, games: {}, badges: [], dailyDone: '', sound: true });
   let S = fresh();
   try { const t = localStorage.getItem(LS_KEY); if (t) S = Object.assign(fresh(), JSON.parse(t)); } catch (e) { /* storage unavailable */ }
   const chState = id => (S.ch[id] = S.ch[id] || { best: 0, heard: false, spoke: false });
@@ -81,6 +81,174 @@
     }
   }
 
+
+  /* ---------- game layer: XP, levels, streak, badges ---------- */
+  const LEVELS = [['Hiiri', 'mouse'], ['Orava', 'squirrel'], ['Jänis', 'hare'], ['Kettu', 'fox'], ['Ilves', 'lynx'],
+    ['Poro', 'reindeer'], ['Hirvi', 'moose'], ['Karhu', 'bear'], ['Joutsen', 'swan'], ['Mestari', 'master']];
+  const need = n => 25 * (n - 1) * (n + 2);              // XP needed to reach level n: 0, 100, 250, 450, 700…
+  const levelOf = xp => { let n = 1; while (xp >= need(n + 1)) n++; return n; };
+  const DAILY_GOAL = 50;
+  function streak() {
+    let n = 0, d = today();
+    if (!S.days.includes(d)) d = addDays(d, -1);
+    while (S.days.includes(d)) { n++; d = addDays(d, -1); }
+    return n;
+  }
+  const wordsKnown = () => Object.values(S.vocab).filter(v => v.box >= 3).length;
+  const BADGES = [
+    ['eka', 'Ensimmäinen peli', 'Play your first game', () => Object.keys(S.games).length > 0],
+    ['kappale', 'Kappale valmis', 'Finish a chapter', () => C.some(c => isDone(c.id))],
+    ['putki3', 'Kolme päivää', '3-day streak', () => streak() >= 3],
+    ['putki7', 'Viikko putkeen', '7-day streak', () => streak() >= 7],
+    ['sanat50', '50 sanaa', 'Learn 50 words', () => wordsKnown() >= 50],
+    ['tahdet', 'Kolme tähteä', 'Get 3 stars in a game', () => Object.values(S.games).some(g => Object.values(g).some(v => v === 3))],
+    ['missio', 'Missiomestari', 'Complete 5 missions', () => Object.values(S.games).filter(g => g.mission).length >= 5],
+    ['haaste', 'Haastaja', 'Do 5 daily challenges', () => (S.dailyCount || 0) >= 5],
+    ['taso5', 'Ilves', 'Reach level 5', () => levelOf(S.xp) >= 5],
+    ['valmis', 'A1 valmis!', 'Finish all 9 chapters', () => C.every(c => isDone(c.id))]
+  ];
+  const BADGE_SVG = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 4h20l-4 14H18z" fill="#0a3d91"/><circle cx="24" cy="30" r="14" fill="#f4c430"/><circle cx="24" cy="30" r="9" fill="none" stroke="#13213d" stroke-width="2"/><path d="M24 24l2 4 4 .5-3 3 .8 4-3.8-2-3.8 2 .8-4-3-3 4-.5z" fill="#13213d"/></svg>';
+  function renderBadges() {
+    $('#badges').innerHTML = BADGES.map(b => `<div class="badge ${S.badges.includes(b[0]) ? 'on' : ''}">${BADGE_SVG}<b>${esc(b[1])}</b>${esc(b[2])}</div>`).join('');
+  }
+  function renderHud() {
+    const lv = levelOf(S.xp), name = LEVELS[Math.min(lv, LEVELS.length) - 1];
+    $('#lvlName').textContent = name[0];
+    $('#lvlText').textContent = `Taso ${lv} · ${S.xp} XP`;
+    const from = need(lv), to = need(lv + 1);
+    $('#lvlBar').style.width = ((S.xp - from) / (to - from) * 100) + '%';
+    $('#lvlNext').textContent = `${to - S.xp} XP to level ${lv + 1}`;
+    const st = streak();
+    $('#streak').textContent = `Putki ${st} ${st === 1 ? 'päivä' : 'päivää'}`;
+    const t = S.today.d === today() ? S.today.xp : 0;
+    $('#goalArc').setAttribute('stroke-dasharray', `${Math.min(100, t / DAILY_GOAL * 100)} 100`);
+    $('#goalText').textContent = `${Math.min(t, 999)}/${DAILY_GOAL}`;
+    $('#sound').textContent = S.sound ? 'Ääni päällä' : 'Ääni pois';
+    $('#sound').setAttribute('aria-pressed', String(!!S.sound));
+  }
+  function toast(text) {
+    const el = $('#toast'); el.textContent = text; el.hidden = false;
+    clearTimeout(toast.t); toast.t = setTimeout(() => { el.hidden = true; }, 2600);
+    if (!$('#stage').hidden) return;
+    // outside a game, show the toast in the page body too
+    const tmp = document.createElement('div'); tmp.className = 'toast'; tmp.textContent = text;
+    document.body.appendChild(tmp); setTimeout(() => tmp.remove(), 2600);
+  }
+  function addXP(n) {
+    if (!n) return;
+    const before = levelOf(S.xp), goalBefore = S.today.d === today() ? S.today.xp : 0;
+    S.xp += n;
+    if (S.today.d !== today()) S.today = { d: today(), xp: 0 };
+    S.today.xp += n;
+    markDay();
+    const after = levelOf(S.xp);
+    if (after > before) { const nm = LEVELS[Math.min(after, LEVELS.length) - 1]; toast(`Uusi taso! Level ${after}: ${nm[0]} (${nm[1]})`); sound('level'); }
+    else if (goalBefore < DAILY_GOAL && S.today.xp >= DAILY_GOAL) toast('Päivän tavoite saavutettu! Daily goal reached.');
+    BADGES.forEach(b => { if (!S.badges.includes(b[0]) && b[3]()) { S.badges.push(b[0]); toast(`Uusi merkki: ${b[1]}`); } });
+    save(); renderHud();
+  }
+
+  /* tiny sound effects with Web Audio (no files) */
+  let actx = null;
+  function sound(kind) {
+    if (!S.sound) return;
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      const notes = kind === 'right' ? [660, 880] : kind === 'wrong' ? [220, 180] : [523, 659, 784, 1047];
+      notes.forEach((f, i) => {
+        const o = actx.createOscillator(), g = actx.createGain(), t = actx.currentTime + i * 0.09;
+        o.type = kind === 'wrong' ? 'square' : 'triangle'; o.frequency.value = f;
+        g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.12, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.18);
+        o.connect(g).connect(actx.destination); o.start(t); o.stop(t + 0.2);
+      });
+    } catch (e) { /* audio not available */ }
+  }
+  $('#sound').onclick = () => { S.sound = !S.sound; save(); renderHud(); };
+
+  /* ---------- game stage ---------- */
+  let session = null;
+  const allWords = C.flatMap(c => c.words);
+  const allLines = C.flatMap(c => c.dialogue.map(l => ({ who: l[0], fi: l[1], en: l[2], ch: c.id })));
+  let fiVoice = false, ttsReady = false;
+  ttsP.then(t => { ttsReady = !!t; });
+  function checkVoices() { try { fiVoice = speechSynthesis.getVoices().some(v => /^fi/i.test(v.lang)); } catch (e) { fiVoice = false; } }
+  checkVoices();
+  try { speechSynthesis.onvoiceschanged = checkVoices; } catch (e) { /* ignore */ }
+
+  function dailyPool() {
+    const reached = C.filter(c => pct(c.id) > 0 || c.id === 1).map(c => c.id);
+    const words = C.filter(c => reached.includes(c.id)).flatMap(c => c.words);
+    const t = today();
+    const due = words.filter(w => { const v = S.vocab[w[0]]; return !v || v.due <= t; });
+    const rest = words.filter(w => !due.includes(w));
+    return due.sort(() => Math.random() - 0.5).concat(rest.sort(() => Math.random() - 0.5));
+  }
+
+  function play(kind, chapter) {
+    const id = Symbol('game');
+    session = { id, xp: 0, combo: 0, quitFns: [] };
+    const ctx = {
+      body: $('#sBody'), ch: chapter, allWords, allLines, quit: false,
+      pool: chapter ? chapter.words : dailyPool(),
+      say: (text, who) => say([{ text, voice: VOICES[who] }]),
+      canHear: () => ttsReady || fiVoice,
+      progress: f => { $('#sProg').style.width = Math.round(f * 100) + '%'; },
+      hearts: n => { $('#sHearts').textContent = '♥'.repeat(Math.max(0, n)) + '♡'.repeat(Math.max(0, 3 - n)); },
+      right: x => {
+        if (session.id !== id) return;
+        session.combo++;
+        const mult = session.combo >= 5 ? 3 : session.combo >= 3 ? 2 : 1;
+        ctx.gain(x * mult, mult > 1 ? `Combo ×${mult}` : '');
+        sound('right');
+      },
+      wrong: () => { if (session.id !== id) return; session.combo = 0; sound('wrong'); },
+      gain: (x, label) => {
+        if (session.id !== id) return;
+        session.xp += x; $('#sXP').textContent = session.xp + ' XP';
+        const p = document.createElement('div'); p.className = 'pop'; p.textContent = `+${x} XP${label ? ' · ' + label : ''}`;
+        $('#stage').appendChild(p); setTimeout(() => p.remove(), 1000);
+      },
+      review: (w, ok) => {
+        const v = S.vocab[w[0]] || { box: 0 };
+        v.box = ok ? Math.min(6, v.box + 1) : 0; v.due = addDays(today(), ok ? INTERVAL[v.box] : 0); S.vocab[w[0]] = v;
+      },
+      onQuit: fn => session.quitFns.push(fn),
+      end: r => {
+        if (session.id !== id) return;
+        if (r.stars === 3) ctx.gain(20, 'Perfect');
+        const key = chapter ? chapter.id : 'daily';
+        S.games[key] = S.games[key] || {};
+        if (chapter) S.games[key][kind] = Math.max(S.games[key][kind] || 0, r.stars);
+        if (r.mission) S.games[key].mission = Math.max(S.games[key].mission || 0, r.stars);
+        if (r.daily && S.dailyDone !== today()) { S.dailyDone = today(); S.dailyCount = (S.dailyCount || 0) + 1; }
+        const earned = session.xp;
+        addXP(earned);
+        sound(r.stars >= 2 ? 'level' : 'wrong');
+        ctx.body.innerHTML = `<div class="result"><div class="big3">${'★'.repeat(r.stars)}${'☆'.repeat(3 - r.stars)}</div>
+          <h2>${esc(r.title)}</h2><p>${esc(r.text)}</p><p class="xp">+${earned} XP</p>
+          <div class="row" style="justify-content:center;margin-top:16px"><button id="again">Pelaa uudelleen</button><button class="pri" id="done">Valmis</button></div></div>`;
+        $('#again').onclick = () => play(kind, chapter);
+        $('#done').onclick = closeStage;
+      }
+    };
+    $('#sProg').style.width = '0'; $('#sHearts').textContent = ''; $('#sXP').textContent = '0 XP';
+    $('#stage').hidden = false; document.body.style.overflow = 'hidden';
+    session.ctx = ctx;
+    const g = kind === 'daily' ? window.PT_GAMES.daily : window.PT_GAMES.list.find(x => x.id === kind).run;
+    if (!chapter && ctx.pool.length < 4) { ctx.body.innerHTML = '<p>Open chapter 1 first, then come back for the daily challenge.</p>'; return; }
+    g(ctx);
+  }
+  function closeStage() {
+    if (session) { session.quitFns.forEach(f => f()); if (session.ctx) session.ctx.quit = true; session.id = null; }
+    $('#stage').hidden = true; document.body.style.overflow = '';
+    try { speechSynthesis.cancel(); } catch (e) { /* ignore */ }
+    save(); renderMap(); if (/^#k\d$/.test(location.hash)) renderChapter(ch.id);
+  }
+  $('#quit').onclick = closeStage;
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#stage').hidden) closeStage(); });
+  $('#games').addEventListener('click', e => { const b = e.target.closest('[data-game]'); if (b) play(b.dataset.game, ch); });
+  $('#dailyBtn').onclick = () => play('daily', null);
+
   /* ---------- AI tutor (optional) ---------- */
   const aiP = use('sample');
   aiP.then(ai => { if (!ai) { $('#more').hidden = true; $('#send').disabled = true; $('#chatSt').textContent = 'The AI tutor is available when this page is opened on claude.ai.'; } });
@@ -101,7 +269,9 @@
     const doneCount = C.filter(c => isDone(c.id)).length;
     const current = (C.find(c => !isDone(c.id)) || C[C.length - 1]).id;
     $('#progText').textContent = `${doneCount} of ${C.length} chapters done · ${S.days.length} study days`;
-    $('#progBar').style.width = (doneCount / C.length * 100) + '%';
+    renderHud(); renderBadges();
+    const dueN = dailyPool().length;
+    $('#dailyText').textContent = S.dailyDone === today() ? 'Done for today! Come back tomorrow for a new challenge (+40 XP).' : `10 quick questions from words you have met (${dueN} ready). Daily review is what makes words stay. +40 XP`;
     $('#map').innerHTML = `<i class="fill" style="width:${Math.max(0, current - 1) / (C.length - 1) * 89}%"></i>` +
       C.map(c => `<a class="stop ${isDone(c.id) ? 'done' : ''} ${c.id === current ? 'now' : ''}" href="#k${c.id}"><b>${c.id}</b><span>${esc(c.en)}</span></a>`).join('');
     const nc = C.find(c => c.id === current);
@@ -133,6 +303,8 @@
     $('#moreBox').innerHTML = '';
     $('#speak').innerHTML = ch.speak.map((s, i) => `<div class="row" style="padding:6px 0"><button class="sm" data-sp="${i}" aria-label="Listen">▶</button><span style="font-size:18px">${esc(s)}</span></div>`).join('');
     $('#spoke').checked = !!st.spoke;
+    const g = S.games[ch.id] || {};
+    $('#games').innerHTML = window.PT_GAMES.list.map(x => `<button data-game="${x.id}"><b>${esc(x.fi)}</b><span>${esc(x.en)}</span><span class="stars" aria-label="${g[x.id] || 0} of 3 stars">${'★'.repeat(g[x.id] || 0)}${'☆'.repeat(3 - (g[x.id] || 0))}</span></button>`).join('');
     $('#cardsLink').onclick = () => { $('#deck').value = String(ch.id); };
     $('#prevCh').hidden = ch.id === 1; $('#prevCh').href = '#k' + (ch.id - 1);
     $('#nextCh').hidden = ch.id === C.length; $('#nextCh').href = '#k' + (ch.id + 1);
@@ -170,15 +342,16 @@
   });
   $('#playAll').onclick = () => {
     say(ch.dialogue.map(l => ({ text: l[1], voice: VOICES[l[0]] })));
+    if (!chState(ch.id).heard) addXP(10);
     chState(ch.id).heard = true; markDay(); save(); renderMap();
   };
   $('#toggleEn').onclick = () => { showEn = !showEn; renderChapter(ch.id); };
   $('#words').addEventListener('click', e => { const b = e.target.closest('[data-word]'); if (b) say(ch.words[b.dataset.word][0]); });
   $('#speak').addEventListener('click', e => { const b = e.target.closest('[data-sp]'); if (b) say(ch.speak[b.dataset.sp].replace(/….*$/, '').replace(/\(.*?\)/g, '')); });
-  $('#spoke').onchange = e => { chState(ch.id).spoke = e.target.checked; markDay(); save(); renderMap(); };
+  $('#spoke').onchange = e => { if (e.target.checked && !chState(ch.id).spoke) addXP(15); chState(ch.id).spoke = e.target.checked; markDay(); save(); renderMap(); };
   $('#check').onclick = () => {
     const n = ch.exercises.length, right = checkExercises(ch.exercises, 'e'), st = chState(ch.id);
-    st.best = Math.max(st.best, right / n); markDay(); save(); renderMap();
+    st.best = Math.max(st.best, right / n); addXP(right * 5); markDay(); save(); renderMap();
     const good = right / n >= 0.7;
     $('#exRes').innerHTML = `<div class="row" style="margin-top:10px"><span class="score ${good ? 'good' : ''}">${right}/${n}</span><span>${good ? 'Hienoa! (Great!) You passed this part.' : 'Look at the red answers, then press Try again.'}</span></div>`;
   };
@@ -237,6 +410,7 @@ Return ONLY JSON: {"exercises":[{"q":"...","answer":"the gap word","why":"very s
     s.box = knew ? Math.min(6, s.box + 1) : 0;
     s.due = addDays(today(), knew ? INTERVAL[s.box] : 0);
     S.vocab[card[0]] = s;
+    if (knew) addXP(5);
     queue.shift(); if (!knew) queue.push(card);
     card = queue[0] || null; flipped = false; markDay(); save(); drawCard();
     $('#due').textContent = `${queue.length} cards to practise now`;
@@ -304,4 +478,9 @@ Tutor:`, false);
   function renderAll() { renderMap(); renderChat(); route(); }
   renderAll();
   initStore();
+
+  /* installable app (PWA) when hosted as a normal website; ignored inside a sandboxed frame */
+  if ('serviceWorker' in navigator && window.top === window && location.protocol === 'https:') {
+    navigator.serviceWorker.register('sw.js').catch(() => { /* not allowed here */ });
+  }
 })();
