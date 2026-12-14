@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PuhuTansin A1</title>
+<meta name="claude:search" content="A complete beginner's Finnish course in nine chapters, from greetings to the first day at work, following the order of a typical A1 coursebook. Each chapter has a dialogue you can listen to, a word list with flashcards, grammar explained in simple English and self-checking exercises, plus an optional AI tutor. Looks like a squared school notebook with a route map of chapters under a deep blue band, and keeps progress between visits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning, gentle and encouraging for a first-time learner
+   IDEA a squared school notebook with a route of nine stops, like a train line to Finland
+   PICTURE the course map: nine chapter stations on one bold line, filled as she finishes them
+   COLOUR flag blue band, white squared paper, birch yellow for done, red pen for corrections
+   TYPE Archivo 800 + Inter, Caveat for teacher marks
+   LAYOUT blue band with title and progress; map; one 860px column for each chapter; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1430);--grid:light-dark(#e3ecfa,#16224a);--ink:light-dark(#13213d,#e8eefc);--mut:light-dark(#55627f,#9fb0d4);--blue:light-dark(#0a3d91,#0a2a6b);--blue2:light-dark(#0a3d91,#8fb3ff);--red:light-dark(#d01f2a,#ff7a7a);--yel:#f4c430;--card:light-dark(#ffffff,#121c40);--line:light-dark(#c8d5ec,#2a3a6b);--soft:light-dark(#f1f5fd,#17224a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,6vw,48px);font-weight:800}
+h2{font-size:clamp(26px,4.5vw,36px);font-weight:800}
+h3{font-size:20px;font-weight:800;margin:0 0 6px}
+p{margin:.4em 0}
+.top{background:var(--blue);color:#fff;padding:20px max(4vw,16px) 18px}
+.tin{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between}
+.top .sub{color:#cfdcff;margin:4px 0 0}
+.prog{min-width:220px;flex:0 1 320px}
+.prog .bar{height:12px;background:rgba(255,255,255,.2);border-radius:6px;margin-top:6px;overflow:hidden}
+.prog .bar i{display:block;height:100%;background:var(--yel);border-radius:6px;transition:width .5s}
+.prog span{font-size:14px;color:#dbe6ff}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--blue2);display:flex;overflow-x:auto;padding:0 max(4vw,10px)}
+nav a{flex:none;padding:12px 14px 10px;color:var(--mut);text-decoration:none;font-weight:600;border-bottom:3px solid transparent;line-height:1.15}
+nav a small{display:block;font-weight:400;font-size:12px}
+nav a[aria-current]{color:var(--ink);border-color:var(--red)}
+main{max-width:900px;margin:0 auto;padding:18px max(3vw,14px) 60px}
+section[hidden]{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.mut{color:var(--mut);font-size:14px}
+button,select,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600}
+button:hover{border-color:var(--blue2)}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+button.sm{min-height:36px;padding:4px 10px;font-size:14px}
+button:disabled{opacity:.5;cursor:default}
+input,select,textarea{font-size:16px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:9px 10px;min-height:44px}
+textarea{width:100%;resize:vertical}
+.map{position:relative;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;padding:26px 0 8px}
+.map::before{content:"";position:absolute;left:5.5%;right:5.5%;top:47px;height:8px;border-radius:4px;background:var(--line)}
+.map .fill{position:absolute;left:5.5%;top:47px;height:8px;border-radius:4px;background:var(--yel);transition:width .5s}
+.stop{position:relative;text-align:center;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:6px}
+.stop b{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:4px solid var(--blue2);font:800 20px Archivo,sans-serif;position:relative;z-index:1}
+.stop.done b{background:var(--yel);border-color:var(--yel);color:#13213d}
+.stop.now b{border-color:var(--red);box-shadow:0 0 0 5px color-mix(in srgb,var(--red) 22%,transparent)}
+.stop span{font-size:13px;line-height:1.2}
+.next{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
+.chaps{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.chaps a{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.chaps a:hover{border-color:var(--blue2)}
+.chaps .t{font-weight:700}
+.chaps .meter{height:6px;background:var(--soft);border-radius:3px;margin-top:8px;overflow:hidden}
+.chaps .meter i{display:block;height:100%;background:var(--yel)}
+.jump{display:flex;gap:6px;overflow-x:auto;position:sticky;top:58px;z-index:4;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line)}
+.jump a{flex:none;padding:6px 12px;border-radius:16px;background:var(--soft);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+.line{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:10px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--line)}
+.line .who{font-weight:700;color:var(--blue2)}
+.line .en{color:var(--mut);font-size:15px}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px 16px}
+.words button{display:flex;justify-content:space-between;gap:8px;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;font-weight:600;padding:8px 2px}
+.words button span{font-weight:400;color:var(--mut)}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;white-space:nowrap}
+.scroll{overflow-x:auto}
+.ex{padding:10px 0;border-bottom:1px solid var(--line)}
+.ex label{display:inline-flex;gap:6px;align-items:center;margin:4px 12px 4px 0;min-height:36px;cursor:pointer}
+.ex input[type=text]{width:min(100%,240px)}
+.ex input[type=radio]{min-height:0;width:18px;height:18px}
+.pen{font-family:Caveat,cursive;font-size:22px;color:var(--red)}
+.ok{font-family:Caveat,cursive;font-size:22px;color:#b8860b}
+.score{font:800 44px Archivo,sans-serif;color:var(--red)}
+.score.good{color:#c99700}
+.fc{min-height:220px;display:grid;place-items:center;text-align:center;font:800 clamp(28px,6vw,44px)/1.1 Archivo,sans-serif;padding:20px;border:2px solid var(--blue2);border-radius:14px;background:var(--card);cursor:pointer}
+.fc small{display:block;font:500 20px Inter,sans-serif;color:var(--mut);margin-top:12px}
+#log{display:flex;flex-direction:column;gap:10px}
+.msg{max-width:min(88%,620px)}
+.msg.me{align-self:flex-end}
+.bub{padding:10px 14px;border-radius:14px;background:var(--soft);white-space:pre-wrap}
+.me .bub{background:var(--blue);color:#fff}
+.st{font-size:14px;color:var(--mut);min-height:1.4em}
+.st.err{color:var(--red)}
+@media(max-width:640px){.map{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.map::before,.map .fill{display:none}.line{grid-template-columns:minmax(0,1fr) auto}.line .who{grid-column:1/-1;margin-bottom:-6px}.next{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.prog .bar i,.map .fill{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="tin">
+  <div><h1>PuhuTansin A1</h1><p class="sub">Suomea alusta: Finnish from the very first word, in nine chapters.</p></div>
+  <div class="prog"><span id="progText">0 of 9 chapters done</span><div class="bar"><i id="progBar" style="width:0"></i></div></div>
+</div></header>
+<nav>
+  <a href="#kartta">Kartta<small>Course map</small></a>
+  <a href="#k1" id="navChap">Kappale<small>Chapter</small></a>
+  <a href="#sanat">Sanat<small>Flashcards</small></a>
+  <a href="#opettaja">Opettaja<small>Ask the tutor</small></a>
+</nav>
+<main>
+
+<section id="v-kartta">
+  <div class="map" id="map" aria-label="Course map"></div>
+  <div class="card next">
+    <div><h3 id="nextTitle">Start here</h3><p id="nextText" class="mut"></p></div>
+    <a id="nextBtn" href="#k1"><button class="pri" tabindex="-1">Jatka (continue)</button></a>
+  </div>
+  <div class="chaps" id="chaps"></div>
+  <div class="card">
+    <h3>How to study</h3>
+    <p>Plan one chapter every 7–10 days, about 30 minutes a day. In each chapter: listen to the dialogue and read it aloud, learn the words with the flashcards, read the grammar, then do the exercises until you get at least 7 right. Say the speaking sentences out loud every day.</p>
+    <p class="mut">The chapters follow the topic order of common A1 coursebooks, so you can use this next to a book. All texts and exercises here are original.</p>
+  </div>
+  <p class="st" id="store"></p>
+</section>
+
+<section id="v-kappale" hidden>
+  <p class="mut" id="chNum"></p>
+  <h2 id="chTitle"></h2>
+  <p id="chTopics" class="mut"></p>
+  <div class="jump">
+    <a href="#k1" data-sec="dlg">Dialogi</a><a href="#k1" data-sec="wrd">Sanat</a><a href="#k1" data-sec="gr">Kielioppi</a><a href="#k1" data-sec="exs">Harjoitukset</a><a href="#k1" data-sec="spk">Puhu</a>
+  </div>
+  <div class="card" id="dlg">
+    <div class="row" style="justify-content:space-between"><h3>Dialogi</h3><div class="row"><button class="sm" id="playAll">Kuuntele kaikki</button><button class="sm" id="toggleEn">Hide English</button></div></div>
+    <div id="lines"></div>
+  </div>
+  <div class="card" id="wrd">
+    <div class="row" style="justify-content:space-between"><h3>Sanat</h3><a href="#sanat" id="cardsLink"><button class="sm" tabindex="-1">Practise as flashcards</button></a></div>
+    <p class="mut">Tap a word to hear it.</p>
+    <div class="words" id="words"></div>
+  </div>
+  <div class="card" id="gr"><h3>Kielioppi</h3><div id="grammar"></div></div>
+  <div class="card" id="exs">
+    <h3>Harjoitukset</h3>
+    <div id="exList"></div>
+    <div class="row" style="margin-top:10px"><button class="pri" id="check">Tarkista (check)</button><button id="retry">Try again</button><button id="more">More exercises from the tutor</button></div>
+    <div id="exRes"></div>
+    <div id="moreBox"></div>
+  </div>
+  <div class="card" id="spk">
+    <h3>Puhu ääneen (say it out loud)</h3>
+    <p class="mut">Finish each sentence about yourself and say it three times. Tap to hear the start.</p>
+    <div id="speak"></div>
+    <label class="row" style="margin-top:10px"><input type="checkbox" id="spoke" style="min-height:0;width:22px;height:22px"> I said all the sentences out loud</label>
+  </div>
+  <div class="row" style="justify-content:space-between">
+    <a id="prevCh" href="#k1"><button tabindex="-1">‹ Edellinen</button></a>
+    <a id="nextCh" href="#k2"><button class="pri" tabindex="-1">Seuraava kappale ›</button></a>
+  </div>
+</section>
+
+<section id="v-sanat" hidden>
+  <div class="row" style="justify-content:space-between">
+    <select id="deck" aria-label="Word list"></select>
+    <label class="mut"><input type="checkbox" id="rev" style="min-height:0"> Show English first</label>
+  </div>
+  <p class="mut" id="due"></p>
+  <div class="fc" id="card" tabindex="0" role="button"></div>
+  <div class="row" style="margin-top:10px;justify-content:center"><button id="hear">Kuuntele</button><button id="no">Not yet</button><button class="pri" id="yes">Osasin (I knew it)</button></div>
+</section>
+
+<section id="v-opettaja" hidden>
+  <h2>Opettaja</h2>
+  <p class="mut">Ask anything about Finnish in English, or practise a tiny conversation. The tutor answers simply and slowly, for a beginner.</p>
+  <div class="card"><div id="log"></div></div>
+  <p class="st" id="chatSt"></p>
+  <div class="row"><textarea id="msg" rows="2" placeholder="e.g. Why is it 'kahvia' and not 'kahvi'?" style="flex:1 1 240px"></textarea><button class="pri" id="send">Lähetä</button></div>
+  <div class="row" style="margin-top:8px"><button class="sm" id="clear">New conversation</button></div>
+</section>
+</main>
+<script src="course.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

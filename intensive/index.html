@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PuhuTansin</title>
+<meta name="claude:search" content="An AI Finnish teacher with a 12-week intensive programme from beginner-intermediate towards C1, built around the YKI language test. Chat in Finnish with red-pen corrections and English explanations, do YKI-style speaking, writing, reading and listening tasks with scored feedback, grammar mini-lessons, vocabulary flashcards and a level check. Looks like a squared school notebook under a deep blue band, with progress saved between visits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning, warm and quick between rides
+   IDEA a Finnish ruutuvihko notebook marked by the teacher's red pen
+   PICTURE the live lesson on squared paper; the blue band carries exam countdown and six-step skill meters
+   COLOUR flag blue band, white squared paper, red pen for corrections, birch yellow for good marks
+   TYPE Archivo 800 + Inter, Caveat for the teacher's pen
+   LAYOUT blue band (title, dates, meters), sticky tabs, one 860px column; phone stacks the same */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1430);--grid:light-dark(#e3ecfa,#16224a);--ink:light-dark(#13213d,#e8eefc);--mut:light-dark(#55627f,#9fb0d4);--blue:light-dark(#0a3d91,#0a2a6b);--blue2:light-dark(#0a3d91,#8fb3ff);--red:light-dark(#d01f2a,#ff7a7a);--yel:#f4c430;--card:light-dark(#ffffff,#121c40);--line:light-dark(#c8d5ec,#2a3a6b);--soft:light-dark(#f1f5fd,#17224a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,6vw,50px);font-weight:800}
+h2{font-size:26px;font-weight:800;margin-bottom:6px}
+h3{font-size:18px;font-weight:600}
+p{margin:.4em 0}
+.top{background:var(--blue);color:#fff;padding:22px max(4vw,16px) 18px}
+.tin{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:end}
+.top .sub{color:#cfdcff;margin:4px 0 0}
+.dates{display:flex;gap:10px;flex-wrap:wrap}
+.tk{background:#fff;color:#0a3d91;border-radius:8px;padding:8px 12px;min-width:150px;border-left:6px solid var(--yel)}
+.tk b{font:800 24px Archivo,sans-serif;display:block;white-space:nowrap}
+.tk span{font-size:13px;color:#3d4d72;display:block}
+.meters{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 18px}
+.mt{font-size:13px;color:#dbe6ff}
+.mt .bar{height:10px;background:rgba(255,255,255,.18);border-radius:5px;position:relative;margin-top:4px}
+.mt .bar i{position:absolute;inset:0 auto 0 0;background:var(--yel);border-radius:5px;transition:width .5s}
+.mt .bar u{position:absolute;top:-3px;bottom:-3px;width:2px;background:#fff}
+.mt .v{float:right;font-weight:600;color:#fff}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--blue2);display:flex;overflow-x:auto;padding:0 max(4vw,10px)}
+nav a{flex:none;padding:12px 14px 10px;color:var(--mut);text-decoration:none;font-weight:600;border-bottom:3px solid transparent;line-height:1.15}
+nav a small{display:block;font-weight:400;font-size:12px}
+nav a[aria-current]{color:var(--ink);border-color:var(--red)}
+main{max-width:900px;margin:0 auto;padding:18px max(3vw,14px) 60px}
+section[hidden]{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button,select,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600}
+button:hover{border-color:var(--blue2)}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+button.sm{min-height:34px;padding:4px 10px;font-size:14px}
+button:disabled{opacity:.5;cursor:default}
+select,input,textarea{font-size:16px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:9px 10px;min-height:44px}
+textarea{width:100%;resize:vertical}
+label.f{display:block;font-size:14px;color:var(--mut);margin-bottom:4px}
+.mut{color:var(--mut);font-size:14px}
+.pen{font-family:Caveat,cursive;color:var(--red);font-size:22px;line-height:1.2}
+.pen s{opacity:.75}
+.pen .why{font-family:Inter,sans-serif;font-size:14px;color:var(--mut);display:block;margin:0 0 6px}
+#log{display:flex;flex-direction:column;gap:10px;min-height:220px}
+.msg{max-width:min(86%,620px)}
+.msg.me{align-self:flex-end;text-align:right}
+.bub{display:inline-block;text-align:left;padding:10px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.me .bub{background:var(--blue);color:#fff;border-color:var(--blue)}
+.bub .en{color:var(--mut);font-size:15px;border-top:1px dashed var(--line);padding-top:4px}
+.tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip{min-height:34px;padding:4px 10px;font-size:14px;border-radius:17px;background:var(--soft)}
+.chip.on{background:var(--yel);color:#13213d;border-color:var(--yel)}
+.ok{font-family:Caveat,cursive;color:#b8860b;font-size:22px}
+.compose{position:sticky;bottom:0;background:var(--bg);padding:10px 0;border-top:1px solid var(--line);margin-top:10px}
+.compose .row textarea{flex:1 1 220px;min-height:52px}
+.mic[data-on]{background:var(--red);color:#fff;border-color:var(--red)}
+.st{font-size:14px;color:var(--mut);min-height:1.4em}
+.st.err{color:var(--red)}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.skills button{text-align:left;min-height:64px;line-height:1.2}
+.skills button small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.skills button[aria-pressed=true]{border:2px solid var(--red)}
+.score{display:flex;gap:14px;align-items:center}
+.score b{font:800 56px/1 Archivo,sans-serif;color:var(--red)}
+.score b.good{color:#c99700}
+.text{white-space:pre-wrap;background:var(--soft);padding:12px 14px;border-radius:8px}
+.q{margin:12px 0}
+.q label{display:flex;gap:8px;align-items:flex-start;padding:6px 8px;border-radius:6px;cursor:pointer;min-height:40px}
+.q label:hover{background:var(--soft)}
+.q input{min-height:auto;margin-top:5px}
+.q .r{color:var(--red);font-size:14px}
+.q .g{color:#b8860b}
+.fc{min-height:220px;display:grid;place-items:center;text-align:center;font:800 clamp(28px,6vw,44px)/1.1 Archivo,sans-serif;padding:20px;border:2px solid var(--blue2);border-radius:14px;background:var(--card);cursor:pointer}
+.fc small{display:block;font:500 20px Inter,sans-serif;color:var(--mut);margin-top:12px}
+.week{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;margin:10px 0}
+.week i{height:26px;border-radius:4px;background:var(--soft);border:1px solid var(--line);font:600 11px Inter;display:grid;place-items:center;font-style:normal;color:var(--mut)}
+.week i.d{background:var(--yel);color:#13213d;border-color:var(--yel)}
+.week i.n{outline:2px solid var(--red)}
+.tasks{list-style:none;padding:0;margin:8px 0}
+.tasks li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.tasks li .tl{flex:1}
+.tasks li.done .tl{text-decoration:line-through;color:var(--mut)}
+.tasks input[type=checkbox]{width:24px;height:24px;min-height:0}
+.days{display:grid;grid-template-rows:repeat(7,14px);grid-auto-flow:column;grid-auto-columns:14px;gap:3px}
+.days i{background:var(--soft);border:1px solid var(--line);border-radius:3px}
+.days i.on{background:var(--yel);border-color:var(--yel)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+td.n{text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}
+details summary{cursor:pointer;font-weight:600;min-height:32px}
+.ex input{width:min(100%,260px)}
+@media(max-width:700px){.tin{grid-template-columns:minmax(0,1fr)}.meters{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.week{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.mt .bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="tin">
+ <div><h1>PuhuTansin</h1><p class="sub">Sinun suomen opettajasi. 12 viikon intensiivi: B1 ensin, sitten kohti C1.</p></div>
+ <div class="dates">
+  <div class="tk"><span>Kirjoittaminen + kuullun ymm.</span><b id="d1">12.5.2027</b><span id="c1"></span></div>
+  <div class="tk"><span>Puhuminen + luetun ymm.</span><b id="d2">2.6.2027</b><span id="c2"></span></div>
+ </div>
+ <div class="meters" id="meters"></div>
+</div></header>
+<nav id="nav">
+ <a href="#ohjelma">Ohjelma<small>Daily plan</small></a>
+ <a href="#puhu">Puhu<small>Chat</small></a>
+ <a href="#yki">YKI<small>Exam tasks</small></a>
+ <a href="#sanat">Sanat<small>Words</small></a>
+ <a href="#taso">Taso<small>Level check</small></a>
+ <a href="#edistys">Edistys<small>Progress</small></a>
+</nav>
+<main>
+<p class="st" id="noai" hidden>The AI teacher can't be reached in this view. Words, the plan and the level quiz still work; open the page on claude.ai for chat and grading.</p>
+
+<section id="v-ohjelma">
+ <div class="row" style="justify-content:space-between"><h2 id="dayTitle">Päivä 1</h2><div class="row"><button class="sm" id="prevDay" aria-label="Previous day">‹ Edellinen</button><button class="sm" id="nextDay" aria-label="Next day">Seuraava ›</button></div></div>
+ <p id="phase" class="mut"></p>
+ <div class="week" id="weeks"></div>
+ <div class="card">
+  <h3 id="focus"></h3>
+  <p class="mut">About 60–90 minutes a day, in short blocks you can fit between rides. Tick each block when done.</p>
+  <ul class="tasks" id="tasks"></ul>
+ </div>
+ <div class="card" id="lessonBox">
+  <div class="row" style="justify-content:space-between"><h3>Kielioppi: viikon aihe</h3><button class="pri" id="lessonBtn">Avaa oppitunti</button></div>
+  <div id="lesson"><p class="mut">A short grammar lesson on this week's topic with 6 practice sentences, written by your teacher when you open it.</p></div>
+ </div>
+ <p class="mut">Honest note: going from about A2 to C1 normally takes well over a year of study. This plan pushes hard: B1 (YKI level 3) is the milestone for your May and June exams, and the last four weeks train B2 skills on the road to C1.</p>
+</section>
+
+<section id="v-puhu" hidden>
+ <div class="row" style="justify-content:space-between">
+  <div><label class="f" for="scn">Tilanne (situation)</label><select id="scn"></select></div>
+  <div class="row"><label class="mut"><input type="checkbox" id="auto" style="min-height:0"> Lue vastaukset ääneen</label><button class="sm" id="reset">Uusi keskustelu</button></div>
+ </div>
+ <div class="card"><div id="log"></div></div>
+ <div class="compose">
+  <p class="st" id="chatSt"></p>
+  <div class="row"><textarea id="msg" placeholder="Kirjoita suomeksi… (English is fine if you are stuck)" rows="2"></textarea><button class="mic" id="mic1" hidden aria-label="Speak">Puhu</button><button class="pri" id="send">Lähetä</button></div>
+ </div>
+</section>
+
+<section id="v-yki" hidden>
+ <h2>YKI-harjoitus</h2>
+ <p class="mut">Pick a skill and a topic. Your teacher writes a task in YKI style and grades it on the YKI 1–6 scale (3 = B1, 5 = C1).</p>
+ <div class="skills" id="skills"></div>
+ <div class="row" style="margin-top:10px">
+  <div><label class="f" for="topic">Aihe (topic)</label><select id="topic"></select></div>
+  <div><label class="f" for="tgt">Tavoite (aim)</label><select id="tgt"><option value="B1">B1 · keskitaso</option><option value="B2">B2</option><option value="C1">C1 · ylin taso</option></select></div>
+  <button class="pri" id="newTask" style="align-self:flex-end">Uusi tehtävä</button>
+ </div>
+ <p class="st" id="ykiSt"></p>
+ <div id="task"></div>
+</section>
+
+<section id="v-sanat" hidden>
+ <div class="row" style="justify-content:space-between">
+  <div><label class="f" for="deck">Sanasto</label><select id="deck"></select></div>
+  <label class="mut"><input type="checkbox" id="rev" style="min-height:0"> Show English first</label>
+ </div>
+ <p class="mut" id="due"></p>
+ <div class="fc" id="card" tabindex="0" role="button"></div>
+ <div class="row" style="margin-top:10px;justify-content:center"><button id="hear">Kuuntele</button><button id="no">Vielä harjoittelen</button><button class="pri" id="yes">Osasin</button></div>
+ <details class="card"><summary>Lisää oma sana (add your own word)</summary>
+  <div class="row" style="margin-top:8px"><input id="nfi" placeholder="suomeksi"><input id="nen" placeholder="in English"><button id="addw">Lisää</button></div>
+  <div id="mine" class="tools"></div>
+ </details>
+</section>
+
+<section id="v-taso" hidden>
+ <h2>Tasotesti</h2>
+ <p class="mut">12 quick questions from A1 to B2, then an optional short writing sample your teacher rates. It gives a rough estimate, not an official level.</p>
+ <form id="lvl"></form>
+ <button class="pri" id="lvlBtn">Katso tulos</button>
+ <div id="lvlRes"></div>
+</section>
+
+<section id="v-edistys" hidden>
+ <h2>Edistys</h2>
+ <div class="card"><h3>Harjoituspäivät (last 12 weeks)</h3><div class="days" id="days" style="margin-top:8px"></div><p class="mut" id="streak"></p></div>
+ <div class="card"><h3>Viimeisimmät tulokset</h3><div class="scroll"><table><thead><tr><th>Päivä</th><th>Taito</th><th>Aihe</th><th>Taso</th></tr></thead><tbody id="hist"></tbody></table></div></div>
+ <div class="card"><h3>Minusta (about me)</h3><p class="mut">Your teacher reads this to make tasks fit your life.</p><textarea id="prof" rows="3"></textarea>
+  <div class="row" style="margin-top:8px"><label class="f" for="start" style="margin:0">Programme start day</label><input type="date" id="start"></div></div>
+ <p class="st" id="store"></p>
+ <button id="wipe">Nollaa kaikki tiedot</button>
+</section>
+</main>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>fmt(new Date());
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const addD=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return fmt(d)};
+const diff=(a,b)=>Math.round((pd(b)-pd(a))/864e5);
+const use=n=>window.claude&&window.claude.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
+const CEFR=['','A1','A2','B1','B2','C1','C2'];
+const SK={speak:'Puhuminen',write:'Kirjoittaminen',read:'Luetun ymmärtäminen',listen:'Kuullun ymmärtäminen'};
+const SKEN={speak:'Speaking',write:'Writing',read:'Reading',listen:'Listening'};
+
+/* ---------- state & storage ---------- */
+const DEF=()=>({v:1,level:'',profile:'Adult learner living in Finland, practising in short breaks during the work day. Preparing for the YKI test.',start:today(),history:[],vocab:{},custom:[],days:[],chat:[],scn:'vapaa',done:{},auto:false});
+const LS='puhutansin-v1';
+let S=DEF();
+try{const t=localStorage.getItem(LS);if(t)S=Object.assign(DEF(),JSON.parse(t))}catch(e){}
+let ref=null,dbOk=false,saveT=null,saving=false,again=false;
+const setStore=t=>{$('#store').textContent=t};
+function save(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}if(!dbOk)return;clearTimeout(saveT);saveT=setTimeout(flush,1200)}
+async function flush(){if(saving){again=true;return}saving=true;try{await ref.set(JSON.parse(JSON.stringify(S)));setStore('Progress saved to your account.')}catch(e){setStore('Could not save online just now. Kept on this device.')}saving=false;if(again){again=false;flush()}}
+async function initStore(){
+ setStore('Connecting to your saved progress…');
+ const [db,u]=await Promise.all([use('db'),use('user')]);
+ if(!db||!u){setStore('Progress is saved on this device only.');return}
+ try{
+  const id=await u.id();
+  ref=db.collection('data/users/'+id).doc('progress');
+  let tm;const snap=await Promise.race([ref.get(),new Promise((_,r)=>{tm=setTimeout(()=>r(new Error('timeout')),10000)})]);clearTimeout(tm);
+  if(snap.exists){S=Object.assign(DEF(),JSON.parse(JSON.stringify(snap.data())));dbOk=true;setStore('Progress saved to your account.');renderAll()}
+  else if(snap.metadata&&snap.metadata.fromCache){setStore('Could not reach your saved progress. Using this device for now.')}
+  else{dbOk=true;setStore('Progress saved to your account.');if(S.history.length||S.custom.length||Object.keys(S.vocab).length)flush()}
+ }catch(e){setStore('Could not reach your saved progress. Using this device for now.')}
+}
+const markDay=()=>{const t=today();if(!S.days.includes(t)){S.days.push(t);if(S.days.length>400)S.days.shift()}};
+const record=(k,s,t)=>{S.history.push({d:today(),k,s,t});if(S.history.length>300)S.history.shift();markDay();save();renderMeters();renderProgress();renderPlan()};
+
+/* ---------- AI ---------- */
+const aiP=use('sample');aiP.then(a=>{if(!a)$('#noai').hidden=false});
+const errText=e=>e&&e.code==='rate_limited'?'Your teacher is busy. Try again in a minute.':e&&e.code==='not_granted'?'AI is turned off for this page.':(e&&e.message)||'Something went wrong. Try again.';
+async function ask(prompt,tier){const a=await aiP;if(!a)throw{message:'The AI teacher is not available here.'};const r=await a(prompt,{cache:false,modelTier:tier||'default'});const t=r.text||'';const i=t.indexOf('{'),j=t.lastIndexOf('}');if(i<0||j<i)throw{message:'Could not read the teacher\'s answer. Try again.'};return JSON.parse(t.slice(i,j+1))}
+const who=()=>`About the learner: ${S.profile} Estimated level: ${S.level||'about A2 (not yet checked)'}. Goals: pass YKI intermediate level 3 (B1) in all four parts in May-June 2027, and keep pushing towards C1 on a 12-week intensive programme.`;
+
+/* ---------- voice ---------- */
+const ttsP=use('tts');let D=null,dT=null,dOn=false;
+function webSay(text){try{const u=new SpeechSynthesisUtterance(text);u.lang='fi-FI';u.rate=.9;const v=speechSynthesis.getVoices().find(v=>/^fi/i.test(v.lang));if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+async function say(x){const t=await ttsP;const lines=Array.isArray(x)?x:[{text:x}];try{if(!t)throw 0;await t.speak(lines.map(l=>({text:l.text,voice:l.voice,language:'fi'})),{rate:.9})}catch(e){if(e&&(e.code==='viewer_stopped'))return;webSay(lines.map(l=>l.text).join(' '))}}
+use('dictation').then(d=>{if(!d)return;D=d;document.querySelectorAll('.mic').forEach(b=>b.hidden=false);
+ d.onFinal(({text})=>{if(dT){dT.value+=(dT.value&&!/\s$/.test(dT.value)?' ':'')+text;dT.dispatchEvent(new Event('input'))}});
+ d.onState(({state})=>{dOn=state==='listening';document.querySelectorAll('.mic').forEach(b=>{if(dOn&&b.dataset.t===dT?.id)b.setAttribute('data-on','');else b.removeAttribute('data-on');b.textContent=dOn&&b.dataset.t===dT?.id?'Lopeta':'Puhu'})})});
+function mic(btn){if(!D)return;if(dOn){D.stop().catch(()=>{});return}dT=document.getElementById(btn.dataset.t);D.start().catch(e=>{if(e&&e.code==='not_granted')document.querySelectorAll('.mic').forEach(b=>b.hidden=true)})}
+$('#mic1').dataset.t='msg';$('#mic1').onclick=e=>mic(e.currentTarget);
+
+/* ---------- 12-week programme ---------- */
+const WEEKS=[
+ ['Verbityypit ja preesens','verb types 1-6 and the present tense, positive and negative'],
+ ['Paikallissijat','location cases: -ssa/-sta/-an and -lla/-lta/-lle, with places in Vantaa and Helsinki'],
+ ['Partitiivi ja objekti','partitive vs total object (genitive/nominative), with numbers and shopping'],
+ ['Imperfekti ja perfekti','past tense and perfect tense, telling what happened at work'],
+ ['Konditionaali','conditional mood (-isi-) and polite requests'],
+ ['Imperatiivi ja rektiot','imperative for giving directions, and verbs that need a certain case (pitää + -sta, auttaa + -maan)'],
+ ['Sivulauseet ja pluskvamperfekti','subordinate clauses (että, koska, vaikka, jos, kun) and the pluperfect'],
+ ['YKI B1 -koeviikko','exam week: mixed revision of weeks 1-7 at B1 level'],
+ ['Passiivi','the passive in present, past, perfect and conditional, used in notices and news'],
+ ['Partisiipit ja lauseenvastikkeet','participles (-va, -nut, -ttava, -ttu) and participial phrases instead of että-clauses'],
+ ['Muodollinen kirjoittaminen','formal register: complaints, opinion texts, linking words and argument structure (B2-C1)'],
+ ['Kirjakieli, puhekieli ja idiomit','written vs spoken Finnish, common idioms, final review and level re-check']];
+const PH=w=>w<4?'Vaihe 1 · Perusta: A2 → B1':w<8?'Vaihe 2 · B1 vahvaksi (YKI taso 3)':'Vaihe 3 · B2, kohti C1';
+const AIM=w=>w<4?'B1':w<8?'B1':'B2';
+// day of week templates (0=day1 of each week)
+const DAYT=[
+ [['lesson','Kielioppi: viikon oppitunti',15],['words','Sanat: kertaa 15 korttia',10],['yki:write','YKI kirjoittaminen: 1 tehtävä',20],['chat','Puhu: 10 min keskustelu',10]],
+ [['words','Sanat: kertaa 15 korttia',10],['yki:listen','YKI kuullun ymmärtäminen: 1 tehtävä',15],['chat:taksi','Puhu: taksissa asiakkaan kanssa',10],['yki:speak','YKI puhuminen: 1 tehtävä',10]],
+ [['lesson','Kielioppi: tee harjoitukset uudelleen',10],['yki:read','YKI luetun ymmärtäminen: 1 tehtävä',15],['words','Sanat: kertaa 15 korttia',10],['chat:virasto','Puhu: Kelan virkailijan kanssa',10]],
+ [['yki:speak','YKI puhuminen: 2 tehtävää',20],['words','Sanat: lisää 5 omaa sanaa',10],['yki:listen','YKI kuullun ymmärtäminen: 1 tehtävä',15],['chat:laakari','Puhu: lääkärissä',10]],
+ [['yki:write','YKI kirjoittaminen: muodollinen viesti',20],['words','Sanat: kertaa 15 korttia',10],['yki:read','YKI luetun ymmärtäminen: 1 tehtävä',15],['chat:naapuri','Puhu: naapurin kanssa',10]],
+ [['yki:speak','Mini-koe: puhuminen',15],['yki:write','Mini-koe: kirjoittaminen',20],['yki:read','Mini-koe: luetun ymmärtäminen',15],['yki:listen','Mini-koe: kuullun ymmärtäminen',15]],
+ [['words','Sanat: kertaa kaikki erääntyneet',15],['chat','Puhu: kerro viikostasi',15]]];
+function dayN(){return Math.min(84,Math.max(1,diff(S.start,today())+1))}
+let viewDay=1;
+function tasksFor(n){return DAYT[(n-1)%7]}
+function isDone(n,i){return !!S.done[n+':'+i]}
+function renderPlan(){
+ const w=Math.floor((viewDay-1)/7),dw=(viewDay-1)%7;
+ $('#dayTitle').textContent=`Päivä ${viewDay}/84 · viikko ${w+1}`+(viewDay===dayN()?' · tänään':'');
+ $('#phase').textContent=PH(w)+'. Aim for this phase: '+AIM(w)+'.';
+ $('#focus').textContent=(dw===6?'Kertauspäivä (light review day). ':'')+'Viikon aihe: '+WEEKS[w][0];
+ $('#weeks').innerHTML=WEEKS.map((x,i)=>{let c=0;for(let d=i*7+1;d<=i*7+7;d++)tasksFor(d).forEach((t,j)=>{if(isDone(d,j))c++});const tot=WEEKS.length&&[0,1,2,3,4,5,6].reduce((a,k)=>a+DAYT[k].length,0);return `<i class="${c>=tot*.7?'d':''} ${i===w?'n':''}" title="Viikko ${i+1}: ${esc(x[0])}">${i+1}</i>`}).join('');
+ $('#tasks').innerHTML=tasksFor(viewDay).map((t,i)=>`<li class="${isDone(viewDay,i)?'done':''}"><input type="checkbox" id="tk${i}" data-i="${i}" ${isDone(viewDay,i)?'checked':''}><label class="tl" for="tk${i}">${esc(t[1])} <span class="mut">· ${t[2]} min</span></label><button class="sm" data-go="${i}">Aloita</button></li>`).join('');
+ $('#prevDay').disabled=viewDay<=1;$('#nextDay').disabled=viewDay>=84;
+}
+$('#tasks').onchange=e=>{const i=e.target.dataset.i;if(i==null)return;const k=viewDay+':'+i;if(e.target.checked)S.done[k]=1;else delete S.done[k];markDay();save();renderPlan()};
+$('#tasks').onclick=e=>{const i=e.target.dataset.go;if(i==null)return;const t=tasksFor(viewDay)[i][0];
+ if(t==='lesson'){$('#lessonBtn').click();$('#lessonBox').scrollIntoView({behavior:'smooth'});return}
+ if(t==='words'){location.hash='sanat';return}
+ if(t.startsWith('chat')){const s=t.split(':')[1];if(s&&s!==S.scn){S.scn=s;S.chat=[];save()}location.hash='puhu';renderChat();return}
+ if(t.startsWith('yki:')){skill=t.split(':')[1];$('#tgt').value=AIM(Math.floor((viewDay-1)/7));renderSkills();location.hash='yki';newTask()}};
+$('#prevDay').onclick=()=>{viewDay--;renderPlan();$('#lesson').innerHTML='<p class="mut">Open the lesson for this week\'s topic.</p>'};
+$('#nextDay').onclick=()=>{viewDay++;renderPlan();$('#lesson').innerHTML='<p class="mut">Open the lesson for this week\'s topic.</p>'};
+let lessonData=null;
+$('#lessonBtn').onclick=async()=>{const w=Math.floor((viewDay-1)/7);const b=$('#lessonBtn');b.disabled=true;$('#lesson').innerHTML='<p class="st">Opettaja kirjoittaa oppituntia…</p>';
+ try{const j=await ask(`You are PuhuTansin, a Finnish teacher. ${who()}
+Write a compact grammar mini-lesson for week ${w+1} of a 12-week intensive course. Topic: ${WEEKS[w][1]}. Pitch it at ${AIM(w)} level, explained in simple English, with example sentences from the learner's daily life (taxi work, Vantaa, offices, health care).
+Return ONLY JSON: {"title":"Finnish title","explain":"explanation in English, 80-160 words, may use line breaks","table":[["form","example","English"]],"examples":[{"fi":"...","en":"..."}],"exercises":[{"q":"Finnish sentence with ___ for the gap and the base word in brackets","a":"the correct word or words for the gap","why":"short English reason"}]}
+Give 3-6 table rows, 4 examples and exactly 6 exercises.`);
+  lessonData=j;
+  $('#lesson').innerHTML=`<h3 style="margin-top:8px">${esc(j.title)}</h3><p style="white-space:pre-wrap">${esc(j.explain)}</p>
+  ${j.table&&j.table.length?`<div class="scroll"><table>${j.table.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`:''}
+  <ul>${(j.examples||[]).map(x=>`<li><b>${esc(x.fi)}</b> <span class="mut">${esc(x.en)}</span></li>`).join('')}</ul>
+  <h3>Harjoitukset</h3>${(j.exercises||[]).map((x,i)=>`<div class="q ex"><p>${i+1}. ${esc(x.q)}</p><input id="ex${i}" autocomplete="off" autocapitalize="off"> <span id="exr${i}" class="pen"></span></div>`).join('')}
+  <button class="pri" id="exBtn">Tarkista</button>`;
+ }catch(e){$('#lesson').innerHTML=`<p class="st err">${esc(errText(e))}</p>`}b.disabled=false};
+$('#lesson').onclick=e=>{if(e.target.id!=='exBtn'||!lessonData)return;let c=0;const n=x=>String(x).toLowerCase().replace(/[.!?,]/g,'').replace(/\s+/g,' ').trim();
+ lessonData.exercises.forEach((x,i)=>{const v=$('#ex'+i).value;const ok=n(v)===n(x.a);if(ok)c++;$('#exr'+i).innerHTML=ok?'<span class="ok">Oikein!</span>':`→ ${esc(x.a)}<span class="why">${esc(x.why)}</span>`});
+ const sc=Math.max(1,Math.round(c/lessonData.exercises.length*6));record('lesson',Math.min(sc,6),WEEKS[Math.floor((viewDay-1)/7)][0])};
+
+/* ---------- header ---------- */
+function renderMeters(){
+ const t=today();[['c1',2027,4,12],['c2',2027,5,2]].forEach(([id,y,m,d])=>{const n=diff(t,fmt(new Date(y,m,d)));$('#'+id).textContent=n>0?n+' päivää jäljellä':n===0?'Tänään!':'Done'});
+ $('#meters').innerHTML=Object.keys(SK).map(k=>{const h=S.history.filter(x=>x.k===k).slice(-3);const a=h.length?h.reduce((s,x)=>s+x.s,0)/h.length:0;return `<div class="mt"><span>${SKEN[k]}</span><span class="v">${a?CEFR[Math.round(a)]+' · '+a.toFixed(1):'–'}</span><div class="bar"><i style="width:${a/6*100}%"></i><u style="left:50%" title="B1"></u><u style="left:83.3%;opacity:.5" title="C1"></u></div></div>`}).join('');
+}
+
+/* ---------- chat ---------- */
+const SCN={
+ vapaa:['Vapaa keskustelu (free chat)','Free everyday conversation about the learner\'s day, work and life in Finland.','Moi! Minä olen PuhuTansin, sinun suomen kielen opettajasi. Mitä sinulle kuuluu tänään?','Hi! I\'m PuhuTansin, your Finnish teacher. How are you today?'],
+ taksi:['Taksissa (customer in your taxi)','Role-play: you are a chatty customer in the learner\'s taxi going to Helsinki-Vantaa airport. Ask about the route, the price, the weather, payment.','Hei! Lentokentälle, kiitos. Ehditäänkö sinne puolessa tunnissa?','Hi! To the airport, please. Can we make it there in half an hour?'],
+ laakari:['Lääkärissä (at the doctor)','Role-play: you are a nurse or doctor at a Vantaa health centre. Ask about symptoms, how long, medicines, sick leave.','Hei, tervetuloa vastaanotolle. Kertoisitko, mikä sinua vaivaa?','Hello, welcome to the appointment. Could you tell me what is bothering you?'],
+ virasto:['Kela / virasto (at an office)','Role-play: you are a customer service official at a Kela office. Help the learner with an application, missing attachments and deadlines.','Hyvää päivää. Miten voin auttaa?','Good day. How can I help?'],
+ naapuri:['Naapurin kanssa (neighbour)','Role-play: you are a friendly neighbour in the same apartment building. Talk about the sauna slot, the laundry room, noise, the housing company.','Moi! Sinä olet varmaan se uusi naapuri? Minä asun tässä kolmannessa kerroksessa.','Hi! You must be the new neighbour? I live here on the third floor.'],
+ tyo:['Työhaastattelu (job interview)','Role-play: you interview the learner for a job (for example a bus or delivery driver). Ask about experience, languages, shifts.','Tervetuloa haastatteluun. Kertoisitko vähän itsestäsi?','Welcome to the interview. Could you tell me a little about yourself?'],
+ vaittely:['Mielipide (debate, B2–C1)','Debate partner: give a mild opinion on a current Finnish social topic and challenge the learner to argue, use linking words and justify. Push towards B2-C1 language.','Monet sanovat, että Suomessa kaikki palvelut ovat nykyään liian digitaalisia. Mitä mieltä sinä olet?','Many say that in Finland all services are too digital nowadays. What do you think?']};
+$('#scn').innerHTML=Object.entries(SCN).map(([k,v])=>`<option value="${k}">${esc(v[0])}</option>`).join('');
+function ensureChat(){if(!S.chat.length){const s=SCN[S.scn]||SCN.vapaa;S.chat.push({r:'t',fi:s[2],en:s[3],words:[]})}}
+const inMine=fi=>S.custom.some(w=>w.fi===fi);
+function renderChat(){ensureChat();$('#scn').value=S.scn;$('#auto').checked=!!S.auto;
+ $('#log').innerHTML=S.chat.map((m,i)=>{
+  if(m.r==='m')return `<div class="msg me"><div class="bub">${esc(m.fi)}</div>${m.cor?`<div class="pen" style="text-align:left">${esc(m.cor.better)}${(m.cor.notes||[]).map(n=>`<span class="why"><s>${esc(n.wrong)}</s> → <b>${esc(n.right)}</b>: ${esc(n.why)}</span>`).join('')}</div>`:m.checked?'<div class="ok">Oikein! Hyvä.</div>':''}</div>`;
+  return `<div class="msg"><div class="bub"><div>${esc(m.fi)}</div>${m.show?`<div class="en">${esc(m.en)}</div>`:''}<div class="tools"><button class="sm" data-say="${i}">Kuuntele</button><button class="sm" data-en="${i}">${m.show?'Piilota':'English'}</button>${(m.words||[]).map((w,j)=>`<button class="chip ${inMine(w.fi)?'on':''}" data-add="${i}:${j}">${inMine(w.fi)?'✓':'+'} ${esc(w.fi)}</button>`).join('')}</div></div></div>`}).join('');
+}
+$('#log').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.say)say(S.chat[d.say].fi);
+ if(d.en){S.chat[d.en].show=!S.chat[d.en].show;renderChat()}
+ if(d.add){const[i,j]=d.add.split(':');const w=S.chat[i].words[j];if(!inMine(w.fi)){S.custom.push({fi:w.fi,en:w.en});if(S.custom.length>400)S.custom.shift();save();renderChat();renderMine();renderDeck()}}};
+$('#scn').onchange=e=>{S.scn=e.target.value;S.chat=[];save();renderChat()};
+$('#reset').onclick=()=>{S.chat=[];save();renderChat()};
+$('#auto').onchange=e=>{S.auto=e.target.checked;save()};
+let busy=false;
+async function send(){const txt=$('#msg').value.trim();if(!txt||busy)return;if(dOn&&D)D.stop().catch(()=>{});busy=true;$('#send').disabled=true;$('#msg').value='';
+ const m={r:'m',fi:txt};S.chat.push(m);renderChat();$('#chatSt').className='st';$('#chatSt').textContent='PuhuTansin kirjoittaa…';
+ const s=SCN[S.scn]||SCN.vapaa;const tr=S.chat.slice(-14).map(x=>(x.r==='m'?'Learner: ':'Teacher: ')+x.fi).join('\n');
+ try{const j=await ask(`You are PuhuTansin, a warm, patient Finnish teacher chatting with one adult learner. ${who()}
+Scenario: ${s[1]}
+Rules: Reply in natural standard Finnish suited to the learner's level, pushing slightly above it: 1-3 short sentences, then one question that keeps the conversation going. Stay in the role. If the learner writes English or asks how to say something, give the Finnish phrase, then continue. Check the learner's LAST message: if it has real mistakes (case endings, verb forms, word choice, word order, missing words), give the corrected full sentence and up to 3 notes with a short, friendly English explanation. If it is correct or the learner wrote English, correction is null. Ignore capital letters and punctuation. Pick up to 3 useful words or phrases from your reply in basic form for the learner's word list.
+Conversation so far:
+${tr}
+Return ONLY JSON: {"reply":"...","reply_en":"English translation of reply","correction":null,"words":[{"fi":"...","en":"..."}]} where correction, if needed, is {"better":"...","notes":[{"wrong":"...","right":"...","why":"..."}]}`);
+  m.checked=true;m.cor=j.correction&&j.correction.better?j.correction:null;
+  S.chat.push({r:'t',fi:String(j.reply||''),en:String(j.reply_en||''),words:(Array.isArray(j.words)?j.words:[]).slice(0,3).map(w=>({fi:String(w.fi),en:String(w.en)}))});
+  if(S.chat.length>60)S.chat=S.chat.slice(-60);markDay();save();$('#chatSt').textContent='';renderChat();
+  if(S.auto)say(S.chat[S.chat.length-1].fi);
+ }catch(e){$('#chatSt').className='st err';$('#chatSt').textContent=errText(e);$('#msg').value=txt;S.chat.pop();renderChat()}
+ busy=false;$('#send').disabled=false;$('#log').lastElementChild?.scrollIntoView({block:'end',behavior:'smooth'})}
+$('#send').onclick=send;
+$('#msg').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send()}};
+
+/* ---------- YKI tasks ---------- */
+const TOPICS=['Työ ja taksinajo','Terveys','Asuminen','Viranomaiset ja Kela','Kauppa ja palvelut','Vapaa-aika','Luonto ja sää','Suomalainen yhteiskunta','Liikenne','Perhe ja ystävät','Koulutus','Ympäristö'];
+$('#topic').innerHTML='<option value="">Satunnainen (random)</option>'+TOPICS.map(t=>`<option>${esc(t)}</option>`).join('');
+let skill='speak',T=null,plays=0;
+function renderSkills(){$('#skills').innerHTML=Object.keys(SK).map(k=>`<button data-k="${k}" aria-pressed="${k===skill}">${SK[k]}<small>${SKEN[k]}</small></button>`).join('')}
+$('#skills').onclick=e=>{const b=e.target.closest('button');if(!b)return;skill=b.dataset.k;renderSkills()};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+async function newTask(){const st=$('#ykiSt');st.className='st';st.textContent='Opettaja tekee tehtävää…';$('#task').innerHTML='';$('#newTask').disabled=true;
+ const topic=$('#topic').value||pick(TOPICS),tg=$('#tgt').value;plays=0;
+ const lvl=tg==='B1'?'YKI intermediate level (keskitaso), target level 3 = B1':tg==='B2'?'YKI intermediate level, upper end, target level 4 = B2':'YKI advanced level (ylin taso), target level 5 = C1';
+ let p;
+ if(skill==='write')p=`Write one YKI writing task in Finnish for ${lvl}. Topic: ${topic}. Kind: ${pick(tg==='C1'?['formal opinion text or letter to the editor','formal complaint or request with justification','essay-style opinion on a social issue']:['informal message to a friend or neighbour','formal message to a company, landlord or office','short opinion text on an everyday social topic'])}.
+Return ONLY JSON: {"title":"...","prompt":"the task in Finnish as in the exam, with 3 things to include","prompt_en":"English translation","words":"${tg==='C1'?'150-200':tg==='B2'?'100-150':'60-100'} words"}`;
+ if(skill==='speak')p=`Write one YKI speaking task in Finnish for ${lvl}. Topic: ${topic}. Kind: ${pick(['react in a situation: someone says something to you and you answer','tell about an experience or describe something','give your opinion and reasons','handle a problem: ask, complain or advise'])}.
+Return ONLY JSON: {"title":"...","prompt":"the situation and what the examiner voice says, in Finnish","prompt_en":"English translation","seconds":${tg==='C1'?90:60}}`;
+ if(skill==='read'||skill==='listen')p=`Write one YKI ${skill==='read'?'reading':'listening'} comprehension task in Finnish for ${lvl}. Topic: ${topic}. ${skill==='listen'?'It is spoken: a short dialogue, voicemail, announcement or radio news, 90-150 words in clear standard spoken Finnish. If it is a dialogue, start each line with "A:" or "B:".':'Text type: a notice, email, news article or advert, '+(tg==='C1'?'220-300':'130-190')+' words.'}
+Then 4 multiple-choice questions in Finnish, each with 3 options and exactly one correct.
+Return ONLY JSON: {"title":"...","text":"...","questions":[{"q":"...","options":["...","...","..."],"answer":0,"why":"short English explanation"}]}`;
+ try{const j=await ask(`You are an experienced writer of YKI (Finnish National Certificates of Language Proficiency) practice tasks. ${who()}\n`+p);
+  T={...j,skill,topic,tg};
+  if(T.questions)T.questions=T.questions.map(q=>{const o=q.options.map((t,i)=>({t,c:i===Number(q.answer)}));for(let i=o.length-1;i>0;i--){const r=Math.floor(Math.random()*(i+1));[o[i],o[r]]=[o[r],o[i]]}return{q:q.q,o,why:q.why}});
+  st.textContent='';renderTask();
+ }catch(e){st.className='st err';st.textContent=errText(e)}$('#newTask').disabled=false}
+$('#newTask').onclick=newTask;
+function renderTask(){if(!T){$('#task').innerHTML='';return}const t=T;let h=`<div class="card"><p class="mut">${esc(SK[t.skill])} · ${esc(t.topic)} · tavoite ${esc(t.tg)}</p><h3>${esc(t.title)}</h3>`;
+ if(t.skill==='write'||t.skill==='speak'){h+=`<p style="white-space:pre-wrap">${esc(t.prompt)}</p><details><summary>English</summary><p>${esc(t.prompt_en)}</p></details>`;
+  if(t.skill==='speak')h+=`<div class="row" style="margin:8px 0"><button class="sm" id="hearP">Kuuntele tehtävä</button><button class="sm" id="timer">Ajastin: 30 s + ${Number(t.seconds)||60} s</button><span id="tleft" class="pen"></span></div><p class="mut">Answer out loud. Use Puhu to turn your speech into text, or type what you said. Grading looks at words and grammar only, not pronunciation.</p>`;
+  else h+=`<p class="mut">Length: ${esc(t.words)}</p>`;
+  h+=`<textarea id="ans" rows="${t.skill==='write'?9:5}" placeholder="Vastauksesi…"></textarea><div class="row" style="margin-top:6px;justify-content:space-between"><span class="mut" id="wc">0 sanaa</span><div class="row"><button class="mic" data-t="ans" ${D?'':'hidden'}>Puhu</button><button class="pri" id="grade">Arvioi</button></div></div><div id="res"></div>`}
+ else{if(t.skill==='listen')h+=`<div class="row"><button class="pri" id="play">Kuuntele</button><span class="mut" id="pl">In YKI you hear each recording twice. Plays left: ${2-plays}</span></div><div id="tx" hidden><p class="text">${esc(t.text)}</p></div>`;else h+=`<p class="text">${esc(t.text)}</p>`;
+  h+=t.questions.map((q,i)=>`<div class="q"><p><b>${i+1}. ${esc(q.q)}</b></p>${q.o.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> <span>${esc(o.t)}</span></label>`).join('')}<div id="qr${i}"></div></div>`).join('')+`<button class="pri" id="check">Tarkista</button><div id="res"></div>`}
+ $('#task').innerHTML=h+'</div>';
+}
+let tmr=null;
+$('#task').addEventListener('input',e=>{if(e.target.id==='ans')$('#wc').textContent=(e.target.value.trim().split(/\s+/).filter(Boolean).length)+' sanaa'});
+$('#task').onclick=async e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.classList.contains('mic'))return mic(b);
+ if(b.id==='hearP')return say(T.prompt);
+ if(b.id==='timer'){clearInterval(tmr);let p=30,a=Number(T.seconds)||60;const el=$('#tleft');tmr=setInterval(()=>{if(p>0){el.textContent='Valmistaudu '+p--+' s'}else if(a>0){el.textContent='Puhu! '+a--+' s'}else{el.textContent='Aika loppui';clearInterval(tmr)}},1000);return}
+ if(b.id==='play'){if(plays>=2)return;plays++;$('#pl').textContent='Plays left: '+(2-plays);if(plays>=2)b.disabled=true;
+  const vs={A:'airy',B:'rounded'};const lines=String(T.text).split('\n').filter(l=>l.trim()).map(l=>{const m=l.match(/^\s*([AB])\s*:\s*(.*)$/);return m?{text:m[2],voice:vs[m[1]]}:{text:l}});return say(lines)}
+ if(b.id==='check'){let c=0;T.questions.forEach((q,i)=>{const v=document.querySelector(`input[name=q${i}]:checked`);const ok=v&&q.o[v.value].c;if(ok)c++;const right=q.o.find(o=>o.c);$('#qr'+i).innerHTML=ok?'<span class="ok">Oikein!</span>':`<p class="q r">Oikea vastaus: ${esc(right&&right.t)}. ${esc(q.why)}</p>`});
+  const base=T.tg==='C1'?5:T.tg==='B2'?4:3;const sc=c===4?base:c===3?base-0.5:c===2?base-1:base-2;const s=Math.max(1,Math.round(sc));
+  if($('#tx'))$('#tx').hidden=false;b.disabled=true;
+  $('#res').innerHTML=`<div class="score" style="margin-top:12px"><b class="${s>=3?'good':''}">${c}/4</b><div>Rough estimate: ${CEFR[s]} on this task.<br><span class="mut">Reading and listening scores here are a guess from 4 questions, not the official YKI scoring.</span></div></div>`;
+  record(T.skill,s,T.topic);return}
+ if(b.id==='grade'){const ans=$('#ans').value.trim();if(ans.split(/\s+/).length<5){$('#res').innerHTML='<p class="st err">Write or say a bit more first.</p>';return}
+  if(dOn&&D)D.stop().catch(()=>{});b.disabled=true;$('#res').innerHTML='<p class="st">Opettaja arvioi…</p>';
+  try{const j=await ask(`You are an experienced, fair YKI rater. ${who()}
+Rate this ${T.skill==='speak'?'speaking':'writing'} answer on the YKI scale 1-6 (1=A1, 2=A2, 3=B1, 4=B2, 5=C1, 6=C2). The learner aimed for ${T.tg}.
+Task: ${T.prompt}
+Answer${T.skill==='speak'?' (speech turned into text by dictation, or typed; judge content, vocabulary, grammar and fluency of expression, not pronunciation or punctuation)':''}:
+"""${ans}"""
+Judge task completion, range of vocabulary, grammatical accuracy and coherence. Be honest and encouraging.
+Return ONLY JSON: {"score":3,"verdict":"one sentence in English","strengths":["..."],"fixes":[{"wrong":"...","right":"...","why":"short English"}],"model":"a model answer in Finnish at ${T.tg} level","next":"what to add or change to reach the next level, in English"}`);
+   const s=Math.min(6,Math.max(1,Math.round(Number(j.score)||1)));
+   $('#res').innerHTML=`<div class="score" style="margin-top:12px"><b class="${s>=3?'good':''}">${s}</b><div><b>${CEFR[s]}</b> · ${esc(j.verdict)}</div></div>
+   ${(j.strengths||[]).length?`<p><b>Hyvää:</b> ${(j.strengths||[]).map(esc).join(' · ')}</p>`:''}
+   <div class="pen">${(j.fixes||[]).map(f=>`<div><s>${esc(f.wrong)}</s> → ${esc(f.right)}<span class="why">${esc(f.why)}</span></div>`).join('')}</div>
+   <p><b>Seuraava taso:</b> ${esc(j.next)}</p><details><summary>Mallivastaus (model answer)</summary><p class="text">${esc(j.model)}</p><button class="sm" id="hearM">Kuuntele</button></details>`;
+   T.model=j.model;record(T.skill,s,T.topic);
+  }catch(e){$('#res').innerHTML=`<p class="st err">${esc(errText(e))}</p>`;b.disabled=false}return}
+ if(b.id==='hearM')say(T.model)};
+
+/* ---------- words ---------- */
+const V=[['Taksi ja työ',[['asiakas','customer'],['kyyti','ride, lift'],['osoite','address'],['määränpää','destination'],['lentokenttä','airport'],['kuitti','receipt'],['vuoro','shift'],['ruuhka','traffic jam, rush hour'],['liikenneympyrä','roundabout'],['kääntyä vasemmalle','to turn left'],['maksaa kortilla','to pay by card'],['jäädä pois','to get off, get out']]],
+ ['Terveys',[['terveysasema','health centre'],['ajanvaraus','appointment booking'],['resepti','prescription'],['kuume','fever'],['sairausloma','sick leave'],['apteekki','pharmacy'],['särkeä','to ache (päätä särkee)'],['hammaslääkäri','dentist']]],
+ ['Viranomaiset',[['hakemus','application'],['lomake','form'],['liite','attachment'],['määräaika','deadline'],['päätös','decision'],['oleskelulupa','residence permit'],['kansalaisuus','citizenship'],['henkilötunnus','personal identity code'],['verokortti','tax card'],['asioida','to do business with an office']]],
+ ['Asuminen',[['vuokra','rent'],['vuokrasopimus','rental agreement'],['taloyhtiö','housing company'],['isännöitsijä','property manager'],['vikailmoitus','fault report'],['saunavuoro','sauna slot'],['pyykkitupa','laundry room'],['naapuri','neighbour']]],
+ ['Yhteiskunta',[['eduskunta','parliament'],['kunta','municipality'],['vaalit','elections'],['äänestää','to vote'],['perustuslaki','constitution'],['tasa-arvo','equality'],['sananvapaus','freedom of speech'],['jokaisenoikeus','everyone\'s right to roam in nature']]],
+ ['Arki',[['alennus','discount'],['pantti','bottle deposit'],['säätiedotus','weather forecast'],['liukas','slippery'],['pakkanen','frost, below-zero weather'],['tarjous','special offer'],['jono','queue'],['loma','holiday']]],
+ ['YKI-fraasit',[['Minun mielestäni…','In my opinion…'],['Toisaalta…','On the other hand…'],['Olen samaa mieltä.','I agree.'],['Olen eri mieltä.','I disagree.'],['Voisitteko toistaa?','Could you repeat that?'],['Haluaisin valittaa…','I would like to complain…'],['Ystävällisin terveisin','Kind regards (formal sign-off)'],['Kiitos etukäteen','Thanks in advance'],['Lisäksi…','In addition…'],['Tämän vuoksi…','Because of this…']]]];
+const BOX=[0,1,2,4,8,16,32];
+$('#deck').innerHTML='<option value="all">Kaikki (all)</option><option value="mine">Omat sanat (my words)</option>'+V.map((d,i)=>`<option value="${i}">${esc(d[0])}</option>`).join('');
+let Q=[],cur=null,shown=false;
+function deckWords(){const v=$('#deck').value;if(v==='mine')return S.custom.map(w=>[w.fi,w.en]);if(v==='all')return V.flatMap(d=>d[1]).concat(S.custom.map(w=>[w.fi,w.en]));return V[v][1]}
+function renderDeck(){const t=today();const ws=deckWords();Q=ws.filter(w=>{const s=S.vocab[w[0]];return !s||s.due<=t});
+ const known=Object.values(S.vocab).filter(s=>s.box>=3).length;
+ $('#due').textContent=`${Q.length} to practise now in this list · ${known} words you know well`;shown=false;cur=Q[0]||null;drawCard()}
+function drawCard(){const c=$('#card');if(!cur){c.innerHTML='Valmis! Nothing due here.<small>Come back tomorrow, or pick another list.</small>';return}
+ const rev=$('#rev').checked,a=rev?cur[1]:cur[0],b=rev?cur[0]:cur[1];c.innerHTML=`<div>${esc(a)}${shown?`<small>${esc(b)}</small>`:'<small>Tap to see the answer</small>'}</div>`}
+$('#card').onclick=()=>{shown=true;drawCard()};
+$('#card').onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();shown=true;drawCard()}};
+function grade(ok){if(!cur)return;const s=S.vocab[cur[0]]||{box:0};s.box=ok?Math.min(6,s.box+1):0;s.due=addD(today(),ok?BOX[s.box]:0);S.vocab[cur[0]]=s;
+ Q.shift();if(!ok)Q.push(cur);cur=Q[0]||null;shown=false;markDay();save();drawCard();$('#due').textContent=`${Q.length} to practise now in this list`}
+$('#yes').onclick=()=>grade(true);$('#no').onclick=()=>grade(false);$('#hear').onclick=()=>cur&&say(cur[0]);
+$('#deck').onchange=renderDeck;$('#rev').onchange=drawCard;
+function renderMine(){$('#mine').innerHTML=S.custom.length?S.custom.map((w,i)=>`<button class="chip" data-del="${i}" title="Remove">${esc(w.fi)} <span class="mut">${esc(w.en)}</span> ×</button>`).join(''):'<span class="mut">Words you save from chat appear here.</span>'}
+$('#mine').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.custom.splice(Number(b.dataset.del),1);save();renderMine();renderDeck()};
+$('#addw').onclick=()=>{const fi=$('#nfi').value.trim(),en=$('#nen').value.trim();if(!fi||!en||inMine(fi))return;S.custom.push({fi,en});$('#nfi').value='';$('#nen').value='';save();renderMine();renderDeck()};
+
+/* ---------- level check ---------- */
+const LQ=[
+ ['Minä ___ Vantaalla.',['asun','asut','asuu'],0],
+ ['"Kuinka paljon tämä maksaa?" means…',['How much does this cost?','Where is this?','When does this open?'],0],
+ ['Menen huomenna ___. (to the shop)',['kauppaan','kaupassa','kaupasta'],0],
+ ['Eilen minä ___ töissä kymmeneen asti.',['olen','olin','olisin'],1],
+ ['Minulla ei ole ___.',['auto','autoa','autolla'],1],
+ ['Olen asunut Suomessa ___ vuotta.',['viisi','viiden','viidessä'],0],
+ ['Jos minulla ___ aikaa, lähtisin mökille.',['on','olisi','oli'],1],
+ ['Asiakas pyysi minua ___ ikkunan.',['avaamaan','avata','avaan'],0],
+ ['Pidän työstäni, ___ yövuorot ovat raskaita.',['koska','vaikka','jotta'],1],
+ ['"Hakemus on jätettävä kahden kuukauden kuluessa." means…',['The application must be submitted within two months.','The application takes two months to process.','You can apply after two months.'],0],
+ ['Kokouksessa päätettiin, että asiaa ___ uudelleen ensi viikolla.',['käsittelee','käsitellään','käsitellä'],1],
+ ['___ kotiin huomasin, että ovi oli auki.',['Tullessani','Tulin','Tulemaan'],0]];
+$('#lvl').innerHTML=LQ.map((q,i)=>`<div class="q card"><p><b>${i+1}. ${esc(q[0])}</b></p>${q[1].map((o,j)=>`<label><input type="radio" name="l${i}" value="${j}"> <span>${esc(o)}</span></label>`).join('')}<div id="lr${i}"></div></div>`).join('');
+$('#lvl').onsubmit=e=>e.preventDefault();
+$('#lvlBtn').onclick=()=>{let c=0;LQ.forEach((q,i)=>{const v=document.querySelector(`input[name=l${i}]:checked`);const ok=v&&Number(v.value)===q[2];if(ok)c++;$('#lr'+i).innerHTML=ok?'<span class="ok">Oikein</span>':`<span class="q r">→ ${esc(q[1][q[2]])}</span>`});
+ const l=c<=3?'A1':c<=6?'A2':c<=9?'A2–B1':'B1 or above';
+ $('#lvlRes').innerHTML=`<div class="card"><div class="score"><b class="${c>=7?'good':''}">${c}/12</b><div>Rough estimate: <b>${l}</b> in grammar and reading.</div></div>
+ <h3 style="margin-top:14px">Kirjoitusnäyte (optional)</h3><p>Kirjoita 4–8 lausetta: Kerro itsestäsi, työstäsi ja siitä, miksi opiskelet suomea.</p><p class="mut">Write 4–8 sentences about yourself, your work and why you study Finnish. Your teacher places you on the CEFR scale.</p>
+ <textarea id="samp" rows="6"></textarea><div class="row" style="margin-top:6px"><button class="mic" data-t="samp" ${D?'':'hidden'}>Puhu</button><button class="pri" id="sampBtn">Arvioi näyte</button></div><div id="sampRes"></div></div>`;
+ S.level=l;record('level',c<=3?1:c<=6?2:c<=9?2.5:3,'Tasotesti')};
+$('#lvlRes').onclick=async e=>{const b=e.target.closest('button');if(!b)return;if(b.classList.contains('mic'))return mic(b);if(b.id!=='sampBtn')return;
+ const t=$('#samp').value.trim();if(t.split(/\s+/).length<8){$('#sampRes').innerHTML='<p class="st err">Write a little more first.</p>';return}
+ b.disabled=true;$('#sampRes').innerHTML='<p class="st">Opettaja arvioi…</p>';
+ try{const j=await ask(`You are an experienced Finnish teacher and YKI rater. Place this learner's writing on the CEFR scale. Their grammar quiz suggested ${S.level}.
+Text:
+"""${t}"""
+Return ONLY JSON: {"cefr":"A1|A2|B1|B2|C1","why":"two sentences in English","priorities":["three things to study first, in English"]}`);
+  S.level=String(j.cefr||S.level);save();
+  $('#sampRes').innerHTML=`<div class="score" style="margin-top:10px"><b class="good">${esc(S.level)}</b><div>${esc(j.why)}</div></div><ol>${(j.priorities||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ol><p class="mut">Saved. Your teacher now pitches chat and tasks at this level.</p>`;
+ }catch(e){$('#sampRes').innerHTML=`<p class="st err">${esc(errText(e))}</p>`;b.disabled=false}};
+
+/* ---------- progress ---------- */
+function renderProgress(){const t=today();let h='';for(let i=83;i>=0;i--){const d=addD(t,-i);h+=`<i class="${S.days.includes(d)?'on':''}" title="${d}"></i>`}$('#days').innerHTML=h;
+ let st=0;for(let i=0;;i++){const d=addD(t,-i);if(S.days.includes(d))st++;else if(i>0)break;else continue}
+ $('#streak').textContent=`${st} päivän putki (day streak) · ${S.days.length} practice days in total`;
+ const L={...SK,lesson:'Kielioppi',level:'Tasotesti'};
+ $('#hist').innerHTML=S.history.length?S.history.slice(-25).reverse().map(x=>`<tr><td class="n">${esc(x.d.split('-').reverse().join('.'))}</td><td>${esc(L[x.k]||x.k)}</td><td>${esc(x.t)}</td><td class="n">${esc(CEFR[Math.round(x.s)]||'')}</td></tr>`).join(''):'<tr><td colspan="4" class="mut">No results yet. Do a YKI task or the level check.</td></tr>';
+ $('#prof').value=S.profile;$('#start').value=S.start}
+$('#prof').onchange=e=>{S.profile=e.target.value.slice(0,800);save()};
+$('#start').onchange=e=>{if(e.target.value){S.start=e.target.value;viewDay=dayN();save();renderPlan()}};
+let wipeArm=false;$('#wipe').onclick=()=>{if(!wipeArm){wipeArm=true;$('#wipe').textContent='Press again to erase everything';setTimeout(()=>{wipeArm=false;$('#wipe').textContent='Nollaa kaikki tiedot'},5000);return}S=DEF();save();renderAll();wipeArm=false;$('#wipe').textContent='Nollaa kaikki tiedot'};
+
+/* ---------- routing ---------- */
+const VIEWS=['ohjelma','puhu','yki','sanat','taso','edistys'];
+function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'ohjelma';VIEWS.forEach(x=>$('#v-'+x).hidden=x!==v);document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
+window.addEventListener('hashchange',route);
+function renderAll(){viewDay=dayN();renderMeters();renderPlan();renderChat();renderSkills();renderDeck();renderMine();renderProgress();route()}
+renderAll();initStore();
+}
+</script>
+</body>
+</html>
