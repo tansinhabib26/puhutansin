@@ -11,7 +11,7 @@
 | Course | Level | What it does |
 |---|---|---|
 | [`a1/`](a1/) ([live](https://tansinhabib26.github.io/puhutansin/a1/)) | Complete beginner (A1) | **Kipinä's journey:** Kipinä is a little alien learning Finnish. A space level map leads through 9 planets and 45 levels that unlock one by one, and each planet ends with a boss mission. Nine chapters, from greetings to the first day at work. Each chapter has a dialogue you can listen to, spaced-repetition flashcards, grammar explained in simple English, self-checking exercises, speaking practice and **four mini-games**: Pari (match pairs against the clock), Kuuntele (listening), Lause (build sentences from tiles) and Missio (role-play the dialogue). There is a **daily challenge** and an optional AI tutor. It installs as an app (PWA) and works offline. |
-| [`intensive/`](intensive/) ([live](https://tansinhabib26.github.io/puhutansin/intensive/)) | A2 → B1 → towards C1 | A 12-week intensive programme built around the YKI test: a daily study plan, AI grammar lessons, chat role-plays with red-pen corrections, YKI-style speaking, writing, reading and listening tasks scored on the YKI 1–6 scale, flashcards, a 60-second word game, a level check and progress tracking. |
+| [`intensive/`](intensive/) ([live](https://tansinhabib26.github.io/puhutansin/intensive/)) | A2 → B1 → towards C1 | A 12-week intensive programme built around the YKI test, shown as a space level map of 12 planets (one per week) with 84 day levels and a weekly YKI boss mini-exam: a daily study plan, AI grammar lessons, chat role-plays with red-pen corrections, YKI-style speaking, writing, reading and listening tasks scored on the YKI 1–6 scale, flashcards, a 60-second word game, a level check and progress tracking. |
 
 ## Features
 - **Game-based, built on how people learn.** You earn XP and level up through Finnish animals (Hiiri → Orava → … → Karhu → Joutsen → Mestari), with day streaks, a daily XP goal, badges, combo multipliers, lives and three-star ratings. Every game uses retrieval practice (recalling the answer, not re-reading), shows the right answer straight away, and comes in short rounds of 1–3 minutes. The daily challenge brings back words that are due for review.
@@ -60,7 +60,7 @@ Automated browser tests (Playwright) play the site the way a learner would, on a
 - the level map: one planet per chapter, only the first level open, and playing planet 1 in order unlocks each level and then planet 2
 - every planet's lesson opens its chapter
 - every A1 mini-game and the daily challenge are won with 3 stars by a robot player that knows the answers, and XP, stars and progress are saved and survive a reload
-- the intensive course's tabs and its 60-second word game (XP, best score and saving)
+- the intensive course: its tabs, its level map (ticking a day's blocks wins the level and unlocks the next one), and its 60-second word game (XP, best score and saving)
 - the landing page, the API key button, and the AI tutor with a fake AI
 - no test may log a console error
 

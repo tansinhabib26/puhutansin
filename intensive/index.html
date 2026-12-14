@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PuhuTansin</title>
-<meta name="claude:search" content="An AI Finnish teacher with a 12-week intensive programme from beginner-intermediate towards C1, built around the YKI language test. Chat in Finnish with red-pen corrections and English explanations, do YKI-style speaking, writing, reading and listening tasks with scored feedback, grammar mini-lessons, vocabulary flashcards, a one-minute word game, XP levels, streaks and a level check. Looks like a squared school notebook under a deep blue band, with progress saved between visits.">
+<meta name="claude:search" content="An AI Finnish teacher with a 12-week intensive programme from beginner-intermediate towards C1, built around the YKI language test. Chat in Finnish with red-pen corrections and English explanations, do YKI-style speaking, writing, reading and listening tasks with scored feedback, grammar mini-lessons, vocabulary flashcards, a one-minute word game, XP levels, streaks and a level check. The programme is a space level map where an alien flies through 12 planets of unlockable day levels with a weekly boss exam. Looks like a squared school notebook under a deep blue band, with progress saved between visits.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -99,6 +99,29 @@ label.f{display:block;font-size:14px;color:var(--mut);margin-bottom:4px}
 .q .g{color:#b8860b}
 .fc{min-height:220px;display:grid;place-items:center;text-align:center;font:800 clamp(28px,6vw,44px)/1.1 Archivo,sans-serif;padding:20px;border:2px solid var(--blue2);border-radius:14px;background:var(--card);cursor:pointer}
 .fc small{display:block;font:500 20px Inter,sans-serif;color:var(--mut);margin-top:12px}
+.space{margin:16px calc(-1*max(3vw,14px));padding:22px max(3vw,14px) 30px;background-color:#0b0f2e;color:#e8eefc;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#cfe0ff,transparent),radial-gradient(1.5px 1.5px at 160px 60px,#ffe9a8,transparent),radial-gradient(1px 1px at 230px 170px,#fff,transparent),radial-gradient(2px 2px at 300px 90px,#fff,transparent),radial-gradient(1px 1px at 50px 210px,#9fc1ff,transparent);background-size:340px 240px}
+@media(min-width:900px){.space{margin-inline:0;border-radius:16px}}
+.space h2{color:#fff}.space .sp{color:#c9d6f5;max-width:640px}
+.world{position:relative;margin:10px auto 0;max-width:520px}
+.world>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.planet{position:absolute;left:0;width:48%;display:flex;align-items:center;gap:10px}
+.planet.r{left:auto;right:0;flex-direction:row-reverse;text-align:right}
+.planet svg{width:80px;height:80px;flex:none}
+.planet b{display:block;font:800 18px Archivo,sans-serif;color:#fff;line-height:1.1}
+.planet span{font-size:13px;color:#aebde3}
+.node{position:absolute;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;padding:0;display:grid;place-items:center;font:800 20px Archivo,sans-serif;border:0;box-shadow:0 6px 0 rgba(0,0,0,.35);color:#13213d;background:#8fb3ff;min-height:0}
+.node.boss{width:80px;height:80px;font-size:15px;background:#ff8f5a}
+.node.locked{background:#2b3366;color:#6c78b0;box-shadow:0 6px 0 #161b40;cursor:not-allowed}
+.node.done{background:var(--yel)}
+.node.now{outline:4px solid #fff;outline-offset:5px;animation:pulse 1.6s infinite}
+.node.view{box-shadow:0 0 0 4px var(--red),0 6px 0 rgba(0,0,0,.35)}
+.node .nl{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);white-space:nowrap;font:600 12px Inter,sans-serif;color:#dbe6ff}
+.node .ns{position:absolute;top:calc(100% + 24px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;color:var(--yel);letter-spacing:1px}
+.node svg{width:22px;height:22px}
+@keyframes pulse{50%{outline-offset:9px;outline-color:rgba(255,255,255,.4)}}
+.alien{position:absolute;width:64px;transform:translate(-50%,-50%);pointer-events:none;z-index:2;animation:float 2.4s ease-in-out infinite}
+.alien .bub{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:#fff;color:#13213d;font:700 13px Inter,sans-serif;padding:4px 9px;border-radius:12px;white-space:nowrap}
+@keyframes float{50%{margin-top:-8px}}
 .week{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;margin:10px 0}
 .week i{height:26px;border-radius:4px;background:var(--soft);border:1px solid var(--line);font:600 11px Inter;display:grid;place-items:center;font-style:normal;color:var(--mut)}
 .week i.d{background:var(--yel);color:#13213d;border-color:var(--yel)}
@@ -118,7 +141,7 @@ td.n{text-align:right;white-space:nowrap}
 details summary{cursor:pointer;font-weight:600;min-height:32px}
 .ex input{width:min(100%,260px)}
 @media(max-width:700px){.tin{grid-template-columns:minmax(0,1fr)}.meters{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.week{grid-template-columns:repeat(6,minmax(0,1fr))}}
-@media(prefers-reduced-motion:reduce){.mt .bar i,.lb i{transition:none}.pop{animation:none}}
+@media(prefers-reduced-motion:reduce){.node.now,.alien{animation:none}.mt .bar i,.lb i{transition:none}.pop{animation:none}}
 </style>
 <script src="../standalone.js"></script>
 </head>
@@ -146,7 +169,6 @@ details summary{cursor:pointer;font-weight:600;min-height:32px}
 <section id="v-ohjelma">
  <div class="row" style="justify-content:space-between"><h2 id="dayTitle">Päivä 1</h2><div class="row"><button class="sm" id="prevDay" aria-label="Previous day">‹ Edellinen</button><button class="sm" id="nextDay" aria-label="Next day">Seuraava ›</button></div></div>
  <p id="phase" class="mut"></p>
- <div class="week" id="weeks"></div>
  <div class="card">
   <h3 id="focus"></h3>
   <p class="mut">About 60–90 minutes a day, in short blocks you can fit between rides. Tick each block when done.</p>
@@ -155,6 +177,12 @@ details summary{cursor:pointer;font-weight:600;min-height:32px}
  <div class="card" id="lessonBox">
   <div class="row" style="justify-content:space-between"><h3>Kielioppi: viikon aihe</h3><button class="pri" id="lessonBtn">Avaa oppitunti</button></div>
   <div id="lesson"><p class="mut">A short grammar lesson on this week's topic with 6 practice sentences, written by your teacher when you open it.</p></div>
+ </div>
+ <div class="space">
+  <h2>Kipinän matka kohti C1</h2>
+  <p class="sp">Kipinä the alien flies through 12 planets, one for each week. Every planet has 7 day levels, and day 6 is the boss: a mini-exam in all four YKI skills. Tick at least half of a day's blocks to win the level and unlock the next one. Doing all of them earns 3 stars.</p>
+  <p class="sp" id="mapStat"></p>
+  <div class="world" id="world" aria-label="Level map"></div>
  </div>
  <p class="mut">Honest note: going from about A2 to C1 normally takes well over a year of study. This plan pushes hard: B1 (YKI level 3) is the milestone for your May and June exams, and the last four weeks train B2 skills on the road to C1.</p>
 </section>
@@ -309,10 +337,33 @@ function renderPlan(){
  $('#dayTitle').textContent=`Päivä ${viewDay}/84 · viikko ${w+1}`+(viewDay===dayN()?' · tänään':'');
  $('#phase').textContent=PH(w)+'. Aim for this phase: '+AIM(w)+'.';
  $('#focus').textContent=(dw===6?'Kertauspäivä (light review day). ':'')+'Viikon aihe: '+WEEKS[w][0];
- $('#weeks').innerHTML=WEEKS.map((x,i)=>{let c=0;for(let d=i*7+1;d<=i*7+7;d++)tasksFor(d).forEach((t,j)=>{if(isDone(d,j))c++});const tot=WEEKS.length&&[0,1,2,3,4,5,6].reduce((a,k)=>a+DAYT[k].length,0);return `<i class="${c>=tot*.7?'d':''} ${i===w?'n':''}" title="Viikko ${i+1}: ${esc(x[0])}">${i+1}</i>`}).join('');
  $('#tasks').innerHTML=tasksFor(viewDay).map((t,i)=>`<li class="${isDone(viewDay,i)?'done':''}"><input type="checkbox" id="tk${i}" data-i="${i}" ${isDone(viewDay,i)?'checked':''}><label class="tl" for="tk${i}">${esc(t[1])} <span class="mut">· ${t[2]} min</span></label><button class="sm" data-go="${i}">Aloita</button></li>`).join('');
- $('#prevDay').disabled=viewDay<=1;$('#nextDay').disabled=viewDay>=84;
+ $('#prevDay').disabled=viewDay<=1;$('#nextDay').disabled=viewDay>=Math.min(84,curLevel());
+ renderWorld();
 }
+/* ---------- level map: 12 planets x 7 day levels ---------- */
+const dayStars=n=>{const t=tasksFor(n);const r=t.filter((_,i)=>isDone(n,i)).length/t.length;return r>=1?3:r>=.75?2:r>=.5?1:0};
+function curLevel(){for(let n=1;n<=84;n++)if(!dayStars(n))return n;return 84}
+const PCOL=[['#7cd6ff','#2b6fd6'],['#ffb36b','#d1542b'],['#b9f27c','#3f9a3a'],['#ff8fc7','#b0306f'],['#ffe27a','#c98a12'],['#9ae8de','#1f8a86'],['#c3a6ff','#5b38c2'],['#ff9f8f','#b8332a'],['#a8c4ff','#2f4fbf'],['#f7b2ff','#9b3fb5'],['#ffd0a1','#b5651d'],['#d7f58a','#6b8f12']];
+const DX=[50,72,60,36,24,46,66];
+const LOCK='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.4" fill="none"/></svg>';
+const ALIEN='<svg viewBox="0 0 80 90" aria-hidden="true"><path d="M28 20 22 4M52 20l6-16" stroke="#7be07b" stroke-width="4" stroke-linecap="round"/><circle cx="22" cy="5" r="5" fill="#f4c430"/><circle cx="58" cy="5" r="5" fill="#f4c430"/><ellipse cx="40" cy="80" rx="22" ry="5" fill="rgba(0,0,0,.35)"/><path d="M12 50c0-20 12-32 28-32s28 12 28 32-12 28-28 28-28-8-28-28z" fill="#5ccf6a"/><path d="M18 46c2-14 11-22 22-22" stroke="#9af0a0" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="40" cy="44" r="13" fill="#fff"/><circle cx="42" cy="46" r="6.5" fill="#13213d"/><circle cx="44" cy="43" r="2" fill="#fff"/><path d="M32 64q8 6 16 0" stroke="#13213d" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M24 76v6M56 76v6" stroke="#3f9a3a" stroke-width="6" stroke-linecap="round"/></svg>';
+const CHEER=['Mennään!','Hyvä!','Jatka samaan malliin!','Sinä osaat!','Vielä yksi päivä!'];
+let mapScrolled=false;
+function renderWorld(){const cur=curLevel(),PH=116,ST=92;let y=16;const pl=[],nd=[];
+ for(let w=0;w<12;w++){pl.push({w,y});y+=PH;for(let d=0;d<7;d++){const n=w*7+d+1;nd.push({n,x:DX[d],y:y+28,boss:d===5,rest:d===6,stars:dayStars(n)});y+=ST}y+=8}
+ const H=y+16,seg=(a,b)=>{const m=(a.y+b.y)/2;return ` C ${a.x} ${m} ${b.x} ${m} ${b.x} ${b.y}`};
+ let full=`M ${nd[0].x} ${nd[0].y}`,done=full;for(let i=1;i<nd.length;i++){const s=seg(nd[i-1],nd[i]);full+=s;if(i<cur)done+=s}
+ const tot=nd.reduce((a,x)=>a+x.stars,0);
+ $('#mapStat').textContent=`Level ${cur} of 84 · ${tot} of 252 stars · planet ${Math.ceil(cur/7)} of 12`;
+ const svg=`<svg viewBox="0 0 100 ${H}" preserveAspectRatio="none" aria-hidden="true"><path d="${full}" fill="none" stroke="#2b3366" stroke-width="12" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="${full}" fill="none" stroke="#4a5596" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/>${cur>1?`<path d="${done}" fill="none" stroke="#f4c430" stroke-width="7" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`:''}</svg>`;
+ const ph=pl.map(p=>{const[a,b]=PCOL[p.w],g='pg'+p.w,wd=nd.slice(p.w*7,p.w*7+7).every(x=>x.stars);return `<div class="planet ${p.w%2?'r':''}" style="top:${p.y}px"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="${g}" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></radialGradient></defs><ellipse cx="50" cy="52" rx="48" ry="12" fill="none" stroke="${a}" stroke-width="4" opacity=".55" transform="rotate(-18 50 52)"/><circle cx="50" cy="50" r="30" fill="url(#${g})"/><circle cx="40" cy="42" r="5" fill="${b}" opacity=".5"/><circle cx="60" cy="60" r="7" fill="${b}" opacity=".45"/><path d="M2 52 A48 12 0 0 0 98 52" fill="none" stroke="${a}" stroke-width="4" transform="rotate(-18 50 52)"/>${wd?'<path d="M50 6l4 8 9 1-6 6 2 9-9-5-9 5 2-9-6-6 9-1z" fill="#f4c430"/>':''}</svg><div><span>Planeetta ${p.w+1} · ${AIM(p.w)}</span><b>${esc(WEEKS[p.w][0])}</b></div></div>`}).join('');
+ const nh=nd.map(x=>{const lk=x.n>cur,st=lk?'locked':x.stars?'done':'now';const lab=x.boss?'Pomo: mini-koe':x.rest?'Kertaus':'Päivä '+x.n;
+  return `<button class="node ${x.boss?'boss':''} ${st} ${x.n===viewDay?'view':''}" data-d="${x.n}" style="left:${x.x}%;top:${x.y}px" aria-label="Level ${x.n}${lk?', locked':''}${x.stars?', '+x.stars+' stars':''}">${lk?LOCK:x.boss?'YKI':x.n}<span class="nl">${lab}</span>${x.stars?`<span class="ns">${'★'.repeat(x.stars)}${'☆'.repeat(3-x.stars)}</span>`:''}</button>`}).join('');
+ const now=nd[cur-1];const al=`<div class="alien" style="left:${now.x+(now.x>50?-24:24)}%;top:${now.y+6}px"><div class="bub">${CHEER[cur%CHEER.length]}</div>${ALIEN}</div>`;
+ const wl=$('#world');wl.style.height=H+'px';wl.innerHTML=svg+ph+nh+al;
+ if(!mapScrolled&&cur>3&&!$('#v-ohjelma').hidden){mapScrolled=true;const el=wl.querySelector('.node.now');if(el&&el.scrollIntoView)requestAnimationFrame(()=>el.scrollIntoView({block:'center'}))}}
+$('#world').onclick=e=>{const b=e.target.closest('.node');if(!b)return;const n=Number(b.dataset.d);if(n>curLevel()){pop('Lukossa! Win the day before it first.');return}viewDay=n;renderPlan();$('#lesson').innerHTML='<p class="mut">Open the lesson for this week\'s topic.</p>';$('#v-ohjelma').scrollIntoView({behavior:'smooth'})};
 $('#tasks').onchange=e=>{const i=e.target.dataset.i;if(i==null)return;const k=viewDay+':'+i;if(e.target.checked){if(!S.done[k])addXP(15,'block done');S.done[k]=1}else delete S.done[k];markDay();save();renderPlan()};
 $('#tasks').onclick=e=>{const i=e.target.dataset.go;if(i==null)return;const t=tasksFor(viewDay)[i][0];
  if(t==='lesson'){$('#lessonBtn').click();$('#lessonBox').scrollIntoView({behavior:'smooth'});return}
@@ -519,7 +570,7 @@ function renderProgress(){const t=today();let h='';for(let i=83;i>=0;i--){const 
  $('#hist').innerHTML=S.history.length?S.history.slice(-25).reverse().map(x=>`<tr><td class="n">${esc(x.d.split('-').reverse().join('.'))}</td><td>${esc(L[x.k]||x.k)}</td><td>${esc(x.t)}</td><td class="n">${esc(CEFR[Math.round(x.s)]||'')}</td></tr>`).join(''):'<tr><td colspan="4" class="mut">No results yet. Do a YKI task or the level check.</td></tr>';
  $('#prof').value=S.profile;$('#start').value=S.start}
 $('#prof').onchange=e=>{S.profile=e.target.value.slice(0,800);save()};
-$('#start').onchange=e=>{if(e.target.value){S.start=e.target.value;viewDay=dayN();save();renderPlan()}};
+$('#start').onchange=e=>{if(e.target.value){S.start=e.target.value;viewDay=Math.min(dayN(),curLevel());save();renderPlan()}};
 let wipeArm=false;$('#wipe').onclick=()=>{if(!wipeArm){wipeArm=true;$('#wipe').textContent='Press again to erase everything';setTimeout(()=>{wipeArm=false;$('#wipe').textContent='Nollaa kaikki tiedot'},5000);return}S=DEF();save();renderAll();wipeArm=false;$('#wipe').textContent='Nollaa kaikki tiedot'};
 
 /* ---------- game layer: XP, levels, streak, daily goal ---------- */
@@ -546,7 +597,7 @@ $('#spGo').onclick=()=>{const ws=V.flatMap(d=>d[1]).concat(S.custom.map(w=>[w.fi
 const VIEWS=['ohjelma','puhu','yki','sanat','taso','edistys'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'ohjelma';VIEWS.forEach(x=>$('#v-'+x).hidden=x!==v);document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
 window.addEventListener('hashchange',route);
-function renderAll(){viewDay=dayN();hud();renderMeters();renderPlan();renderChat();renderSkills();renderDeck();renderMine();renderProgress();route()}
+function renderAll(){viewDay=Math.min(dayN(),curLevel());hud();renderMeters();renderPlan();renderChat();renderSkills();renderDeck();renderMine();renderProgress();route()}
 renderAll();initStore();
 }
 </script>
