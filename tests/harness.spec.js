@@ -1,10 +1,8 @@
-// Unit tests for agent/harness.js. Run: node --test tests/agent/
-import { test } from 'node:test';
-import assert from 'node:assert/strict';
-import { createRequire } from 'node:module';
-
-const require = createRequire(import.meta.url);
-const { createAgent, validate, toMessages } = require('../../agent/harness.js');
+// Agent harness (agent/harness.js): validation, conversation shaping, the
+// tool wrapper and the tool budget. These run in Node, without a browser.
+const { test } = require('@playwright/test');
+const assert = require('node:assert/strict');
+const { createAgent, validate, toMessages } = require('../agent/harness.js');
 
 // A stand-in for the `sample` capability that plays back a script of tool calls.
 const scripted = (calls, reply = 'Valmis!') => async (messages, opts) => {

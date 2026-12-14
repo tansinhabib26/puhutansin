@@ -34,7 +34,7 @@ async function mockAI(page, reply) {
   await page.addInitScript(() => {
     window.claude = {
       use: name => Promise.resolve(name === 'sample'
-        ? async prompt => ({ text: await window.__ptReply(String(prompt)) })
+        ? async input => ({ text: await window.__ptReply(typeof input === 'string' ? input : input.map(m => m.content).join('\n\n')) })
         : null),
     };
   });

@@ -80,7 +80,7 @@ Design choices:
 - **Bounded.** At most 12 tool calls per reply in the harness and 16 model calls in the standalone loop, and the last 16 chat messages are sent.
 - **Cost.** With your own key, a tutor reply costs roughly 3–8 US cents on Claude Opus 5.5, depending on how many tools it uses.
 
-Tests: `node --test tests/agent/harness.test.mjs` (harness unit tests) and `node tests/agent/tutor.e2e.mjs` (the full loop in a real browser, with a scripted stand-in for the API, while `python3 -m http.server 8123` runs in the repository root).
+Tests: [`tests/harness.spec.js`](tests/harness.spec.js) covers the harness, and [`tests/tutor.spec.js`](tests/tutor.spec.js) runs the whole loop in a real browser with a scripted stand-in for the API (quizzes, reviews, missions, notes, game buttons, error results).
 
 ## Run locally
 ```bash
@@ -119,7 +119,6 @@ a1/manifest.webmanifest, a1/sw.js, a1/icon*  PWA manifest, offline service worke
 intensive/index.html  12-week intensive course (single file)
 standalone.js         adapter for running outside claude.ai (runs the agent loop there)
 agent/harness.js      agent harness shared by the courses
-tests/agent/          harness unit tests and an end-to-end test of the tutor
 docs/screenshots/     images used in this README
 tests/                Playwright tests (fixtures, robot players, specs)
 .github/workflows/    tests and deploy to GitHub Pages
