@@ -125,6 +125,19 @@ td:first-child{font-weight:600;white-space:nowrap}
 .msg.me{align-self:flex-end}
 .bub{padding:10px 14px;border-radius:14px;background:var(--soft);white-space:pre-wrap}
 .me .bub{background:var(--blue);color:#fff}
+.tchips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}
+.tchips span{font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+.tcard ol{margin:8px 0;padding-left:20px;display:grid;gap:8px}
+.tcard .qi{display:grid;gap:4px}
+.tcard .qi.good input,.tcard .qi.good select{border-color:#1a8f3c}
+.tcard .qi.bad input,.tcard .qi.bad select{border-color:var(--red)}
+.tcard .why{font-size:13px;color:var(--red)}
+.tcard .qres{font-weight:700;margin:4px 0 0}
+.tgame{border-radius:14px}
+.mission{border-left:4px solid var(--yel)}
+.mission p{margin:4px 0}
+.tph{display:flex;flex-wrap:wrap;gap:6px}
+.tph span{background:var(--soft);border-radius:8px;padding:2px 8px}
 .st{font-size:14px;color:var(--mut);min-height:1.4em}
 .st.err{color:var(--red)}
 .hud{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
@@ -297,7 +310,8 @@ button.big{min-height:52px;font-size:18px;padding:10px 26px}
 
 <section id="v-opettaja" hidden>
   <h2>Opettaja</h2>
-  <p class="mut">Ask anything about Finnish in English, or practise a tiny conversation. The tutor answers simply and slowly, for a beginner.</p>
+  <p class="mut">Ask anything about Finnish in English, ask for a quiz, or practise a real situation as a role-play mission. The tutor can see your progress and keeps a study plan for you.</p>
+  <div id="mission" class="card mission" hidden></div>
   <div class="card"><div id="log"></div></div>
   <p class="st" id="chatSt"></p>
   <div class="row"><textarea id="msg" rows="2" placeholder="e.g. Why is it 'kahvia' and not 'kahvi'?" style="flex:1 1 240px"></textarea><button class="pri" id="send">Lähetä</button></div>
@@ -311,6 +325,8 @@ button.big{min-height:52px;font-size:18px;padding:10px 26px}
 </div>
 <script src="course.js"></script>
 <script src="games.js"></script>
+<script src="../agent/harness.js"></script>
+<script src="tutor.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
