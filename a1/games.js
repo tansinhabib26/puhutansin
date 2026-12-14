@@ -26,7 +26,7 @@ window.PT_GAMES = (() => {
   const pick = (a, n) => shuffle(a).slice(0, n);
   const wait = ms => new Promise(r => setTimeout(r, ms));
   const SPEAKER = '<svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
-  const starsFor = (lives, max) => lives === max ? 3 : lives > 0 ? 2 : 1;
+  const starsFor = (lives, max) => lives === max ? 3 : lives >= 2 ? 2 : lives >= 1 ? 1 : 0;   // 0 stars = level not won
 
   /* Pari · match Finnish and English pairs against the clock */
   function match(ctx) {

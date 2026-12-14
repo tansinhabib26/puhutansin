@@ -226,8 +226,9 @@
         sound(r.stars >= 2 ? 'level' : 'wrong');
         ctx.body.innerHTML = `<div class="result"><div class="big3">${'★'.repeat(r.stars)}${'☆'.repeat(3 - r.stars)}</div>
           <h2>${esc(r.title)}</h2><p>${esc(r.text)}</p><p class="xp">+${earned} XP</p>
-          <div class="row" style="justify-content:center;margin-top:16px"><button id="again">Pelaa uudelleen</button><button class="pri" id="done">Valmis</button></div></div>`;
+          <div class="row" style="justify-content:center;margin-top:16px"><button id="again">Pelaa uudelleen</button><button ${r.stars ? '' : 'class="pri"'} id="done">Kartalle (map)</button>${r.stars && chapter ? '<button class="pri" id="nextLv">Seuraava taso ›</button>' : ''}</div></div>`;
         $('#again').onclick = () => play(kind, chapter);
+        if ($('#nextLv')) $('#nextLv').onclick = () => { const { list, cur } = levels(); closeStage(); location.hash = '#kartta'; openLevel(list[cur]); };
         $('#done').onclick = closeStage;
       }
     };
@@ -264,23 +265,103 @@
     return JSON.parse(t.slice(i, j + 1));
   }
 
-  /* ---------- course map ---------- */
-  function renderMap() {
-    const doneCount = C.filter(c => isDone(c.id)).length;
-    const current = (C.find(c => !isDone(c.id)) || C[C.length - 1]).id;
-    $('#progText').textContent = `${doneCount} of ${C.length} chapters done · ${S.days.length} study days`;
-    renderHud(); renderBadges();
-    const dueN = dailyPool().length;
-    $('#dailyText').textContent = S.dailyDone === today() ? 'Done for today! Come back tomorrow for a new challenge (+40 XP).' : `10 quick questions from words you have met (${dueN} ready). Daily review is what makes words stay. +40 XP`;
-    $('#map').innerHTML = `<i class="fill" style="width:${Math.max(0, current - 1) / (C.length - 1) * 89}%"></i>` +
-      C.map(c => `<a class="stop ${isDone(c.id) ? 'done' : ''} ${c.id === current ? 'now' : ''}" href="#k${c.id}"><b>${c.id}</b><span>${esc(c.en)}</span></a>`).join('');
-    const nc = C.find(c => c.id === current);
-    $('#nextTitle').textContent = `Kappale ${nc.id}: ${nc.title}`;
-    $('#nextText').textContent = `${nc.topics}. ${pct(nc.id)} % done.`;
-    $('#nextBtn').href = '#k' + nc.id;
-    $('#navChap').href = '#k' + nc.id;
-    $('#chaps').innerHTML = C.map(c => `<a href="#k${c.id}"><div class="mut">Kappale ${c.id}</div><div class="t">${esc(c.title)}</div><div class="mut">${esc(c.en)}</div><div class="meter"><i style="width:${pct(c.id)}%"></i></div></a>`).join('');
+  /* ---------- level map: nine planets, five levels each ---------- */
+  const NODE_KINDS = [['lesson', 'Oppitunti'], ['match', 'Pari'], ['listen', 'Kuuntele'], ['build', 'Lause'], ['mission', 'Pomo: Missio']];
+  const NODE_X = [50, 74, 56, 28, 50];            // zig-zag positions in % of the map width
+  const PLANET_COLORS = [['#7cd6ff', '#2b6fd6'], ['#ffb36b', '#d1542b'], ['#b9f27c', '#3f9a3a'], ['#ff8fc7', '#b0306f'], ['#ffe27a', '#c98a12'],
+    ['#9ae8de', '#1f8a86'], ['#c3a6ff', '#5b38c2'], ['#ff9f8f', '#b8332a'], ['#a8c4ff', '#2f4fbf']];
+  const ICON = {
+    lesson: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/></svg>',
+    match: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    listen: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>',
+    build: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h7v5H3zM12 6h9v5h-9zM3 13h10v5H3zM15 13h6v5h-6z"/></svg>',
+    mission: '<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="14" rx="10" ry="4" fill="currentColor"/><path d="M7 13a5 5 0 0 1 10 0z" fill="currentColor" opacity=".6"/><circle cx="7" cy="15" r="1" fill="#fff"/><circle cx="12" cy="16" r="1" fill="#fff"/><circle cx="17" cy="15" r="1" fill="#fff"/></svg>',
+    lock: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.4" fill="none"/></svg>'
+  };
+  const ALIEN = '<svg viewBox="0 0 80 90" aria-hidden="true"><path d="M28 20 22 4M52 20l6-16" stroke="#7be07b" stroke-width="4" stroke-linecap="round"/><circle cx="22" cy="5" r="5" fill="#f4c430"/><circle cx="58" cy="5" r="5" fill="#f4c430"/><ellipse cx="40" cy="80" rx="22" ry="5" fill="rgba(0,0,0,.35)"/><path d="M12 50c0-20 12-32 28-32s28 12 28 32-12 28-28 28-28-8-28-28z" fill="#5ccf6a"/><path d="M18 46c2-14 11-22 22-22" stroke="#9af0a0" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="40" cy="44" r="13" fill="#fff"/><circle cx="42" cy="46" r="6.5" fill="#13213d"/><circle cx="44" cy="43" r="2" fill="#fff"/><path d="M32 64q8 6 16 0" stroke="#13213d" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M24 76v6M56 76v6" stroke="#3f9a3a" stroke-width="6" stroke-linecap="round"/></svg>';
+  const CHEERS = ['Moi! Mennään!', 'Sinä osaat!', 'Hyvä! Jatketaan!', 'Vielä yksi!', 'Hienoa!'];
+
+  function nodeStars(c, kind) {
+    if (kind === 'lesson') { const st = chState(c.id); return st.best < 0.7 ? 0 : 1 + (st.heard ? 1 : 0) + (st.spoke ? 1 : 0); }
+    return (S.games[c.id] || {})[kind] || 0;
   }
+  function levels() {
+    const list = [];
+    C.forEach(c => NODE_KINDS.forEach(([kind, label], i) => list.push({ c, kind, label, i, stars: nodeStars(c, kind) })));
+    let cur = list.findIndex(n => n.stars === 0);
+    if (cur < 0) cur = list.length - 1;
+    return { list, cur };
+  }
+  function openLevel(n) {
+    if (n.kind === 'lesson') location.hash = '#k' + n.c.id;
+    else play(n.kind, n.c);
+  }
+  let scrolledToNow = false;
+  function renderMap() {
+    renderHud(); renderBadges();
+    const doneCount = C.filter(c => isDone(c.id)).length;
+    const { list, cur } = levels();
+    const earned = list.reduce((a, n) => a + n.stars, 0);
+    $('#progText').textContent = `Level ${cur + 1} of ${list.length} · ${earned} of ${list.length * 3} stars · ${doneCount} of ${C.length} planets complete`;
+    $('#dailyText').textContent = S.dailyDone === today() ? 'Done for today! Come back tomorrow for a new challenge (+40 XP).' : `10 quick questions from words you have met (${dailyPool().length} ready). Daily review is what makes words stay. +40 XP`;
+    const now = list[cur];
+    $('#nextTitle').textContent = `Taso ${cur + 1}: ${now.label}`;
+    $('#nextText').textContent = `Planeetta ${now.c.id}: ${now.c.title}${/[.!?]$/.test(now.c.title) ? '' : '.'} ${now.kind === 'lesson' ? 'Read the lesson and pass its exercises (7 of 10 right) to unlock the games.' : 'Win this game to unlock the next level.'}`;
+    $('#nextBtn').onclick = () => openLevel(now);
+    $('#navChap').href = '#k' + now.c.id;
+
+    // layout: a planet header, then five level nodes in a zig-zag
+    const PLANET_H = 130, STEP = 104;
+    let y = 20;
+    const planets = [];
+    C.forEach((c, ci) => {
+      planets.push({ c, y, right: ci % 2 === 1 });
+      y += PLANET_H;
+      for (let i = 0; i < NODE_KINDS.length; i++) { const n = list[ci * NODE_KINDS.length + i]; n.x = NODE_X[i]; n.y = y + 30; y += STEP; }
+      y += 10;
+    });
+    const H = y + 20;
+    const seg = (a, b) => { const my = (a.y + b.y) / 2; return `C ${a.x} ${my} ${b.x} ${my} ${b.x} ${b.y}`; };
+    let full = `M ${list[0].x} ${list[0].y}`, done = full;
+    for (let i = 1; i < list.length; i++) { const s = ' ' + seg(list[i - 1], list[i]); full += s; if (i <= cur) done += s; }
+    const svg = `<svg viewBox="0 0 100 ${H}" preserveAspectRatio="none" aria-hidden="true">
+      <path d="${full}" fill="none" stroke="#2b3366" stroke-width="14" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+      <path d="${full}" fill="none" stroke="#4a5596" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+      ${cur > 0 ? `<path d="${done}" fill="none" stroke="#f4c430" stroke-width="8" stroke-linecap="round" vector-effect="non-scaling-stroke"/>` : ''}</svg>`;
+    const planetHtml = planets.map(p => {
+      const [a, b] = PLANET_COLORS[(p.c.id - 1) % PLANET_COLORS.length];
+      const gid = 'pg' + p.c.id;
+      return `<div class="planet ${p.right ? 'r' : ''}" style="top:${p.y}px">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="${gid}" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></radialGradient></defs>
+        <ellipse cx="50" cy="52" rx="48" ry="12" fill="none" stroke="${a}" stroke-width="4" opacity=".55" transform="rotate(-18 50 52)"/>
+        <circle cx="50" cy="50" r="30" fill="url(#${gid})"/><circle cx="40" cy="42" r="5" fill="${b}" opacity=".5"/><circle cx="60" cy="60" r="7" fill="${b}" opacity=".45"/>
+        <path d="M2 52 A48 12 0 0 0 98 52" fill="none" stroke="${a}" stroke-width="4" transform="rotate(-18 50 52)"/>
+        ${isDone(p.c.id) ? '<path d="M50 6l4 8 9 1-6 6 2 9-9-5-9 5 2-9-6-6 9-1z" fill="#f4c430"/>' : ''}</svg>
+        <div><span>Planeetta ${p.c.id}</span><b>${esc(p.c.title)}</b><span>${esc(p.c.en)}</span></div></div>`;
+    }).join('');
+    const nodeHtml = list.map((n, i) => {
+      const locked = i > cur, state = locked ? 'locked' : n.stars ? 'done' : 'now';
+      const icon = locked ? ICON.lock : ICON[n.kind];
+      const stars = n.stars ? '★'.repeat(n.stars) + '☆'.repeat(3 - n.stars) : '';
+      return `<button class="node ${n.kind === 'mission' ? 'boss' : ''} ${state}" data-n="${i}" style="left:${n.x}%;top:${n.y}px" aria-label="Level ${i + 1}: ${esc(n.label)}${locked ? ', locked' : ''}${n.stars ? `, ${n.stars} stars` : ''}">${icon}<span class="nl">${esc(n.label)}</span>${stars ? `<span class="ns">${stars}</span>` : ''}</button>`;
+    }).join('');
+    const alien = `<div class="alien" style="left:${now.x + (now.x > 50 ? -24 : 24)}%;top:${now.y + 6}px"><div class="bub">${esc(CHEERS[cur % CHEERS.length])}</div>${ALIEN}</div>`;
+    const w = $('#world');
+    w.style.height = H + 'px';
+    w.innerHTML = svg + planetHtml + nodeHtml + alien;
+    if (!scrolledToNow && !$('#v-kartta').hidden && cur > 0) {
+      scrolledToNow = true;
+      const el = w.querySelector('.node.now');
+      if (el && el.scrollIntoView) requestAnimationFrame(() => el.scrollIntoView({ block: 'center' }));
+    }
+  }
+  $('#world').addEventListener('click', e => {
+    const b = e.target.closest('.node'); if (!b) return;
+    const { list, cur } = levels();
+    const i = Number(b.dataset.n);
+    if (i > cur) { toast('Tämä taso on lukossa. Win the level before it first.'); sound('wrong'); return; }
+    openLevel(list[i]);
+  });
 
   /* ---------- chapter page ---------- */
   let ch = C[0], showEn = true, extra = null;

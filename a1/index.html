@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PuhuTansin A1</title>
-<meta name="claude:search" content="A complete beginner's Finnish course in nine chapters, from greetings to the first day at work, following the order of a typical A1 coursebook. Each chapter has a dialogue to listen to, flashcards, grammar in simple English, exercises and four mini-games (match pairs, listening, sentence building and a role-play mission), with XP, levels, streaks, badges and a daily challenge. Looks like a squared school notebook with a route map of chapters under a deep blue band, like a language-learning game such as Duolingo, and keeps progress between visits.">
+<meta name="claude:search" content="A complete beginner's Finnish course in nine chapters, from greetings to the first day at work, following the order of a typical A1 coursebook. Each chapter has a dialogue to listen to, flashcards, grammar in simple English, exercises and four mini-games (match pairs, listening, sentence building and a role-play mission), with XP, levels, streaks, badges and a daily challenge. Looks like a squared school notebook with a space level map: a friendly alien flies through nine planets of unlockable levels and boss missions, like a mobile game level path, and keeps progress between visits.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0a3d91">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -54,6 +54,35 @@ button.sm{min-height:36px;padding:4px 10px;font-size:14px}
 button:disabled{opacity:.5;cursor:default}
 input,select,textarea{font-size:16px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:9px 10px;min-height:44px}
 textarea{width:100%;resize:vertical}
+.space{margin:14px calc(-1*max(3vw,14px));padding:22px max(3vw,14px) 30px;background-color:#0b0f2e;color:#e8eefc;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#cfe0ff,transparent),radial-gradient(1.5px 1.5px at 160px 60px,#ffe9a8,transparent),radial-gradient(1px 1px at 230px 170px,#fff,transparent),radial-gradient(2px 2px at 300px 90px,#fff,transparent),radial-gradient(1px 1px at 50px 210px,#9fc1ff,transparent);background-size:340px 240px;border-radius:0}
+@media(min-width:900px){.space{margin-inline:0;border-radius:16px}}
+.story{max-width:620px}
+.story h2{color:#fff}
+.story p{color:#c9d6f5}
+.world{position:relative;margin:10px auto 0;max-width:520px}
+.world>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.planet{position:absolute;left:0;width:46%;display:flex;align-items:center;gap:10px}
+.planet.r{left:auto;right:0;flex-direction:row-reverse;text-align:right}
+.hudcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:14px 0 6px}
+.hudcards .card{margin:0}
+.hudcards .next{grid-template-columns:minmax(0,1fr)}
+.space .card{color:var(--ink)}
+.space .card .mut{color:var(--mut)}
+.planet svg{width:84px;height:84px;flex:none}
+.planet b{display:block;font:800 19px Archivo,sans-serif;color:#fff;line-height:1.1}
+.planet span{font-size:13px;color:#aebde3}
+.node{position:absolute;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:50%;padding:0;display:grid;place-items:center;font:800 24px Archivo,sans-serif;border:0;box-shadow:0 6px 0 rgba(0,0,0,.35);color:#13213d;background:#8fb3ff}
+.node.boss{width:86px;height:86px;font-size:30px;background:#ff8f5a}
+.node.locked{background:#2b3366;color:#6c78b0;box-shadow:0 6px 0 #161b40;cursor:not-allowed}
+.node.done{background:var(--yel)}
+.node.now{outline:4px solid #fff;outline-offset:5px;animation:pulse 1.6s infinite}
+.node .nl{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);white-space:nowrap;font:600 13px Inter,sans-serif;color:#dbe6ff}
+.node .ns{position:absolute;top:calc(100% + 26px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13px;color:var(--yel);letter-spacing:1px}
+.node svg{width:26px;height:26px}
+@keyframes pulse{50%{outline-offset:9px;outline-color:rgba(255,255,255,.4)}}
+.alien{position:absolute;width:70px;transform:translate(-50%,-50%);pointer-events:none;z-index:2;animation:float 2.4s ease-in-out infinite}
+.alien .bub{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:#fff;color:#13213d;font:700 14px Inter,sans-serif;padding:5px 10px;border-radius:12px;white-space:nowrap}
+@keyframes float{50%{margin-top:-8px}}
 .map{position:relative;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;padding:26px 0 8px}
 .map::before{content:"";position:absolute;left:5.5%;right:5.5%;top:47px;height:8px;border-radius:4px;background:var(--line)}
 .map .fill{position:absolute;left:5.5%;top:47px;height:8px;border-radius:4px;background:var(--yel);transition:width .5s}
@@ -166,8 +195,10 @@ button.big{min-height:52px;font-size:18px;padding:10px 26px}
 .result .big3{font-size:52px;letter-spacing:8px;color:var(--yel)}
 .result .xp{font:800 40px Archivo,sans-serif}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:31;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:600;max-width:90vw;text-align:center}
-@media(max-width:640px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}.opts{grid-template-columns:minmax(0,1fr)}.map{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.map::before,.map .fill{display:none}.line{grid-template-columns:minmax(0,1fr) auto}.line .who{grid-column:1/-1;margin-bottom:-6px}.next{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){.lvl .bar i,.map .fill,.sprog i{transition:none}.shake,.pop{animation:none}}
+@media(max-width:640px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}.opts{grid-template-columns:minmax(0,1fr)}.map{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.map::before,.map .fill{display:none}.line{grid-template-columns:minmax(0,1fr) auto}.line .who{grid-column:1/-1;margin-bottom:-6px}.hudcards .next{grid-template-columns:minmax(0,1fr)}
+.space .card{color:var(--ink)}
+.space .card .mut{color:var(--mut)}}
+@media(prefers-reduced-motion:reduce){.node.now,.alien{animation:none}.lvl .bar i,.map .fill,.sprog i{transition:none}.shake,.pop{animation:none}}
 </style>
 <script src="../standalone.js"></script>
 </head>
@@ -190,17 +221,20 @@ button.big{min-height:52px;font-size:18px;padding:10px 26px}
 <main>
 
 <section id="v-kartta">
-  <div class="row" style="justify-content:space-between"><span id="progText" class="mut">0 of 9 chapters done</span></div>
-  <div class="map" id="map" aria-label="Course map"></div>
-  <div class="card daily">
-    <div><h3>Päivän haaste</h3><p class="mut" id="dailyText">10 quick questions from words you have met. Daily review is what makes words stay.</p></div>
-    <button class="pri big" id="dailyBtn">Pelaa (play)</button>
+  <div class="space">
+    <div class="story"><h2>Kipinän matka</h2><p>Kipinä is a little alien who has landed in Finland and wants to learn Finnish. Fly through nine planets with Kipinä. Each planet has a lesson, three games and a boss mission. Win a level to unlock the next one.</p><p id="progText"></p></div>
+    <div class="hudcards">
+      <div class="card next">
+        <div><h3 id="nextTitle">Start here</h3><p id="nextText" class="mut"></p></div>
+        <button class="pri big" id="nextBtn">Pelaa seuraava taso</button>
+      </div>
+      <div class="card daily">
+        <div><h3>Päivän haaste</h3><p class="mut" id="dailyText">10 quick questions from words you have met. Daily review is what makes words stay.</p></div>
+        <button class="big" id="dailyBtn">Pelaa (play)</button>
+      </div>
+    </div>
+    <div class="world" id="world" aria-label="Level map"></div>
   </div>
-  <div class="card next">
-    <div><h3 id="nextTitle">Start here</h3><p id="nextText" class="mut"></p></div>
-    <a id="nextBtn" href="#k1"><button class="pri" tabindex="-1">Jatka (continue)</button></a>
-  </div>
-  <div class="chaps" id="chaps"></div>
   <div class="card"><h3>Merkit (badges)</h3><div class="badges" id="badges"></div></div>
   <div class="card">
     <h3>How to study</h3>
