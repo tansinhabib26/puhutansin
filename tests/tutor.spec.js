@@ -3,24 +3,9 @@
 // replaced by a scripted fake, so the test checks the real requests, tool
 // results, UI and saved progress without an API key or network.
 const { test, expect, stored } = require('./fixtures');
+const { FAKE_SDK } = require('./fake-sdk');
 
 const LS = 'puhutansin-a1-v1';
-const FAKE_SDK = `
-export default class Anthropic {
-  constructor() { this.beta = { messages: { stream: params => {
-    window.__reqs.push(JSON.parse(JSON.stringify(params)));
-    const msg = window.__script.shift();
-    if (!msg) throw new Error('the test script ran out of replies');
-    const handlers = [];
-    return {
-      on(ev, cb) { if (ev === 'text') handlers.push(cb); return this; },
-      async finalMessage() {
-        for (const b of msg.content) if (b.type === 'text') handlers.forEach(h => h(b.text));
-        return msg;
-      },
-    };
-  } } }; }
-}`;
 
 const tool = (id, name, input) => ({ type: 'tool_use', id, name, input });
 const reply = text => ({ stop_reason: 'end_turn', content: [{ type: 'text', text }] });

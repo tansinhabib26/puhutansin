@@ -15,7 +15,7 @@
 
 ## Features
 - **Game-based, built on how people learn.** You earn XP and level up through Finnish animals (Hiiri → Orava → … → Karhu → Joutsen → Mestari), with day streaks, a daily XP goal, badges, combo multipliers, lives and three-star ratings. Every game uses retrieval practice (recalling the answer, not re-reading), shows the right answer straight away, and comes in short rounds of 1–3 minutes. The daily challenge brings back words that are due for review.
-- **AI tutor agent.** In the A1 course the tutor is an agent with tools: it reads the learner's saved progress, writes interactive quizzes, schedules flashcard reviews, runs role-play missions and keeps a lesson plan between sessions (see [The tutor agent](#the-tutor-agent)). In the intensive course the tutor corrects mistakes with short explanations in English, and grades writing and speaking on YKI criteria (task completion, vocabulary range, accuracy, coherence).
+- **AI tutor agent.** In the A1 course the tutor is an agent with tools: it reads the learner's saved progress, writes interactive quizzes, schedules flashcard reviews, runs role-play missions and keeps a lesson plan between sessions (see [The tutor agent](#the-tutor-agent)). In the intensive course the chat teacher is an agent too: it corrects your last message with red-pen notes, follows your 12-week plan and YKI scores, offers words for your list and suggests the next YKI task. Exam tasks are graded on YKI criteria (task completion, vocabulary range, accuracy, coherence).
 - **Real-life role-plays.** Chat scenarios such as a customer in a taxi, a visit to the health centre, a Kela office, a neighbour and a job interview.
 - **Spaced repetition.** Flashcards use a Leitner-box scheduler (intervals of 1, 2, 4, 8, 16 and 32 days).
 - **Voice.** Dialogues and words are read aloud, and speech-to-text is available for speaking tasks.
@@ -49,7 +49,7 @@ PuhuTansin was first built as a **Claude artifact**, a web page that runs inside
 
 ## The tutor agent
 
-The A1 tutor (the **Opettaja** tab) is a small agent, not a single prompt. Each reply is an agent loop: Claude decides which tools to call, the page runs them against the learner's own saved data, and Claude answers once it has what it needs.
+Both AI teachers are small agents, not single prompts: the A1 tutor (the **Opettaja** tab) and the intensive course's chat teacher (the **Puhu** tab). Each reply is an agent loop: Claude decides which tools to call, the page runs them against the learner's own saved data, and Claude answers once it has what it needs.
 
 ```
 learner message
@@ -74,13 +74,15 @@ Claude ⇄ tools in a1/tutor.js  ──►  progress, flashcards, notes (localSt
 | `save_learner_notes` | Lesson-plan memory per learner: notes, goal and next steps, saved with their progress |
 | `suggest_game` | A button that opens one of the app's mini-games for the right chapter |
 
+The intensive teacher ([`intensive/tutor.js`](intensive/tutor.js)) uses the same harness with its own tools: `get_learner_profile` (YKI scores per skill, today's day in the 12-week plan, words due, notes), `review_message` (red-pen corrections under the learner's message), `offer_words`, `schedule_review`, `save_learner_notes` and `suggest_activity` (a button to a YKI task, the grammar lesson or the flashcards).
+
 Design choices:
 - **One interface, two runtimes.** The harness only needs a `sample(messages, { tools })` function. On claude.ai that is the artifact's built-in Claude capability; on GitHub Pages it is [`standalone.js`](standalone.js), which runs the tool loop in the browser with the visitor's own key (Claude Opus 5.5, streaming, prompt caching, refusal fallbacks). There is no server and nothing to host.
 - **Tool input is untrusted.** Every input is checked against the tool's JSON Schema before the tool runs; a bad input goes back to Claude as an error so it can fix it. Tools also check meaning (a gap item needs `___`, only one mission at a time, only course words can be scheduled). Text from Claude is always inserted as text, never as HTML.
 - **Bounded.** At most 12 tool calls per reply in the harness and 16 model calls in the standalone loop, and the last 16 chat messages are sent.
 - **Cost.** With your own key, a tutor reply costs roughly 3–8 US cents on Claude Opus 5.5, depending on how many tools it uses.
 
-Tests: [`tests/harness.spec.js`](tests/harness.spec.js) covers the harness, and [`tests/tutor.spec.js`](tests/tutor.spec.js) runs the whole loop in a real browser with a scripted stand-in for the API (quizzes, reviews, missions, notes, game buttons, error results).
+Tests: [`tests/harness.spec.js`](tests/harness.spec.js) covers the harness, and [`tests/tutor.spec.js`](tests/tutor.spec.js) and [`tests/teacher.spec.js`](tests/teacher.spec.js) run the whole loop in a real browser with a scripted stand-in for the API (quizzes, reviews, missions, notes, game buttons, error results).
 
 ## Run locally
 ```bash
@@ -116,7 +118,8 @@ a1/games.js           A1 mini-games, XP, levels, streaks and badges
 a1/app.js             A1 app logic: navigation, flashcards, exercises
 a1/tutor.js           A1 tutor agent: tools, instructions and chat UI
 a1/manifest.webmanifest, a1/sw.js, a1/icon*  PWA manifest, offline service worker and icons
-intensive/index.html  12-week intensive course (single file)
+intensive/index.html  12-week intensive course
+intensive/tutor.js    intensive chat teacher agent: tools and instructions
 standalone.js         adapter for running outside claude.ai (runs the agent loop there)
 agent/harness.js      agent harness shared by the courses
 docs/screenshots/     images used in this README
