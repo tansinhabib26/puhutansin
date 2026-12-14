@@ -1,0 +1,74 @@
+# PuhuTansin: an AI Finnish teacher
+
+**Live demo:** https://tansinhabib26.github.io/puhutansin/
+
+*Puhu* means "speak" in Finnish. PuhuTansin is a mobile-first web app for learning Finnish with an AI tutor. I built it for my own study towards the Finnish YKI language test (intermediate level, B1), and then added a beginner course for complete starters.
+
+![PuhuTansin 12-week intensive: daily plan with YKI exam countdown and skill meters](docs/screenshots/intensive-plan.png)
+
+## Two courses
+
+| Course | Level | What it does |
+|---|---|---|
+| [`a1/`](a1/) ([live](https://tansinhabib26.github.io/puhutansin/a1/)) | Complete beginner (A1) | Nine chapters, from greetings to the first day at work. Each chapter has a dialogue you can listen to, a word list with spaced-repetition flashcards, grammar explained in simple English, self-checking exercises and speaking practice. An optional AI tutor writes extra exercises and answers questions. |
+| [`intensive/`](intensive/) ([live](https://tansinhabib26.github.io/puhutansin/intensive/)) | A2 → B1 → towards C1 | A 12-week intensive programme built around the YKI test: a daily study plan, AI grammar lessons, chat role-plays with red-pen corrections, YKI-style speaking, writing, reading and listening tasks scored on the YKI 1–6 scale, flashcards, a level check and progress tracking. |
+
+## Features
+- **AI tutoring.** The tutor corrects mistakes with short explanations in English, and grades writing and speaking on YKI criteria (task completion, vocabulary range, accuracy, coherence).
+- **Real-life role-plays.** Chat scenarios such as a customer in a taxi, a visit to the health centre, a Kela office, a neighbour and a job interview.
+- **Spaced repetition.** Flashcards use a Leitner-box scheduler (intervals of 1, 2, 4, 8, 16 and 32 days).
+- **Voice.** Dialogues and words are read aloud, and speech-to-text is available for speaking tasks.
+- **Progress.** Progress syncs to the user's account when hosted as a Claude artifact. Otherwise it is kept in `localStorage`.
+- **Works without AI.** The A1 course, the flashcards, the exercises, the plan and the level quiz all work as a plain static site.
+- **Safe and light.** No build step and no dependencies: vanilla JS, CSS grid, dark and light themes, and a layout that works down to 360 px. Text from the AI is always inserted as text, never as HTML.
+
+| A1 course map | YKI exam tasks | Phone |
+|---|---|---|
+| ![A1 course map with nine chapters](docs/screenshots/a1-course.png) | ![YKI task picker with skill, topic and target level](docs/screenshots/intensive-yki.png) | ![Intensive course on a phone](docs/screenshots/mobile-intensive.png) |
+
+## How it works
+
+PuhuTansin was first built as a **Claude artifact**, a web page that runs inside claude.ai. There, the page asks the host for capabilities through `window.claude.use(name)`, and every one of them is optional:
+
+| Capability | Used for | Without it |
+|---|---|---|
+| `sample` | The LLM tutor. Prompts ask for structured JSON (corrections, scores, exercises), which the app parses and renders. | AI features are switched off, everything else works |
+| `db`, `user` | Per-user progress in the cloud | Progress is kept in `localStorage` |
+| `tts` | Natural Finnish voices | The browser's `speechSynthesis` with a `fi-FI` voice |
+| `dictation` | Speech-to-text for speaking tasks | The microphone button is hidden |
+
+### Running outside claude.ai
+
+[`standalone.js`](standalone.js) is a small adapter that provides `window.claude.use` when the page runs anywhere else, such as GitHub Pages or your own machine. It does nothing on claude.ai.
+
+- **AI tutor:** click **Add API key for AI** and paste your own [Anthropic API key](https://console.anthropic.com/). The key is stored only in your browser's `localStorage` and is sent only to `api.anthropic.com`, through the official Anthropic JavaScript SDK. Requests use Claude Opus 5.5. Use a key with a spending limit, because anyone using your browser can use it.
+- **Speech-to-text:** uses the browser's Web Speech API (Chrome, Edge and Safari).
+- **Voice and progress:** the app's own fallbacks (`speechSynthesis`, `localStorage`).
+
+## Run locally
+```bash
+git clone https://github.com/tansinhabib26/puhutansin
+cd puhutansin
+python3 -m http.server 8000
+# open http://localhost:8000/
+```
+
+## Project structure
+```
+index.html            landing page that links both courses
+a1/index.html         A1 course: layout and styles
+a1/course.js          A1 course content as data (chapters, dialogues, words, exercises)
+a1/app.js             A1 app logic: navigation, flashcards, exercises, tutor
+intensive/index.html  12-week intensive course (single file)
+standalone.js         adapter for running outside claude.ai
+docs/screenshots/     images used in this README
+```
+
+## Content note
+The A1 chapters follow the usual topic and grammar order of beginner Finnish coursebooks, so the course can be used alongside one. All dialogues, word lists, explanations and exercises in this repository are original.
+
+## How I built it
+The courses are shaped by my own needs as a learner in Finland preparing for YKI. I built the app with AI-assisted development (Claude) as a learning project.
+
+## Licence
+[MIT](LICENSE) © 2026 Tansin Habib
